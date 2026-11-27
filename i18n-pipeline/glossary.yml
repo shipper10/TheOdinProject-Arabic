@@ -1,0 +1,128 @@
+# قاموس المصطلحات التقنية — يُحدَّث باستمرار أثناء الترجمة. glossary_version: 1
+# policy:
+#   translate     = تُترجم دائمًا
+#   first_use     = تُترجم، ويُذكر الأصل الإنجليزي بين قوسين عند أول ورود في الدرس فقط
+#   keep          = تبقى بالإنجليزية (حروف لاتينية) كما هي
+style:
+  language: "العربية الفصحى المعاصرة، بنبرة تعليمية واضحة وودّية"
+  address: "مخاطبة المتعلّم بصيغة المفرد (أنتَ/أنتِ) مع تفضيل صيغ محايدة؛ الأمر بصيغة المذكر الشائعة (اقرأ، جرّب)"
+  digits: "أرقام غربية (0-9) لتطابق الشيفرة والأمثلة"
+  punctuation: "علامات الترقيم العربية (، ؛ ؟) في النثر فقط؛ لا تُغيَّر داخل الشيفرة أو الروابط"
+  brand_names_kept: [The Odin Project, GitHub, Discord, VS Code, Visual Studio Code, Google, Stack Overflow, CodePen, Replit, Node.js, React, Ruby, Rails, Git, JavaScript, HTML, CSS, SQL, PostgreSQL, npm, Linux, macOS, Windows, WSL2, Ubuntu, Chrome, Firefox]
+terms:
+  variable: {ar: "متغيّر", policy: first_use}
+  function: {ar: "دالة", policy: first_use}
+  array: {ar: "مصفوفة", policy: first_use}
+  object: {ar: "كائن", policy: first_use}
+  loop: {ar: "حلقة تكرار", policy: first_use}
+  framework: {ar: "إطار عمل", policy: first_use}
+  library: {ar: "مكتبة", policy: first_use}
+  database: {ar: "قاعدة بيانات", policy: first_use}
+  repository: {ar: "مستودع", policy: first_use}
+  deployment: {ar: "نشر", policy: first_use}
+  string: {ar: "سلسلة نصية", policy: first_use}
+  number: {ar: "عدد", policy: translate}
+  boolean: {ar: "قيمة منطقية (Boolean)", policy: first_use}
+  operator: {ar: "عامل", policy: first_use}
+  expression: {ar: "تعبير", policy: first_use}
+  statement: {ar: "عبارة", policy: first_use}
+  condition: {ar: "شرط", policy: translate}
+  conditional: {ar: "جملة شرطية", policy: first_use}
+  parameter: {ar: "معامل", policy: first_use}
+  argument: {ar: "وسيط", policy: first_use}
+  return value: {ar: "قيمة الإرجاع", policy: first_use}
+  scope: {ar: "نطاق", policy: first_use}
+  closure: {ar: "الإغلاق (closure)", policy: keep}
+  callback: {ar: "callback", policy: keep}
+  promise: {ar: "Promise", policy: keep}
+  method: {ar: "دالة (method)", policy: first_use}
+  class: {ar: "فئة", policy: first_use}
+  inheritance: {ar: "الوراثة", policy: first_use}
+  property: {ar: "خاصية", policy: first_use}
+  element: {ar: "عنصر", policy: translate}
+  tag: {ar: "وسم", policy: translate}
+  attribute: {ar: "سمة", policy: translate}
+  selector: {ar: "محدِّد", policy: first_use}
+  box model: {ar: "نموذج الصندوق (box model)", policy: first_use}
+  flexbox: {ar: "Flexbox", policy: keep}
+  grid: {ar: "Grid", policy: keep}
+  responsive design: {ar: "التصميم المتجاوب", policy: first_use}
+  browser: {ar: "المتصفح", policy: translate}
+  server: {ar: "الخادم", policy: translate}
+  client: {ar: "العميل", policy: translate}
+  front end: {ar: "الواجهة الأمامية", policy: translate}
+  back end: {ar: "الواجهة الخلفية", policy: translate}
+  full stack: {ar: "تطوير متكامل (full stack)", policy: first_use}
+  terminal: {ar: "الطرفية", policy: first_use}
+  command line: {ar: "سطر الأوامر", policy: first_use}
+  shell: {ar: "الـ shell", policy: keep}
+  text editor: {ar: "محرر النصوص", policy: translate}
+  code editor: {ar: "محرر الشيفرة", policy: translate}
+  source code: {ar: "الشيفرة المصدرية", policy: translate}
+  code: {ar: "الشيفرة", policy: translate}
+  bug: {ar: "خطأ برمجي", policy: first_use}
+  debugging: {ar: "تصحيح الأخطاء", policy: first_use}
+  error: {ar: "خطأ", policy: translate}
+  console: {ar: "وحدة التحكم (console)", policy: first_use}
+  developer tools: {ar: "أدوات المطوّر", policy: translate}
+  commit: {ar: "commit", policy: keep}
+  branch: {ar: "branch", policy: keep}
+  merge: {ar: "دمج (merge)", policy: first_use}
+  pull request: {ar: "pull request", policy: keep}
+  fork: {ar: "fork", policy: keep}
+  clone: {ar: "استنساخ (clone)", policy: first_use}
+  version control: {ar: "التحكم في الإصدارات", policy: first_use}
+  open source: {ar: "المصدر المفتوح", policy: translate}
+  package: {ar: "حزمة", policy: first_use}
+  dependency: {ar: "اعتمادية", policy: first_use}
+  module: {ar: "وحدة (module)", policy: first_use}
+  API: {ar: "API", policy: keep}
+  request: {ar: "طلب", policy: translate}
+  response: {ar: "استجابة", policy: translate}
+  route: {ar: "مسار (route)", policy: first_use}
+  endpoint: {ar: "نقطة نهاية (endpoint)", policy: first_use}
+  middleware: {ar: "middleware", policy: keep}
+  authentication: {ar: "المصادقة", policy: first_use}
+  authorization: {ar: "التفويض", policy: first_use}
+  session: {ar: "جلسة", policy: translate}
+  cookie: {ar: "ملف تعريف الارتباط (cookie)", policy: first_use}
+  query: {ar: "استعلام", policy: translate}
+  table: {ar: "جدول", policy: translate}
+  row: {ar: "صف", policy: translate}
+  column: {ar: "عمود", policy: translate}
+  schema: {ar: "مخطط", policy: first_use}
+  migration: {ar: "ترحيل (migration)", policy: first_use}
+  model: {ar: "نموذج", policy: translate}
+  view: {ar: "عرض (view)", policy: first_use}
+  controller: {ar: "المتحكم (controller)", policy: first_use}
+  component: {ar: "مكوّن", policy: first_use}
+  state: {ar: "الحالة (state)", policy: first_use}
+  props: {ar: "props", policy: keep}
+  hook: {ar: "hook", policy: keep}
+  event: {ar: "حدث", policy: translate}
+  event listener: {ar: "مستمع الأحداث (event listener)", policy: first_use}
+  DOM: {ar: "DOM", policy: keep}
+  recursion: {ar: "الاستدعاء الذاتي (recursion)", policy: first_use}
+  algorithm: {ar: "خوارزمية", policy: translate}
+  data structure: {ar: "بنية بيانات", policy: translate}
+  test: {ar: "اختبار", policy: translate}
+  unit test: {ar: "اختبار وحدة (unit test)", policy: first_use}
+  refactoring: {ar: "إعادة الهيكلة (refactoring)", policy: first_use}
+  project: {ar: "مشروع", policy: translate}
+  assignment: {ar: "المهمة", policy: translate}
+  lesson: {ar: "درس", policy: translate}
+  course: {ar: "مقرر", policy: translate}
+  path: {ar: "مسار تعليمي", policy: translate}
+  knowledge check: {ar: "اختبر معلوماتك", policy: translate}
+  additional resources: {ar: "مصادر إضافية", policy: translate}
+  lesson overview: {ar: "نظرة عامة على الدرس", policy: translate}
+  introduction: {ar: "مقدمة", policy: translate}
+  conclusion: {ar: "خاتمة", policy: translate}
+  portfolio: {ar: "معرض الأعمال (portfolio)", policy: first_use}
+  resume: {ar: "السيرة الذاتية", policy: translate}
+  interview: {ar: "مقابلة", policy: translate}
+  job: {ar: "وظيفة", policy: translate}
+  community: {ar: "المجتمع", policy: translate}
+  mentor: {ar: "مرشد", policy: translate}
+  beginner: {ar: "مبتدئ", policy: translate}
+  Hello World: {ar: "Hello World", policy: keep}

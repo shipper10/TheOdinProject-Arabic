@@ -1,0 +1,32 @@
+{
+ "files": {
+  "foundations/introduction/asking_for_help.md": {
+   "errors": [],
+   "review_status": "unreviewed",
+   "source_hash": "7bdf2fb7f8388619491d0983625be182df47846632527652898a40cd808ea77a",
+   "status": "validated",
+   "translated_at": "2026-11-27T22:38:32Z",
+   "translation_hash": "6713bb5e97e7151fab41b701007539d70f9966abeac28024483419eb02abfa79",
+   "validated_at": "2026-11-27T22:38:32Z"
+  },
+  "foundations/introduction/how_this_course_will_work.md": {
+   "errors": [],
+   "review_status": "unreviewed",
+   "source_hash": "3882f8449ba792bf30a95a88d65f1dbc6113d23475d31cea8bf20acd9da3e509",
+   "status": "validated",
+   "translated_at": "2026-11-27T22:37:46Z",
+   "translation_hash": "4020f9b9799e0d7230481c4f4d10c27ea398656fd5195af0bf7a2ef8b7f19757",
+   "validated_at": "2026-11-27T22:37:46Z"
+  },
+  "foundations/introduction/introduction_to_web_development.md": {
+   "errors": [],
+   "review_status": "unreviewed",
+   "source_hash": "a3564f8880aaea1b05d2b4e951bf97a486fd8f0d6418b782984b2a1e4dc51db5",
+   "status": "validated",
+   "translated_at": "2026-11-27T22:38:32Z",
+   "translation_hash": "bc6fc36cecb57c64dd8bdb7af827e5469cd91f5488593784dc60cc0144fc5d53",
+   "validated_at": "2026-11-27T22:38:32Z"
+  }
+ },
+ "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
+}
