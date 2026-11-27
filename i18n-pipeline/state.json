@@ -26,6 +26,24 @@
    "translated_at": "2026-11-27T22:38:32Z",
    "translation_hash": "bc6fc36cecb57c64dd8bdb7af827e5469cd91f5488593784dc60cc0144fc5d53",
    "validated_at": "2026-11-27T22:38:32Z"
+  },
+  "foundations/introduction/join_the_odin_community.md": {
+   "errors": [],
+   "review_status": "unreviewed",
+   "source_hash": "c1619e223268c7af3dca953f0da953a93251c2273b07066f90c6a2cff4e4deba",
+   "status": "validated",
+   "translated_at": "2026-11-27T22:39:42Z",
+   "translation_hash": "4e1cf4f8c15f81708c2b9b2a0d28fe74f95379a3416538f64a22eb3b04654ed9",
+   "validated_at": "2026-11-27T22:39:42Z"
+  },
+  "foundations/introduction/motivation_and_mindset.md": {
+   "errors": [],
+   "review_status": "unreviewed",
+   "source_hash": "4430feaa678caf96dbe52d4278a429e532c7ee40cf72c5da88f143ec6586df33",
+   "status": "validated",
+   "translated_at": "2026-11-27T22:41:05Z",
+   "translation_hash": "60330933506ea482bc6b61efc71abd32021fd2e4898f8d279552f83ff5254ef0",
+   "validated_at": "2026-11-27T22:41:05Z"
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
