@@ -2,7 +2,10 @@
 """Translation tracking + validation tool for the Arabic Odin Project curriculum.
 
 Commands:
-  list [--pending] [--limit N]   ordered list of eligible files (lesson order from upstream fixtures)
+  list [--pending] [--limit N]
+  flag PATH REASON               mark for human review with a reason
+  review PATH --by NAME          record that a human reviewed the file
+  coverage                       compare seed paths with curriculum files   ordered list of eligible files (lesson order from upstream fixtures)
   finalize PATH [PATH...]        inject English-derived heading ids, validate, update state
   validate PATH [PATH...]        validate only (no writes)
   status                         print counts and regenerate TRANSLATION_PROGRESS.md
@@ -223,7 +226,37 @@ def validate(rel):
     return errs
 
 
-def cmd_finalize(paths, write=True):
+STAGES = ["pending", "translated", "auto_validated", "needs_human_review", "reviewed", "error", "outdated"]
+STAGE_AR = {"pending": "لم تُترجم بعد", "translated": "مترجمة (لم تُفحص)", "auto_validated": "اجتازت الفحص الآلي",
+            "needs_human_review": "تحتاج مراجعة بشرية (موسومة)", "reviewed": "تمت مراجعتها بشريًا",
+            "error": "فاشلة (لم تُعتمد)", "outdated": "قديمة (تغيّر المصدر)"}
+LATIN_RUN = re.compile(r"(?:[A-Za-z][A-Za-z'’-]*\s+){7,}[A-Za-z][A-Za-z'’-]*")
+SENT_OK_BRANDS = ()
+
+
+def stage_of(rec):
+    s = rec.get("stage") or rec.get("status") or "pending"
+    return {"validated": "auto_validated"}.get(s, s)
+
+
+def warnings_of(rel):
+    """Non-blocking heuristics; shown in the report so a human can look at them."""
+    ar = open(os.path.join(AR, rel), encoding="utf-8").read()
+    prose, _ = split_code(ar)
+    text = "\n".join(prose)
+    text = INLINE_CODE.sub(" ", text)
+    text = re.sub(r"\]\([^)]*\)", "]", text)
+    text = TAG.sub(" ", text)
+    text = re.sub(r"https?://\S+", " ", text)
+    w = []
+    for m in LATIN_RUN.finditer(text):
+        w.append("long Latin run (untranslated sentence?): " + m.group(0)[:70])
+    if re.search(r"[ \t]{2,}\S", re.sub(r"^\s+", "", text, flags=re.M)):
+        pass
+    return w[:5]
+
+
+def cmd_finalize(paths, write=True, flags=None):
     st = load_state()
     failed = 0
     for rel in paths:
@@ -232,7 +265,7 @@ def cmd_finalize(paths, write=True):
         rec["source_hash"] = sha(os.path.join(EN, rel))
         ar_p = os.path.join(AR, rel)
         if not os.path.exists(ar_p):
-            rec.update(status="error", errors=["missing translation file"])
+            rec.update(stage="error", status="error", errors=["missing translation file"])
             print(f"FAIL {rel}: missing translation file")
             failed += 1
             continue
@@ -245,20 +278,52 @@ def cmd_finalize(paths, write=True):
             if fixed != ar or not open(ar_p, encoding="utf-8").read().endswith("\n"):
                 open(ar_p, "w", encoding="utf-8").write(fixed)
         errs = validate(rel)
+        new_hash = sha(ar_p)
+        prev_hash = rec.get("translation_hash")
         rec["translated_at"] = rec.get("translated_at") or now()
-        rec["translation_hash"] = sha(ar_p)
-        rec.setdefault("review_status", "unreviewed")
+        rec["translation_hash"] = new_hash
         if errs:
-            rec.update(status="error", errors=errs)
+            rec.update(stage="error", status="error", errors=errs)
             failed += 1
             print(f"FAIL {rel}")
             for e in errs:
                 print("   -", e)
+            continue
+        warns = warnings_of(rel)
+        rec["warnings"] = warns
+        old = stage_of(rec)
+        if flags:
+            rec["flags"] = sorted(set(rec.get("flags", []) + flags))
+        if old == "reviewed" and prev_hash == new_hash:
+            stage = "reviewed"
+        elif rec.get("flags"):
+            stage = "needs_human_review"
         else:
-            rec.update(status="validated", errors=[], validated_at=now())
-            print(f"OK   {rel}")
+            stage = "auto_validated"
+        rec.update(stage=stage, status=stage, errors=[], validated_at=now())
+        rec.pop("review_status", None)
+        print(f"OK   {rel}  [{stage}]" + ("".join(f"\n   ! {w}" for w in warns)))
     save_state(st)
     return failed
+
+
+def cmd_flag(rel, reason):
+    st = load_state()
+    rec = st["files"][rel.lstrip("/")]
+    rec["flags"] = sorted(set(rec.get("flags", []) + [reason]))
+    if stage_of(rec) in ("auto_validated", "reviewed"):
+        rec["stage"] = rec["status"] = "needs_human_review"
+    save_state(st)
+
+
+def cmd_review(rel, by):
+    st = load_state()
+    rec = st["files"][rel.lstrip("/")]
+    if stage_of(rec) not in ("auto_validated", "needs_human_review", "reviewed"):
+        print("cannot review a file that has not passed validation")
+        return
+    rec.update(stage="reviewed", status="reviewed", reviewer=by, reviewed_at=now(), reviewed_hash=rec.get("translation_hash"))
+    save_state(st)
 
 
 def cmd_sync():
@@ -266,52 +331,73 @@ def cmd_sync():
     n = 0
     for rel, rec in st["files"].items():
         p = os.path.join(EN, rel)
-        if os.path.exists(p) and rec.get("source_hash") != sha(p) and rec.get("status") in ("validated", "translated"):
-            rec["status"] = "outdated"
+        if os.path.exists(p) and rec.get("source_hash") != sha(p) and stage_of(rec) not in ("pending", "outdated"):
+            rec["stage"] = rec["status"] = "outdated"
             n += 1
     save_state(st)
     print(f"outdated: {n}")
 
 
+def coverage():
+    """Compare seed github_paths with files in the snapshot (both directions)."""
+    seeds = [l.strip().lstrip("/") for l in open(ORDER) if l.strip()] if os.path.exists(ORDER) else []
+    elig = eligible_files()
+    all_md = {}
+    for rel in elig:
+        all_md[rel] = open(os.path.join(EN, rel), encoding="utf-8").read()
+    missing = [s for s in seeds if not os.path.exists(os.path.join(EN, s))]
+    unseeded = [e for e in elig if e not in set(seeds)]
+    linked, orphan = {}, []
+    for u in unseeded:
+        refs = [o for o, t in all_md.items() if o != u and u in t]
+        (linked.__setitem__(u, refs[:2]) if refs else orphan.append(u))
+    return seeds, missing, unseeded, linked, orphan
+
+
 def cmd_status():
     st = load_state()
     files = eligible_files()
-    counts = {"validated": 0, "error": 0, "outdated": 0, "pending": 0}
+    counts = {s: 0 for s in STAGES}
     by_dir = {}
     for rel in files:
-        s = st["files"].get(rel, {}).get("status", "pending")
+        s = stage_of(st["files"].get(rel, {}))
         counts[s] = counts.get(s, 0) + 1
-        top = rel.split("/")[0]
-        d = by_dir.setdefault(top, {"validated": 0, "error": 0, "outdated": 0, "pending": 0})
+        d = by_dir.setdefault(rel.split("/")[0], {x: 0 for x in STAGES})
         d[s] = d.get(s, 0) + 1
     total = len(files)
-    words_done = sum(len(re.findall(r"\w+", open(os.path.join(EN, r), encoding="utf-8").read()))
-                     for r in files if st["files"].get(r, {}).get("status") == "validated")
-    words_all = sum(len(re.findall(r"\w+", open(os.path.join(EN, r), encoding="utf-8").read())) for r in files)
+    done_stages = ("auto_validated", "needs_human_review", "reviewed")
+    wc = lambda r: len(re.findall(r"\w+", open(os.path.join(EN, r), encoding="utf-8").read()))
+    words_done = sum(wc(r) for r in files if stage_of(st["files"].get(r, {})) in done_stages)
+    words_all = sum(wc(r) for r in files)
     lines = ["# تقدّم الترجمة (TRANSLATION_PROGRESS)", "",
              f"> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: {now()}",
              f"> نسخة المنهج الإنجليزي المثبّتة: `{st['upstream_commit']}`", "",
-             "## الملخص", "",
-             f"- إجمالي الملفات المؤهلة: **{total}**",
-             f"- مترجمة ومتحقَّق منها آليًا: **{counts['validated']}**",
-             f"- متبقية: **{counts['pending']}**",
-             f"- فاشلة (تحتاج إصلاحًا): **{counts['error']}**",
-             f"- قديمة (تغيّر المصدر): **{counts['outdated']}**",
-             f"- الكلمات المترجمة تقريبًا: {words_done:,} من {words_all:,}",
-             "- **المراجعة البشرية:** لم تُجرَ بعد لأي ملف؛ الحالة «validated» تعني اجتياز الفحوص الآلية فقط.", "",
-             "## حسب المقرر", "", "| المقرر | مكتمل | متبقٍ | فاشل | قديم |", "|---|---|---|---|---|"]
+             "> **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.", "",
+             "## الملخص", "", f"- إجمالي الملفات المؤهلة: **{total}**"]
+    for s in STAGES:
+        lines.append(f"- {STAGE_AR[s]}: **{counts[s]}**")
+    lines += [f"- الكلمات المترجمة (اجتازت الفحص) تقريبًا: {words_done:,} من {words_all:,} (العدّ يشمل الشيفرة)", "",
+              "## حسب المقرر", "", "| المقرر | لم تُترجم | اجتازت الفحص | موسومة للمراجعة | روجعت | فاشلة | قديمة |", "|---|---|---|---|---|---|---|"]
     for k in COURSE_DIRS:
         if k in by_dir:
             d = by_dir[k]
-            lines.append(f"| `{k}` | {d['validated']} | {d['pending']} | {d['error']} | {d['outdated']} |")
-    errs = [(r, st['files'][r].get('errors')) for r in files if st['files'].get(r, {}).get('status') == 'error']
+            lines.append(f"| `{k}` | {d['pending'] + d['translated']} | {d['auto_validated']} | {d['needs_human_review']} | {d['reviewed']} | {d['error']} | {d['outdated']} |")
+    errs = [(r, st['files'][r].get('errors')) for r in files if stage_of(st['files'].get(r, {})) == 'error']
     if errs:
         lines += ["", "## الملفات الفاشلة", ""]
-        for r, e in errs:
-            lines.append(f"- `{r}`: {'; '.join(e)}")
+        lines += [f"- `{r}`: {'; '.join(e)}" for r, e in errs]
+    flagged = [(r, st['files'][r].get('flags')) for r in files if st['files'].get(r, {}).get('flags')]
+    if flagged:
+        lines += ["", "## ملفات موسومة للمراجعة البشرية وأسبابها", ""]
+        lines += [f"- `{r}`: {'؛ '.join(f)}" for r, f in flagged]
+    warned = [(r, st['files'][r].get('warnings')) for r in files if st['files'].get(r, {}).get('warnings')]
+    if warned:
+        lines += ["", "## تحذيرات آلية غير حاجبة (تحتاج نظرة بشرية)", ""]
+        lines += [f"- `{r}`: {' | '.join(w)}" for r, w in warned]
     lines += ["", "## ملاحظات", "",
               "- الوثائق القانونية (`legal_terms_of_use.md`, `license.md`) مستبعدة عمدًا من الترجمة الآلية.",
-              "- ملفات الدليل الأصلي في `curriculum/en` لا تُعدَّل أبدًا."]
+              "- ملفات الدليل الأصلي في `curriculum/en` لا تُعدَّل أبدًا.",
+              "- تفاصيل مقارنة المنهج بملفات البذور في `i18n-pipeline/COVERAGE.md`."]
     open(PROGRESS, "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print(json.dumps({"total": total, **counts, "words_done": words_done, "words_all": words_all}, ensure_ascii=False))
 
@@ -320,8 +406,8 @@ def cmd_list(pending_only, limit):
     st = load_state()
     n = 0
     for rel in eligible_files():
-        s = st["files"].get(rel, {}).get("status", "pending")
-        if pending_only and s in ("validated",):
+        s = stage_of(st["files"].get(rel, {}))
+        if pending_only and s not in ("pending", "translated", "error", "outdated"):
             continue
         w = len(re.findall(r"\w+", open(os.path.join(EN, rel), encoding="utf-8").read()))
         print(f"{s:9} {w:5} {rel}")
@@ -339,7 +425,20 @@ if __name__ == "__main__":
     if c == "list":
         cmd_list("--pending" in a, int(a[a.index("--limit") + 1]) if "--limit" in a else 0)
     elif c == "finalize":
-        sys.exit(1 if cmd_finalize(a[1:]) else 0)
+        fl, ps, i = [], [], 1
+        while i < len(a):
+            if a[i] == "--flag":
+                fl.append(a[i + 1]); i += 2
+            else:
+                ps.append(a[i]); i += 1
+        sys.exit(1 if cmd_finalize(ps, flags=fl) else 0)
+    elif c == "flag":
+        cmd_flag(a[1], a[2])
+    elif c == "review":
+        cmd_review(a[1], a[a.index("--by") + 1] if "--by" in a else "unknown")
+    elif c == "coverage":
+        seeds, missing, unseeded, linked, orphan = coverage()
+        print(json.dumps({"seeds": len(seeds), "missing": missing, "unseeded": len(unseeded), "github_linked": len(linked), "orphan": orphan}, ensure_ascii=False, indent=1))
     elif c == "validate":
         bad = 0
         for p in a[1:]:

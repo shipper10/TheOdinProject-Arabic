@@ -1,0 +1,11 @@
+--- /tmp/odin/theodinproject/lib/kramdown/converter/html_sections.rb	2026-11-28 00:22:27.777655327 +0200
++++ /tmp/patched/lib/kramdown/converter/html_sections.rb	2026-11-28 06:00:57.425758861 +0200
+@@ -13,7 +13,7 @@
+   def convert_header(element, indent)
+     if element.options[:level].to_i == H3_HEADER && indent == TOP_LEVEL_ELEMENT
+       @content_sections << Kramdown::ContentSection.new(
+-        title: generate_id(element.options[:raw_text]),
++        title: element.attr['id'].presence || generate_id(element.options[:raw_text]),
+         header_location: element.options[:location]
+       )
+     end

@@ -1,0 +1,11 @@
+--- /tmp/odin/theodinproject/lib/kramdown/converter/odin_html.rb	2026-11-28 00:22:27.777675939 +0200
++++ /tmp/patched/lib/kramdown/converter/odin_html.rb	2026-11-28 06:00:57.425658742 +0200
+@@ -32,7 +32,7 @@
+ 
+       def convert_header(element, indent)
+         if HEADER_LEVELS_TO_CONVERT.include?(element.options[:level])
+-          heading_id = generate_id(element.options[:raw_text]).parameterize
++          heading_id = element.attr['id'].presence || generate_id(element.options[:raw_text]).parameterize
+           body = "<a#{html_attributes({ href: "##{heading_id}", class: 'anchor-link' })}>#{inner(element, indent)}</a>"
+ 
+           format_as_block_html("h#{element.options[:level]}", { id: heading_id }, body, indent)
