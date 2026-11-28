@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-28T18:01:28Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-28T23:19:25Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,20 +8,20 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **291**
+- لم تُترجم بعد: **283**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **21**
+- اجتازت الفحص الآلي: **29**
 - تحتاج مراجعة بشرية (موسومة): **0**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 30,974 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 41,063 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
 | المقرر | لم تُترجم | اجتازت الفحص | موسومة للمراجعة | روجعت | فاشلة | قديمة |
 |---|---|---|---|---|---|---|
-| `foundations` | 37 | 21 | 0 | 0 | 0 | 0 |
+| `foundations` | 29 | 29 | 0 | 0 | 0 | 0 |
 | `intermediate_html_css` | 22 | 0 | 0 | 0 | 0 | 0 |
 | `advanced_html_css` | 16 | 0 | 0 | 0 | 0 | 0 |
 | `javascript` | 38 | 0 | 0 | 0 | 0 | 0 |
@@ -36,7 +36,11 @@
 
 ## تحذيرات آلية غير حاجبة (تحتاج نظرة بشرية)
 
+- `foundations/introduction/join_the_odin_community.md`: long Latin run (untranslated sentence?): How to be great at asking coding questions
 - `foundations/javascript_basics/problem_solving.md`: long Latin run (untranslated sentence?): What It Is and How to Write It
+- `foundations/tying_it_all_together/conclusion.md`: long Latin run (untranslated sentence?): disabled due to unique and intended lesson structure
+- `foundations/html_css/html_foundations/links_and_images.md`: long Latin run (untranslated sentence?): See the Pen  
+  Image Height and Width Attributes  by TheOdinProject
 
 ## ملاحظات
 

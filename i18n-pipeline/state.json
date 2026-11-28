@@ -1,5 +1,67 @@
 {
  "files": {
+  "foundations/html_css/html_foundations/elements_and_tags.md": {
+   "errors": [],
+   "source_hash": "9071c789729a6eec0dbc3084b916eea5af721da52ff2b8328d09132604829a2e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:17:35Z",
+   "translation_hash": "4066fff3c86e37161d9d7e64c7639e1be44142b287ab1915e6faf747f96549f5",
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
+  },
+  "foundations/html_css/html_foundations/html_boilerplate.md": {
+   "errors": [],
+   "source_hash": "9294e346b7ec0d49abe5b37a4a91bb9f4912cc5028ffe590c7af5070ea658ca3",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:17:35Z",
+   "translation_hash": "3d776534da9cd52dee67424cbaf2a6b05da879a1ba262d1ff27f6c9ddaf081e2",
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
+  },
+  "foundations/html_css/html_foundations/intro_to_html_css.md": {
+   "errors": [],
+   "source_hash": "f659d1fb196e7dadc2620e35e165982100e4da635ffba0bb512f02a394ef6524",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T19:19:44Z",
+   "translation_hash": "cc77e352bbf9d0a39964ae43f606e116aa64bbf45e164b09aba795c3ebe5186a",
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
+  },
+  "foundations/html_css/html_foundations/links_and_images.md": {
+   "errors": [],
+   "source_hash": "21c531b0c4e9fa9bf6a597f160f8a9d8e9093eab97a6c211dafa3ecaf5980198",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:19:20Z",
+   "translation_hash": "140421a39c7c875db6c70f895e52b1b18920d16fa9ce1ad68d12077efa0608fa",
+   "validated_at": "2026-11-28T23:19:20Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): See the Pen  \n  Image Height and Width Attributes  by TheOdinProject"
+   ]
+  },
+  "foundations/html_css/html_foundations/lists.md": {
+   "errors": [],
+   "source_hash": "8790be220a6f6723af9814c60a85b32acdb2150292537a5cae43decf7a37f1de",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:18:10Z",
+   "translation_hash": "1f2838107e0820244694644557ab3888aa864f7267c8f9e9179aeeeee7fc0422",
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
+  },
+  "foundations/html_css/html_foundations/working_with_text.md": {
+   "errors": [],
+   "source_hash": "5f5ca5ee43c74bc462eaa9d9e2e7c9283828393025c88658e7a037a7bfc9867a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:18:10Z",
+   "translation_hash": "79e91f77e676274975c3c206237d64ec289467af9c0a0b7201b3d1c2903ecd67",
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
+  },
   "foundations/installations/command_line_basics.md": {
    "errors": [],
    "source_hash": "9d052b4ab01ca1571bbea9259c8112d4dc7ba597f4ad8fb34803453021dad40a",
@@ -7,7 +69,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T04:02:47Z",
    "translation_hash": "0a06363259e2670f99a40b6e961fd0f64c6fcc86574ba8e44a4ed46816d58c9b",
-   "validated_at": "2026-11-28T17:48:00Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/installations/how_does_the_web_work.md": {
@@ -17,7 +79,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T04:02:06Z",
    "translation_hash": "a8b495301524c8947d940a4ddd0e6e026203c5f6d96785192a563de65ed0a917",
-   "validated_at": "2026-11-28T17:48:00Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/installations/installations.md": {
@@ -27,7 +89,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T04:04:03Z",
    "translation_hash": "fe9c2fe5073c751e3cefd5185d4ff45686a658097f3b771c650d1c76bb600cca",
-   "validated_at": "2026-11-28T17:48:00Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/installations/setting_up_git.md": {
@@ -37,7 +99,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T04:03:21Z",
    "translation_hash": "80a98bf0482c0dce0cf2409605827fde420cddec637ab8f8b1ff005bf95537b6",
-   "validated_at": "2026-11-28T17:48:00Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/installations/text_editors.md": {
@@ -47,7 +109,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T04:02:06Z",
    "translation_hash": "c161034e806cccb518744c7bb5dba556db986a3e62a85d216c3fbcc05533cc0e",
-   "validated_at": "2026-11-28T17:48:00Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/introduction/asking_for_help.md": {
@@ -57,7 +119,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-27T22:38:32Z",
    "translation_hash": "6713bb5e97e7151fab41b701007539d70f9966abeac28024483419eb02abfa79",
-   "validated_at": "2026-11-28T03:59:21Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/introduction/how_this_course_will_work.md": {
@@ -67,7 +129,8 @@
    "status": "auto_validated",
    "translated_at": "2026-11-27T22:37:46Z",
    "translation_hash": "4020f9b9799e0d7230481c4f4d10c27ea398656fd5195af0bf7a2ef8b7f19757",
-   "validated_at": "2026-11-27T22:37:46Z"
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
   },
   "foundations/introduction/introduction_to_web_development.md": {
    "errors": [],
@@ -76,7 +139,8 @@
    "status": "auto_validated",
    "translated_at": "2026-11-27T22:38:32Z",
    "translation_hash": "bc6fc36cecb57c64dd8bdb7af827e5469cd91f5488593784dc60cc0144fc5d53",
-   "validated_at": "2026-11-27T22:38:32Z"
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
   },
   "foundations/introduction/join_the_odin_community.md": {
    "errors": [],
@@ -85,7 +149,10 @@
    "status": "auto_validated",
    "translated_at": "2026-11-27T22:39:42Z",
    "translation_hash": "4e1cf4f8c15f81708c2b9b2a0d28fe74f95379a3416538f64a22eb3b04654ed9",
-   "validated_at": "2026-11-27T22:39:42Z"
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): How to be great at asking coding questions"
+   ]
   },
   "foundations/introduction/motivation_and_mindset.md": {
    "errors": [],
@@ -94,7 +161,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-27T22:41:05Z",
    "translation_hash": "60330933506ea482bc6b61efc71abd32021fd2e4898f8d279552f83ff5254ef0",
-   "validated_at": "2026-11-28T03:59:21Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/clean_code.md": {
@@ -104,7 +171,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T18:00:36Z",
    "translation_hash": "e4fd7cd9551317702ca0743bf5ff47d7610ec936a4b10c46b12e45722904e80f",
-   "validated_at": "2026-11-28T18:00:36Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/data_types_and_conditionals.md": {
@@ -114,7 +181,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T17:52:57Z",
    "translation_hash": "cee754f568a3242e6158decb1047c258d7e15531bc20edfc341a647071d0f98a",
-   "validated_at": "2026-11-28T17:52:57Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/function_basics.md": {
@@ -124,7 +191,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T17:53:32Z",
    "translation_hash": "4d8c5658dec82bc1a99f1a663965fd9945dcd7cf9fe83087040299e27cd00891",
-   "validated_at": "2026-11-28T17:53:38Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/javascript_developer_tools.md": {
@@ -134,7 +201,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T17:53:32Z",
    "translation_hash": "6ef9a5ed367a6614663fcf5d7bd1167a76d3a3448c9ccaac7c1c668b18dc2122",
-   "validated_at": "2026-11-28T17:53:32Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/loops_and_arrays.md": {
@@ -144,7 +211,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T18:01:21Z",
    "translation_hash": "2ee84bbcb222c7d2b1f667dcc0e6fad8873c318b637c4ec1547394024676829e",
-   "validated_at": "2026-11-28T18:01:21Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/object_basics.md": {
@@ -154,7 +221,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T17:59:46Z",
    "translation_hash": "a1cc2a2cb6fc28e3fe000c36ff03868720170e32840144686caf9f7e1b4913b0",
-   "validated_at": "2026-11-28T17:59:46Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/problem_solving.md": {
@@ -164,10 +231,20 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T17:54:19Z",
    "translation_hash": "0b018afa7bbb6350401830f0734631015615a18e883eff3fa26b389e6207716d",
-   "validated_at": "2026-11-28T17:54:25Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": [
     "long Latin run (untranslated sentence?): What It Is and How to Write It"
    ]
+  },
+  "foundations/javascript_basics/project_calculator.md": {
+   "errors": [],
+   "source_hash": "0124b4ab63c6bab560786618d0e5e688b8955aa270a1af7e93258d67ab19bb0d",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T19:19:44Z",
+   "translation_hash": "6438afdca049eb1eb2763917d158d321c2c956f4102f62f2fdaa1c38c5be76da",
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
   },
   "foundations/javascript_basics/project_etch_a_sketch.md": {
    "errors": [],
@@ -176,7 +253,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T17:59:23Z",
    "translation_hash": "1b7ec23aba48b9d68c82b19110c83179d99964f6d2d578203518edcc57d5f058",
-   "validated_at": "2026-11-28T17:59:23Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/project_rock_paper_scissors.md": {
@@ -186,7 +263,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T17:59:23Z",
    "translation_hash": "0facd774a781acc137717e794173e9236b403b3fdb16f686738cdd9f9edac501",
-   "validated_at": "2026-11-28T17:59:23Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/understanding_errors.md": {
@@ -196,7 +273,7 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T17:54:59Z",
    "translation_hash": "2ad74311a69e9e107288820ab6b28172e7ef330dec10f5b4f88fa55a2b83915b",
-   "validated_at": "2026-11-28T17:54:59Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
   "foundations/javascript_basics/variables_and_operators.md": {
@@ -206,8 +283,20 @@
    "status": "auto_validated",
    "translated_at": "2026-11-28T17:52:34Z",
    "translation_hash": "f034ecd8af693f6558f0344b8a876e6d0c26456c96cfa37685282873e2e2658a",
-   "validated_at": "2026-11-28T17:52:39Z",
+   "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
+  },
+  "foundations/tying_it_all_together/conclusion.md": {
+   "errors": [],
+   "source_hash": "5962848716f2c8be64be084be6fc47a0129f4a2e8b48a47680ff7bf582e82c07",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T19:19:44Z",
+   "translation_hash": "1f268a808b4ff238826c11c214fef9f2a06f335eea17098e8338d0d44b92973d",
+   "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): disabled due to unique and intended lesson structure"
+   ]
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"

@@ -119,7 +119,10 @@ def kramdown_ids(heading_texts):
             g = f"{g}-{used[g]}"
         else:
             used[g] = 0
-        ids.append(re.sub(r"[^a-z0-9\-_]+", "-", g).strip("-") or "section")
+        # ActiveSupport parameterize: non-alnum runs -> "-", collapse repeated separators, trim
+        pid = re.sub(r"[^a-z0-9\-_]+", "-", g)
+        pid = re.sub(r"-{2,}", "-", pid).strip("-")
+        ids.append(pid or "section")
     return ids
 
 
