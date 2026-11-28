@@ -97,6 +97,16 @@
    "validated_at": "2026-11-28T03:59:21Z",
    "warnings": []
   },
+  "foundations/javascript_basics/clean_code.md": {
+   "errors": [],
+   "source_hash": "45fe6f905cdd04d72a85f595c33289bba8813fecc9e36b9075e0d147953e142f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T18:00:36Z",
+   "translation_hash": "e4fd7cd9551317702ca0743bf5ff47d7610ec936a4b10c46b12e45722904e80f",
+   "validated_at": "2026-11-28T18:00:36Z",
+   "warnings": []
+  },
   "foundations/javascript_basics/data_types_and_conditionals.md": {
    "errors": [],
    "source_hash": "c200a9d79330dd079ffc4f46fb5cd4a216958bc1be80685912093df8371f1d17",
@@ -127,6 +137,26 @@
    "validated_at": "2026-11-28T17:53:32Z",
    "warnings": []
   },
+  "foundations/javascript_basics/loops_and_arrays.md": {
+   "errors": [],
+   "source_hash": "b308685f524522ee6ccfc135fce2dc1a742f5c2d7305220409f6b90df3344b8c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T18:01:21Z",
+   "translation_hash": "2ee84bbcb222c7d2b1f667dcc0e6fad8873c318b637c4ec1547394024676829e",
+   "validated_at": "2026-11-28T18:01:21Z",
+   "warnings": []
+  },
+  "foundations/javascript_basics/object_basics.md": {
+   "errors": [],
+   "source_hash": "9c2ee497103aee431cbd01df7663f345f496fc24a331432e22c40c18d3b1cc42",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T17:59:46Z",
+   "translation_hash": "a1cc2a2cb6fc28e3fe000c36ff03868720170e32840144686caf9f7e1b4913b0",
+   "validated_at": "2026-11-28T17:59:46Z",
+   "warnings": []
+  },
   "foundations/javascript_basics/problem_solving.md": {
    "errors": [],
    "source_hash": "636835f4a6661a0367721020052a8c78c2a38409c03d23cda571607dba7eb991",
@@ -138,6 +168,26 @@
    "warnings": [
     "long Latin run (untranslated sentence?): What It Is and How to Write It"
    ]
+  },
+  "foundations/javascript_basics/project_etch_a_sketch.md": {
+   "errors": [],
+   "source_hash": "8ec077f6f02a4518c6636e8689716b325c39d6ac4a159e6257363c570e2da00c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T17:59:23Z",
+   "translation_hash": "1b7ec23aba48b9d68c82b19110c83179d99964f6d2d578203518edcc57d5f058",
+   "validated_at": "2026-11-28T17:59:23Z",
+   "warnings": []
+  },
+  "foundations/javascript_basics/project_rock_paper_scissors.md": {
+   "errors": [],
+   "source_hash": "687c127d90f2353ef0ee62773312437c023c9bd495ae23fce49cd54164da807b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T17:59:23Z",
+   "translation_hash": "0facd774a781acc137717e794173e9236b403b3fdb16f686738cdd9f9edac501",
+   "validated_at": "2026-11-28T17:59:23Z",
+   "warnings": []
   },
   "foundations/javascript_basics/understanding_errors.md": {
    "errors": [],
