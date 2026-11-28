@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-28T23:23:42Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-28T23:30:53Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,20 +8,20 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **279**
+- لم تُترجم بعد: **274**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **33**
+- اجتازت الفحص الآلي: **38**
 - تحتاج مراجعة بشرية (موسومة): **0**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 47,617 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 53,368 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
 | المقرر | لم تُترجم | اجتازت الفحص | موسومة للمراجعة | روجعت | فاشلة | قديمة |
 |---|---|---|---|---|---|---|
-| `foundations` | 25 | 33 | 0 | 0 | 0 | 0 |
+| `foundations` | 20 | 38 | 0 | 0 | 0 | 0 |
 | `intermediate_html_css` | 22 | 0 | 0 | 0 | 0 | 0 |
 | `advanced_html_css` | 16 | 0 | 0 | 0 | 0 | 0 |
 | `javascript` | 38 | 0 | 0 | 0 | 0 | 0 |
@@ -42,6 +42,8 @@
 - `foundations/html_css/html_foundations/links_and_images.md`: long Latin run (untranslated sentence?): See the Pen  
   Image Height and Width Attributes  by TheOdinProject
 - `foundations/html_css/html_foundations/project_recipes.md`: long Latin run (untranslated sentence?): this header gets referenced in   If you change it | long Latin run (untranslated sentence?): make sure to make a corresponding change there as well
+- `foundations/html_css/flexbox/flexbox_intro.md`: long Latin run (untranslated sentence?): See the Pen  
+  first flex example  by TheOdinProject
 
 ## ملاحظات
 

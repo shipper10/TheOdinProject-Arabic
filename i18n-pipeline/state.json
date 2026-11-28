@@ -1,5 +1,15 @@
 {
  "files": {
+  "foundations/html_css/css_foundations/block_and_inline.md": {
+   "errors": [],
+   "source_hash": "fd601f862b2a77c3d3e9eb0fc78366d4981026dc2ce2b02db6e666adde3b1b81",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:29:51Z",
+   "translation_hash": "435ded9606b49da99ccc4a11be6e9aa6e866011af5f6c6160c0337dff8a85cad",
+   "validated_at": "2026-11-28T23:29:51Z",
+   "warnings": []
+  },
   "foundations/html_css/css_foundations/inspecting_html_and_css.md": {
    "errors": [],
    "source_hash": "3d18c31863fbeb7b9f8c1c2b3ded19c6ac0072eac177e9bca66da9e0881ab9a5",
@@ -29,6 +39,48 @@
    "translation_hash": "ee86fc2b192bd245fc869fc72c6d819b0924f863167cdecb7692d79f23ba06bf",
    "validated_at": "2026-11-28T23:22:27Z",
    "warnings": []
+  },
+  "foundations/html_css/css_foundations/the_cascade.md": {
+   "errors": [],
+   "source_hash": "6cfd88e3fbbfbe7309df911c12769b709d35ebcf5dd31d6c0c6f00a2b86b4895",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:29:51Z",
+   "translation_hash": "3288718b5d3ba7c74f27f55a8a66baacf6429444db7084d15daf9302332f98a7",
+   "validated_at": "2026-11-28T23:29:51Z",
+   "warnings": []
+  },
+  "foundations/html_css/flexbox/flexbox_axes.md": {
+   "errors": [],
+   "source_hash": "8572579e61511713e492452b07cce80be496b7cffa3d6d1914ec0a6f7ec64f93",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:30:26Z",
+   "translation_hash": "4cd52645dc248471bed66af2929c0927a75dcfee820214f69c71a95602555165",
+   "validated_at": "2026-11-28T23:30:26Z",
+   "warnings": []
+  },
+  "foundations/html_css/flexbox/flexbox_growing_and_shrinking.md": {
+   "errors": [],
+   "source_hash": "36017213ff65df0f0cefe7e34708b19958650831831feb68807ce28aa74503de",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:30:48Z",
+   "translation_hash": "930bfc1b57d7eddbe7c2792437310d8b21e1bf9131724f4bfa77dda1926c0fc5",
+   "validated_at": "2026-11-28T23:30:48Z",
+   "warnings": []
+  },
+  "foundations/html_css/flexbox/flexbox_intro.md": {
+   "errors": [],
+   "source_hash": "1b6799e0c3296325ad452f5f9f063a9085edd49902ae379c0705446391ce7def",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:30:26Z",
+   "translation_hash": "7aa8fbc7443ad653b335ec96da1413da4159f2c48244ac86c3aa5004f00d1773",
+   "validated_at": "2026-11-28T23:30:26Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): See the Pen  \n  first flex example  by TheOdinProject"
+   ]
   },
   "foundations/html_css/html_foundations/elements_and_tags.md": {
    "errors": [],
