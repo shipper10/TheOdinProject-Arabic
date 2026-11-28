@@ -96,6 +96,68 @@
    "translation_hash": "60330933506ea482bc6b61efc71abd32021fd2e4898f8d279552f83ff5254ef0",
    "validated_at": "2026-11-28T03:59:21Z",
    "warnings": []
+  },
+  "foundations/javascript_basics/data_types_and_conditionals.md": {
+   "errors": [],
+   "source_hash": "c200a9d79330dd079ffc4f46fb5cd4a216958bc1be80685912093df8371f1d17",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T17:52:57Z",
+   "translation_hash": "cee754f568a3242e6158decb1047c258d7e15531bc20edfc341a647071d0f98a",
+   "validated_at": "2026-11-28T17:52:57Z",
+   "warnings": []
+  },
+  "foundations/javascript_basics/function_basics.md": {
+   "errors": [],
+   "source_hash": "ad3e083dc03b5b917bf9face48b38ad3913d2b46814e5ffac452eba80c0fab09",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T17:53:32Z",
+   "translation_hash": "4d8c5658dec82bc1a99f1a663965fd9945dcd7cf9fe83087040299e27cd00891",
+   "validated_at": "2026-11-28T17:53:38Z",
+   "warnings": []
+  },
+  "foundations/javascript_basics/javascript_developer_tools.md": {
+   "errors": [],
+   "source_hash": "813d3f4b3779b855be364b7900ea3becf35ac5e4a50ad5376ee1ade3f46e1af7",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T17:53:32Z",
+   "translation_hash": "6ef9a5ed367a6614663fcf5d7bd1167a76d3a3448c9ccaac7c1c668b18dc2122",
+   "validated_at": "2026-11-28T17:53:32Z",
+   "warnings": []
+  },
+  "foundations/javascript_basics/problem_solving.md": {
+   "errors": [],
+   "source_hash": "636835f4a6661a0367721020052a8c78c2a38409c03d23cda571607dba7eb991",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T17:54:19Z",
+   "translation_hash": "0b018afa7bbb6350401830f0734631015615a18e883eff3fa26b389e6207716d",
+   "validated_at": "2026-11-28T17:54:25Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): What It Is and How to Write It"
+   ]
+  },
+  "foundations/javascript_basics/understanding_errors.md": {
+   "errors": [],
+   "source_hash": "cac38c4a9944bec56f26bc42d06501fa8c5340d8af544080a8cd618fe82d6d96",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T17:54:59Z",
+   "translation_hash": "2ad74311a69e9e107288820ab6b28172e7ef330dec10f5b4f88fa55a2b83915b",
+   "validated_at": "2026-11-28T17:54:59Z",
+   "warnings": []
+  },
+  "foundations/javascript_basics/variables_and_operators.md": {
+   "errors": [],
+   "source_hash": "5d937eddfdff44390cc7a72cb8727bf58b9ae98337ca0c785c52e4588b8b4e6b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T17:52:34Z",
+   "translation_hash": "f034ecd8af693f6558f0344b8a876e6d0c26456c96cfa37685282873e2e2658a",
+   "validated_at": "2026-11-28T17:52:39Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
