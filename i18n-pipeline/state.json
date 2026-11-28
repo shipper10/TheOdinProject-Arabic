@@ -1,5 +1,35 @@
 {
  "files": {
+  "foundations/html_css/css_foundations/inspecting_html_and_css.md": {
+   "errors": [],
+   "source_hash": "3d18c31863fbeb7b9f8c1c2b3ded19c6ac0072eac177e9bca66da9e0881ab9a5",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:22:27Z",
+   "translation_hash": "61f419c03b1000158428a15d2515eff9a626956634acc5db3f7437bad3e7ee6b",
+   "validated_at": "2026-11-28T23:22:27Z",
+   "warnings": []
+  },
+  "foundations/html_css/css_foundations/intro_to_css.md": {
+   "errors": [],
+   "source_hash": "ed67fcbcdaf3111c1fb656c01e1fceb8ff6bf13f571d8a2c5c12cba1d360e6ba",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:23:29Z",
+   "translation_hash": "6989a6a5a540ecc9abd631e8ff23b6510f9342455765440bccc33f9cd09063ea",
+   "validated_at": "2026-11-28T23:23:38Z",
+   "warnings": []
+  },
+  "foundations/html_css/css_foundations/the_box_model.md": {
+   "errors": [],
+   "source_hash": "51f77e5aafec01f8e4ba8c9e52d4652167d835890a8fcefc2ef8be060dfec6a2",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:22:27Z",
+   "translation_hash": "ee86fc2b192bd245fc869fc72c6d819b0924f863167cdecb7692d79f23ba06bf",
+   "validated_at": "2026-11-28T23:22:27Z",
+   "warnings": []
+  },
   "foundations/html_css/html_foundations/elements_and_tags.md": {
    "errors": [],
    "source_hash": "9071c789729a6eec0dbc3084b916eea5af721da52ff2b8328d09132604829a2e",
@@ -51,6 +81,19 @@
    "translation_hash": "1f2838107e0820244694644557ab3888aa864f7267c8f9e9179aeeeee7fc0422",
    "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
+  },
+  "foundations/html_css/html_foundations/project_recipes.md": {
+   "errors": [],
+   "source_hash": "1b6cac4c08550c150888f8c13d75c9007c167742cce39d45b56f5a91c3c3375f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T23:22:27Z",
+   "translation_hash": "2d72232aa3300c28e6a0720a04eb03ffc15299f20737303262630784f96eaa0c",
+   "validated_at": "2026-11-28T23:22:27Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): this header gets referenced in   If you change it",
+    "long Latin run (untranslated sentence?): make sure to make a corresponding change there as well"
+   ]
   },
   "foundations/html_css/html_foundations/working_with_text.md": {
    "errors": [],
