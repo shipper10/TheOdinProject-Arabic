@@ -1,5 +1,55 @@
 {
  "files": {
+  "foundations/installations/command_line_basics.md": {
+   "errors": [],
+   "source_hash": "9d052b4ab01ca1571bbea9259c8112d4dc7ba597f4ad8fb34803453021dad40a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T04:02:47Z",
+   "translation_hash": "0a06363259e2670f99a40b6e961fd0f64c6fcc86574ba8e44a4ed46816d58c9b",
+   "validated_at": "2026-11-28T17:48:00Z",
+   "warnings": []
+  },
+  "foundations/installations/how_does_the_web_work.md": {
+   "errors": [],
+   "source_hash": "b95192604e2d697207b5723a318a7b53604886ebab72fb2489e73ebd317a99f5",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T04:02:06Z",
+   "translation_hash": "a8b495301524c8947d940a4ddd0e6e026203c5f6d96785192a563de65ed0a917",
+   "validated_at": "2026-11-28T17:48:00Z",
+   "warnings": []
+  },
+  "foundations/installations/installations.md": {
+   "errors": [],
+   "source_hash": "972b5892df337f48cc77757481f7e730ccdab35440b26e38a18e97817ee9cb3f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T04:04:03Z",
+   "translation_hash": "fe9c2fe5073c751e3cefd5185d4ff45686a658097f3b771c650d1c76bb600cca",
+   "validated_at": "2026-11-28T17:48:00Z",
+   "warnings": []
+  },
+  "foundations/installations/setting_up_git.md": {
+   "errors": [],
+   "source_hash": "53c4dfe379fbdcc32d47e97371fe950921ecc491adfab33a7223c4704a953f31",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T04:03:21Z",
+   "translation_hash": "80a98bf0482c0dce0cf2409605827fde420cddec637ab8f8b1ff005bf95537b6",
+   "validated_at": "2026-11-28T17:48:00Z",
+   "warnings": []
+  },
+  "foundations/installations/text_editors.md": {
+   "errors": [],
+   "source_hash": "4fbd90bfc03829e485889cd4458544b8ad6727e174a4c4a923baa799e5dfbbb6",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-28T04:02:06Z",
+   "translation_hash": "c161034e806cccb518744c7bb5dba556db986a3e62a85d216c3fbcc05533cc0e",
+   "validated_at": "2026-11-28T17:48:00Z",
+   "warnings": []
+  },
   "foundations/introduction/asking_for_help.md": {
    "errors": [],
    "source_hash": "7bdf2fb7f8388619491d0983625be182df47846632527652898a40cd808ea77a",

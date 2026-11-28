@@ -98,7 +98,7 @@ def split_code(text):
     return prose, blocks
 
 
-HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*$")
+HEADING = re.compile(r"^[ \t]*(#{1,6})\s+(.*?)\s*$")  # indented headings (inside list items) are real headings for kramdown
 IAL_ID = re.compile(r"\s*\{#[A-Za-z0-9_-]+\}\s*$")
 
 
@@ -148,7 +148,8 @@ def inject_ids(en_text, ar_text):
             if h:
                 lvl = len(h.group(1))
                 if idx in id_by_index and lvl in (3, 4):
-                    l = f"{h.group(1)} {strip_ial(h.group(2))} {{#{id_by_index[idx]}}}"
+                    indent = l[: len(l) - len(l.lstrip(" \t"))]
+                    l = f"{indent}{h.group(1)} {strip_ial(h.group(2))} {{#{id_by_index[idx]}}}"
                 idx += 1
         out.append(l)
     return "\n".join(out)
