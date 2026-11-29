@@ -540,6 +540,26 @@
    "validated_at": "2026-11-29T14:26:13Z",
    "warnings": []
   },
+  "intermediate_html_css/intermediate_css_concepts/browser_compatibility.md": {
+   "errors": [],
+   "source_hash": "88665898691a54ea6462db405324f67738cb1929802e639f1fdfa981e61f484d",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:29:06Z",
+   "translation_hash": "d89741e59115b2ba1449796971ba8aed3d48c2ce90b649dc340e958a18428c05",
+   "validated_at": "2026-11-29T14:29:06Z",
+   "warnings": []
+  },
+  "intermediate_html_css/intermediate_css_concepts/css_functions.md": {
+   "errors": [],
+   "source_hash": "81a159cc84df7dfb673d267cce600efe183b8c314e49c90dd3ee064db38290fd",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:28:17Z",
+   "translation_hash": "7cef7aa781b06f22ce07cfd517ef04c070ed8e52759337b7c7e710dd9e89664e",
+   "validated_at": "2026-11-29T14:28:17Z",
+   "warnings": []
+  },
   "intermediate_html_css/intermediate_css_concepts/css_units.md": {
    "errors": [],
    "source_hash": "5eb947700212d845d475ff0878943c7cc4b9b3d8bb195cc7e50790a0dcdebb6e",
@@ -548,6 +568,16 @@
    "translated_at": "2026-11-29T14:23:38Z",
    "translation_hash": "21decdb3c7de50e498568a0c1687fad5c04e4dd8f552521a1972aa4a1a9f16ba",
    "validated_at": "2026-11-29T14:23:38Z",
+   "warnings": []
+  },
+  "intermediate_html_css/intermediate_css_concepts/custom_properties.md": {
+   "errors": [],
+   "source_hash": "9d6b60f83f8e209ef7c7bbbe5ac9e9b03be948e7187aa390574e41771e6baef3",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:28:17Z",
+   "translation_hash": "533958fbf026e788a2246d207ebe2a08ebbe381e7f34a925dd5ceb64d1378696",
+   "validated_at": "2026-11-29T14:28:17Z",
    "warnings": []
   },
   "intermediate_html_css/intermediate_css_concepts/default_styles.md": {
@@ -561,6 +591,16 @@
    "warnings": [
     "long Latin run (untranslated sentence?): Making the case for CSS normalize and reset stylesheets in"
    ]
+  },
+  "intermediate_html_css/intermediate_css_concepts/frameworks_and_preprocessors.md": {
+   "errors": [],
+   "source_hash": "ba3e0ee0f915fdeb3a0f320efd1e93694b6523345103b40505aac2d45b6848bb",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:29:06Z",
+   "translation_hash": "e8a5d64664a894526fc517401e3e29c246bc22c436f760ebf4ed2914afabe839",
+   "validated_at": "2026-11-29T14:29:06Z",
+   "warnings": []
   },
   "intermediate_html_css/intermediate_css_concepts/more_css_properties.md": {
    "errors": [],
