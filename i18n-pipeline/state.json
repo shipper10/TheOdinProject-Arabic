@@ -87,6 +87,36 @@
     "long Latin run (untranslated sentence?): password must be at least ten characters long"
    ]
   },
+  "advanced_html_css/animation/keyframes.md": {
+   "errors": [],
+   "source_hash": "e9c6adbd38051504244efc3f3542c0b95d9aa592c179ded7827bc657dc8ec695",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:39:57Z",
+   "translation_hash": "00434a4affdbdbd72e3d0aa474e536bea1e49d4207cb5d68e62c5240a35a4bc9",
+   "validated_at": "2026-11-29T14:40:03Z",
+   "warnings": []
+  },
+  "advanced_html_css/animation/transforms.md": {
+   "errors": [],
+   "source_hash": "9ecabf818202706faa4f41639edbe6434d6da3233806f44f8f5c4163b3eed0c3",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:39:09Z",
+   "translation_hash": "5b62c5d536ab4086fc7480a040d63e6c1368af2bf8d308fc72f84b4e98682df7",
+   "validated_at": "2026-11-29T14:39:09Z",
+   "warnings": []
+  },
+  "advanced_html_css/animation/transitions.md": {
+   "errors": [],
+   "source_hash": "e761f1c067eef06b02da3a68ee545e558fb6c2e09351bee664e82ba8d640085f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:39:31Z",
+   "translation_hash": "8e5b6c8b609741e02fffb6a3148a7d0ec97b769881ac002dd155e2b1b6d52742",
+   "validated_at": "2026-11-29T14:39:31Z",
+   "warnings": []
+  },
   "foundations/html_css/css_foundations/block_and_inline.md": {
    "errors": [],
    "source_hash": "fd601f862b2a77c3d3e9eb0fc78366d4981026dc2ce2b02db6e666adde3b1b81",
