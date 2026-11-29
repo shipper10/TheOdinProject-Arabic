@@ -552,6 +552,26 @@
     "long Latin run (untranslated sentence?): Making the case for CSS normalize and reset stylesheets in"
    ]
   },
+  "intermediate_html_css/intermediate_css_concepts/more_css_properties.md": {
+   "errors": [],
+   "source_hash": "7bb6c2bcb1ec0b0a3b48a9bfcc92a035502a4c4b63fea521387373021ec555b7",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:25:04Z",
+   "translation_hash": "82abc3af97b62a1336215ac78d5d8d424e67105ed2e982fca28d1e9bace12c67",
+   "validated_at": "2026-11-29T14:25:04Z",
+   "warnings": []
+  },
+  "intermediate_html_css/intermediate_css_concepts/more_text_styles.md": {
+   "errors": [],
+   "source_hash": "9e1166c7c8e0aea63b62caaee3ef22ca84b46906fe04b016809175c9a463ca1e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:25:04Z",
+   "translation_hash": "956a072205ab46e1b1046df73a944d9776d6f52f469d694d99b914719fad0678",
+   "validated_at": "2026-11-29T14:25:04Z",
+   "warnings": []
+  },
   "intermediate_html_css/intermediate_html_concepts/introduction.md": {
    "errors": [],
    "source_hash": "d79a8f3c30a5fd407af88d07f376257f8ba5c3b1bba15a516d182181827d86a0",
