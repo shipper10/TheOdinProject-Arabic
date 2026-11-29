@@ -560,6 +560,39 @@
     "long Latin run (untranslated sentence?): disabled due to unique and intended lesson structure"
    ]
   },
+  "intermediate_html_css/forms/form_basics.md": {
+   "errors": [],
+   "source_hash": "00ddd100131e37a2f4089fa8d26b7176c19887b3f368698cd34ca508ccddad5a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:45:45Z",
+   "translation_hash": "599c750cd2ebc7622d85d04048593ab286af99f7dd3bf65c8b48131d08be7e39",
+   "validated_at": "2026-11-29T19:45:45Z",
+   "warnings": []
+  },
+  "intermediate_html_css/forms/form_validations.md": {
+   "errors": [],
+   "source_hash": "e0802d5f78406324554690213fedda4ef29094147ffbe9b97f644e05707fb26d",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:46:29Z",
+   "translation_hash": "783f420229c86810850dcd76e966b702f8dbf5efaaa3de7f3df07da967bb8a6a",
+   "validated_at": "2026-11-29T19:46:29Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Constraint validation is only applied when the value is changed by the",
+    "long Latin run (untranslated sentence?): Complete Guide to HTML Forms and Constraint Validation Guide"
+   ]
+  },
+  "intermediate_html_css/forms/project_sign_up_form.md": {
+   "errors": [],
+   "source_hash": "c4c5c5877d9845b6ecb274b6cc00564d3fbe19cfaf0b05e3d61512fce2e1ceb5",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:46:29Z",
+   "translation_hash": "2d041ae192004ef46e405cbd4fd9a3957d2a3d6785a092a11b243e44da21f550",
+   "validated_at": "2026-11-29T19:46:29Z",
+   "warnings": []
+  },
   "intermediate_html_css/intermediate_css_concepts/advanced_selectors.md": {
    "errors": [],
    "source_hash": "ef4a51524a4f9d2c47f2b261c073e66ddd83905a6e34f7b4968c9f5cd8ce525f",

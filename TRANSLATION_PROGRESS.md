@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-29T14:40:09Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-29T19:46:35Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,21 +8,21 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **245**
+- لم تُترجم بعد: **242**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **67**
+- اجتازت الفحص الآلي: **70**
 - تحتاج مراجعة بشرية (موسومة): **0**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 88,295 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 94,785 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
 | المقرر | لم تُترجم | اجتازت الفحص | موسومة للمراجعة | روجعت | فاشلة | قديمة |
 |---|---|---|---|---|---|---|
 | `foundations` | 15 | 43 | 0 | 0 | 0 | 0 |
-| `intermediate_html_css` | 9 | 13 | 0 | 0 | 0 | 0 |
+| `intermediate_html_css` | 6 | 16 | 0 | 0 | 0 | 0 |
 | `advanced_html_css` | 5 | 11 | 0 | 0 | 0 | 0 |
 | `javascript` | 38 | 0 | 0 | 0 | 0 | 0 |
 | `nodeJS` | 28 | 0 | 0 | 0 | 0 | 0 |
@@ -52,6 +52,7 @@
 - `intermediate_html_css/intermediate_html_concepts/tables.md`: long Latin run (untranslated sentence?): See the Pen  
   HTML Tables Example  by TheOdinProject
 - `intermediate_html_css/intermediate_css_concepts/default_styles.md`: long Latin run (untranslated sentence?): Making the case for CSS normalize and reset stylesheets in
+- `intermediate_html_css/forms/form_validations.md`: long Latin run (untranslated sentence?): Constraint validation is only applied when the value is changed by the | long Latin run (untranslated sentence?): Complete Guide to HTML Forms and Constraint Validation Guide
 
 ## ملاحظات
 
