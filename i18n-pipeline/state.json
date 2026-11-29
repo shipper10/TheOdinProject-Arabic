@@ -530,6 +530,16 @@
     "long Latin run (untranslated sentence?): disabled due to unique and intended lesson structure"
    ]
   },
+  "intermediate_html_css/intermediate_css_concepts/advanced_selectors.md": {
+   "errors": [],
+   "source_hash": "ef4a51524a4f9d2c47f2b261c073e66ddd83905a6e34f7b4968c9f5cd8ce525f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:26:13Z",
+   "translation_hash": "5bf0ddf81ecd3f6cad4ccb1dce1ee40e5b595bb50b8096823348710a9e12cd85",
+   "validated_at": "2026-11-29T14:26:13Z",
+   "warnings": []
+  },
   "intermediate_html_css/intermediate_css_concepts/css_units.md": {
    "errors": [],
    "source_hash": "5eb947700212d845d475ff0878943c7cc4b9b3d8bb195cc7e50790a0dcdebb6e",
@@ -570,6 +580,16 @@
    "translated_at": "2026-11-29T14:25:04Z",
    "translation_hash": "956a072205ab46e1b1046df73a944d9776d6f52f469d694d99b914719fad0678",
    "validated_at": "2026-11-29T14:25:04Z",
+   "warnings": []
+  },
+  "intermediate_html_css/intermediate_css_concepts/positioning.md": {
+   "errors": [],
+   "source_hash": "bac6bb97560ad6e12cd2ccf410751b6dce47aad76b5433f18a7eeaeadac4ab34",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:25:26Z",
+   "translation_hash": "0159b25fe2461f587ec2b12e2d5e48aa488781e843207e5a390cf1438f676345",
+   "validated_at": "2026-11-29T14:26:13Z",
    "warnings": []
   },
   "intermediate_html_css/intermediate_html_concepts/introduction.md": {
