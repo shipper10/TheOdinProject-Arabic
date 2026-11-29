@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-29T08:36:10Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-29T14:23:43Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,22 +8,22 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **263**
+- لم تُترجم بعد: **256**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **49**
+- اجتازت الفحص الآلي: **56**
 - تحتاج مراجعة بشرية (موسومة): **0**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 67,147 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 73,283 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
 | المقرر | لم تُترجم | اجتازت الفحص | موسومة للمراجعة | روجعت | فاشلة | قديمة |
 |---|---|---|---|---|---|---|
 | `foundations` | 15 | 43 | 0 | 0 | 0 | 0 |
-| `intermediate_html_css` | 22 | 0 | 0 | 0 | 0 | 0 |
-| `advanced_html_css` | 10 | 6 | 0 | 0 | 0 | 0 |
+| `intermediate_html_css` | 17 | 5 | 0 | 0 | 0 | 0 |
+| `advanced_html_css` | 8 | 8 | 0 | 0 | 0 | 0 |
 | `javascript` | 38 | 0 | 0 | 0 | 0 | 0 |
 | `nodeJS` | 28 | 0 | 0 | 0 | 0 | 0 |
 | `react` | 29 | 0 | 0 | 0 | 0 | 0 |
@@ -46,6 +46,12 @@
   first flex example  by TheOdinProject
 - `advanced_html_css/accessibility/semantic_html.md`: long Latin run (untranslated sentence?): How a typical Odin lesson uses semantic HTML by including the nav
 - `advanced_html_css/accessibility/meaningful_text.md`: long Latin run (untranslated sentence?): Must include at least one uppercase letter and one number | long Latin run (untranslated sentence?): Usable and Accessible Form Validation and Error Recovery
+- `advanced_html_css/accessibility/wai_aria.md`: long Latin run (untranslated sentence?): password must be at least ten characters long
+- `intermediate_html_css/intermediate_html_concepts/svgs.md`: long Latin run (untranslated sentence?): See the Pen  
+  Simple SVG Example  by TheOdinProject
+- `intermediate_html_css/intermediate_html_concepts/tables.md`: long Latin run (untranslated sentence?): See the Pen  
+  HTML Tables Example  by TheOdinProject
+- `intermediate_html_css/intermediate_css_concepts/default_styles.md`: long Latin run (untranslated sentence?): Making the case for CSS normalize and reset stylesheets in
 
 ## ملاحظات
 

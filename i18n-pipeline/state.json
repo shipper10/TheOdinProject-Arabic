@@ -1,5 +1,15 @@
 {
  "files": {
+  "advanced_html_css/accessibility/accessibility_auditing.md": {
+   "errors": [],
+   "source_hash": "f9c0a1963aae5778077b890c1a359be57bf558b3880823ce2a96212ebf24ca87",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:22:18Z",
+   "translation_hash": "cbb0df6e6b0d70409ee0366c9df7bb94e44f2bcad7954f32ff280f8e1d0802e5",
+   "validated_at": "2026-11-29T14:22:18Z",
+   "warnings": []
+  },
   "advanced_html_css/accessibility/accessible_colors.md": {
    "errors": [],
    "source_hash": "58c5147a48fea6e71c3a42f3632b3fa31ffe3f3549d1846a752ab253d9ecaaa8",
@@ -64,6 +74,18 @@
    "translation_hash": "2a9aa0138460f53a6283a701d7f57ef85eac45903758242024cf7279eff71335",
    "validated_at": "2026-11-29T08:34:16Z",
    "warnings": []
+  },
+  "advanced_html_css/accessibility/wai_aria.md": {
+   "errors": [],
+   "source_hash": "b23d74f5992eb78863f335e8a6a4a5a7929ca5416b58d55b2aee7d5b7469f7ca",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:22:18Z",
+   "translation_hash": "4f50303581f77cf0eb46b5e3c7f5b891236ad00ce4137804db4d065c6a2d08a9",
+   "validated_at": "2026-11-29T14:22:23Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): password must be at least ten characters long"
+   ]
   },
   "foundations/html_css/css_foundations/block_and_inline.md": {
    "errors": [],
@@ -506,6 +528,62 @@
    "validated_at": "2026-11-28T23:18:26Z",
    "warnings": [
     "long Latin run (untranslated sentence?): disabled due to unique and intended lesson structure"
+   ]
+  },
+  "intermediate_html_css/intermediate_css_concepts/css_units.md": {
+   "errors": [],
+   "source_hash": "5eb947700212d845d475ff0878943c7cc4b9b3d8bb195cc7e50790a0dcdebb6e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:23:38Z",
+   "translation_hash": "21decdb3c7de50e498568a0c1687fad5c04e4dd8f552521a1972aa4a1a9f16ba",
+   "validated_at": "2026-11-29T14:23:38Z",
+   "warnings": []
+  },
+  "intermediate_html_css/intermediate_css_concepts/default_styles.md": {
+   "errors": [],
+   "source_hash": "7a5a63fa654931a3a641cecad1b7094f6290be76317b8cd4a58c070f954142d1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:22:50Z",
+   "translation_hash": "c83cfad5436e1471042bc787dc991e0f893659f785e7108d906916365d24137f",
+   "validated_at": "2026-11-29T14:22:50Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Making the case for CSS normalize and reset stylesheets in"
+   ]
+  },
+  "intermediate_html_css/intermediate_html_concepts/introduction.md": {
+   "errors": [],
+   "source_hash": "d79a8f3c30a5fd407af88d07f376257f8ba5c3b1bba15a516d182181827d86a0",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:22:50Z",
+   "translation_hash": "272de1d7668e152cb8af5b2e310eaeb3382b9b11cbb98dff5119f59560649b2d",
+   "validated_at": "2026-11-29T14:22:50Z",
+   "warnings": []
+  },
+  "intermediate_html_css/intermediate_html_concepts/svgs.md": {
+   "errors": [],
+   "source_hash": "8f1fcf6afc54acfcc41c8b76f629af466391c5c199c657133da60809ec4f7e73",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:23:38Z",
+   "translation_hash": "c3ab2111857c346db6d8e2129a8baf21e85fdda26957dad70ad548b04d16a975",
+   "validated_at": "2026-11-29T14:23:38Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): See the Pen  \n  Simple SVG Example  by TheOdinProject"
+   ]
+  },
+  "intermediate_html_css/intermediate_html_concepts/tables.md": {
+   "errors": [],
+   "source_hash": "f15de7c5a880e3d5e5d304c3a4e08a5ea0f83ecf3a6fad0054ba383e41207f45",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T14:22:50Z",
+   "translation_hash": "25a1a917f8978ef6dccaf5a7e73ded4f740072fc53fc682a4dfc1fd0cd0fab0c",
+   "validated_at": "2026-11-29T14:22:50Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): See the Pen  \n  HTML Tables Example  by TheOdinProject"
    ]
   }
  },
