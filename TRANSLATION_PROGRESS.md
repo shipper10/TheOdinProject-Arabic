@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-29T08:12:10Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-29T08:36:10Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,14 +8,14 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **269**
+- لم تُترجم بعد: **263**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **43**
+- اجتازت الفحص الآلي: **49**
 - تحتاج مراجعة بشرية (موسومة): **0**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 60,517 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 67,147 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
@@ -23,7 +23,7 @@
 |---|---|---|---|---|---|---|
 | `foundations` | 15 | 43 | 0 | 0 | 0 | 0 |
 | `intermediate_html_css` | 22 | 0 | 0 | 0 | 0 | 0 |
-| `advanced_html_css` | 16 | 0 | 0 | 0 | 0 | 0 |
+| `advanced_html_css` | 10 | 6 | 0 | 0 | 0 | 0 |
 | `javascript` | 38 | 0 | 0 | 0 | 0 | 0 |
 | `nodeJS` | 28 | 0 | 0 | 0 | 0 | 0 |
 | `react` | 29 | 0 | 0 | 0 | 0 | 0 |
@@ -44,6 +44,8 @@
 - `foundations/html_css/html_foundations/project_recipes.md`: long Latin run (untranslated sentence?): this header gets referenced in   If you change it | long Latin run (untranslated sentence?): make sure to make a corresponding change there as well
 - `foundations/html_css/flexbox/flexbox_intro.md`: long Latin run (untranslated sentence?): See the Pen  
   first flex example  by TheOdinProject
+- `advanced_html_css/accessibility/semantic_html.md`: long Latin run (untranslated sentence?): How a typical Odin lesson uses semantic HTML by including the nav
+- `advanced_html_css/accessibility/meaningful_text.md`: long Latin run (untranslated sentence?): Must include at least one uppercase letter and one number | long Latin run (untranslated sentence?): Usable and Accessible Form Validation and Error Recovery
 
 ## ملاحظات
 

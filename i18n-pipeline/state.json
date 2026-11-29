@@ -1,5 +1,70 @@
 {
  "files": {
+  "advanced_html_css/accessibility/accessible_colors.md": {
+   "errors": [],
+   "source_hash": "58c5147a48fea6e71c3a42f3632b3fa31ffe3f3549d1846a752ab253d9ecaaa8",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:35:11Z",
+   "translation_hash": "a282f4497af6c125fa2c4b6a7d9036c04f9856aaef96080c18c421a99c22d6ce",
+   "validated_at": "2026-11-29T08:35:11Z",
+   "warnings": []
+  },
+  "advanced_html_css/accessibility/introduction_to_web_accessibility.md": {
+   "errors": [],
+   "source_hash": "139ce0ccfc25a80817e8d0baa56c0db949a320c4804f50298ab6a9df7351cb11",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:34:16Z",
+   "translation_hash": "d986dd13919cf397a2f738bcbb29ad93fe4d1cc2a05c6f9d076cd5b05f35b11c",
+   "validated_at": "2026-11-29T08:34:16Z",
+   "warnings": []
+  },
+  "advanced_html_css/accessibility/keyboard_navigation.md": {
+   "errors": [],
+   "source_hash": "ccef8a56ebdcb6932fcd450e83c6101422ddc9de84b3ee3676b10e9f63935f41",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:35:38Z",
+   "translation_hash": "7ea68a56bb7b1474dfe190ed35f0d627a26ecf513d0f4867f0e6580d4168c0cc",
+   "validated_at": "2026-11-29T08:35:38Z",
+   "warnings": []
+  },
+  "advanced_html_css/accessibility/meaningful_text.md": {
+   "errors": [],
+   "source_hash": "8ea028bbe1c072ed7e5633c9b42a0e704a58733f3cba8ac7eaa27e191c496445",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:36:03Z",
+   "translation_hash": "a8ae8d607eb33d5769479a8cdc8125cc29fa3ce4623b1204aba39a0944801e2b",
+   "validated_at": "2026-11-29T08:36:03Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Must include at least one uppercase letter and one number",
+    "long Latin run (untranslated sentence?): Usable and Accessible Form Validation and Error Recovery"
+   ]
+  },
+  "advanced_html_css/accessibility/semantic_html.md": {
+   "errors": [],
+   "source_hash": "8f396565926b4c00a83e28a32a55631a4ce6f7ec73d44cef250316d2a3c3e650",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:34:53Z",
+   "translation_hash": "475dcb942ac2b78c061a525433adda2899f6c837390342d485f1ba88529c226b",
+   "validated_at": "2026-11-29T08:34:53Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): How a typical Odin lesson uses semantic HTML by including the nav"
+   ]
+  },
+  "advanced_html_css/accessibility/the_web_content_accessibility_guidelines_wcag.md": {
+   "errors": [],
+   "source_hash": "62fc20c0983cd9106aa0949231ddf241a0facd52dac02d60cdd2958add7ad2ca",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:34:16Z",
+   "translation_hash": "2a9aa0138460f53a6283a701d7f57ef85eac45903758242024cf7279eff71335",
+   "validated_at": "2026-11-29T08:34:16Z",
+   "warnings": []
+  },
   "foundations/html_css/css_foundations/block_and_inline.md": {
    "errors": [],
    "source_hash": "fd601f862b2a77c3d3e9eb0fc78366d4981026dc2ce2b02db6e666adde3b1b81",
