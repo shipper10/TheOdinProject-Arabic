@@ -593,6 +593,26 @@
    "validated_at": "2026-11-29T19:46:29Z",
    "warnings": []
   },
+  "intermediate_html_css/grid/creating_a_grid.md": {
+   "errors": [],
+   "source_hash": "a6108269f0f1e90af82182ced399f883faf1e4d3244de20221f91be22b8bcdc5",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:50:19Z",
+   "translation_hash": "ce1b1972045b80d40f19c010c933a48ba9ca10bfb2648561510f041b4b2e1b2f",
+   "validated_at": "2026-11-29T19:50:19Z",
+   "warnings": []
+  },
+  "intermediate_html_css/grid/introduction_to_grid.md": {
+   "errors": [],
+   "source_hash": "ab46bdaf144de31451b95aa14df730145b14a3898381fedfb64502f2e2e76417",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:50:19Z",
+   "translation_hash": "c2e6654bd615a11f6983442ebd3eda9bb2a5948ddfa508ae922cedf1187f46e2",
+   "validated_at": "2026-11-29T19:50:19Z",
+   "warnings": []
+  },
   "intermediate_html_css/intermediate_css_concepts/advanced_selectors.md": {
    "errors": [],
    "source_hash": "ef4a51524a4f9d2c47f2b261c073e66ddd83905a6e34f7b4968c9f5cd8ce525f",
