@@ -50,6 +50,16 @@
    "validated_at": "2026-11-28T23:29:51Z",
    "warnings": []
   },
+  "foundations/html_css/flexbox/flexbox_alignment.md": {
+   "errors": [],
+   "source_hash": "42fbfb70c9e1bb7d10fcc079d0fc2390a8e2f43b138b31f7e1400debd39d72e2",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:09:22Z",
+   "translation_hash": "e7d949688693d1134080871279247689067e4e470cc7450859df56f0a495aca3",
+   "validated_at": "2026-11-29T08:09:22Z",
+   "warnings": []
+  },
   "foundations/html_css/flexbox/flexbox_axes.md": {
    "errors": [],
    "source_hash": "8572579e61511713e492452b07cce80be496b7cffa3d6d1914ec0a6f7ec64f93",
@@ -81,6 +91,16 @@
    "warnings": [
     "long Latin run (untranslated sentence?): See the Pen  \n  first flex example  by TheOdinProject"
    ]
+  },
+  "foundations/html_css/flexbox/project_landing_page.md": {
+   "errors": [],
+   "source_hash": "39b954c5897b785b5dcefec624f9a8aa7c7c84298b88b258064a0455d09e968d",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:09:22Z",
+   "translation_hash": "7488d12d975a5a59d390b21db1192bb7d3be0a3c0d569186c5115641d75a10a7",
+   "validated_at": "2026-11-29T08:09:22Z",
+   "warnings": []
   },
   "foundations/html_css/html_foundations/elements_and_tags.md": {
    "errors": [],
@@ -259,6 +279,16 @@
    "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
+  "foundations/javascript_basics/DOM_manipulation_and_events.md": {
+   "errors": [],
+   "source_hash": "30b3a3e929076d7bda9b612aba6388742e8a7e2ea6b210ed0b309d479bc0c2b5",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:11:55Z",
+   "translation_hash": "a305c705f0782726e1c2e26f37a941850d6af2375ff358cb154500aa7d598f25",
+   "validated_at": "2026-11-29T08:12:03Z",
+   "warnings": []
+  },
   "foundations/javascript_basics/clean_code.md": {
    "errors": [],
    "source_hash": "45fe6f905cdd04d72a85f595c33289bba8813fecc9e36b9075e0d147953e142f",
@@ -287,6 +317,16 @@
    "translated_at": "2026-11-28T17:53:32Z",
    "translation_hash": "4d8c5658dec82bc1a99f1a663965fd9945dcd7cf9fe83087040299e27cd00891",
    "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
+  },
+  "foundations/javascript_basics/installing_nodejs.md": {
+   "errors": [],
+   "source_hash": "94c7cd081049fdf5a45d8e852264e21065e0c70cfa3c6a2511c82d906609b1d2",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:09:34Z",
+   "translation_hash": "29ed15c99a8f524da4dd3aea3d816e0bd221a27dffd03df319ccd544d62c917d",
+   "validated_at": "2026-11-29T08:09:34Z",
    "warnings": []
   },
   "foundations/javascript_basics/javascript_developer_tools.md": {
@@ -359,6 +399,16 @@
    "translated_at": "2026-11-28T17:59:23Z",
    "translation_hash": "0facd774a781acc137717e794173e9236b403b3fdb16f686738cdd9f9edac501",
    "validated_at": "2026-11-28T23:18:26Z",
+   "warnings": []
+  },
+  "foundations/javascript_basics/revisiting_rock_paper_scissors.md": {
+   "errors": [],
+   "source_hash": "7f31c3ed7a108a899a2794a3f1ffc66746d2813a0440561232374138104ebb24",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T08:10:06Z",
+   "translation_hash": "1cd0e268b5b5c6eee3ab12a6845057fff88147d79b4ac1dbd630e27b9cc1a7f1",
+   "validated_at": "2026-11-29T08:10:06Z",
    "warnings": []
   },
   "foundations/javascript_basics/understanding_errors.md": {
