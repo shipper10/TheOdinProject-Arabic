@@ -853,6 +853,36 @@
    "validated_at": "2026-11-30T11:14:28Z",
    "warnings": []
   },
+  "javascript/javascript_in_the_real_world/ecmascript.md": {
+   "errors": [],
+   "source_hash": "36f57c8b1690ca55dd44b0f52ce8bd0a63ab25672ffbc12897fa8f13408cae80",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:56:15Z",
+   "translation_hash": "b5b73958fa3922001af930f1e8aed30da403c2733087bcdff5ef975b02b023f9",
+   "validated_at": "2026-11-30T21:56:15Z",
+   "warnings": []
+  },
+  "javascript/javascript_in_the_real_world/form_validation_with_javascript.md": {
+   "errors": [],
+   "source_hash": "d102ce3c74fea2830cf0526addf98c42fa6ab3e31275440f3e4125f49b19299c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:56:15Z",
+   "translation_hash": "b814e728515c7d4b413921c5a1d7c499380612163146b5901456d0677266b737",
+   "validated_at": "2026-11-30T21:56:15Z",
+   "warnings": []
+  },
+  "javascript/javascript_in_the_real_world/linting.md": {
+   "errors": [],
+   "source_hash": "1cffacfdd9fdc1f7cc210725b21db90ba276bf3f56f47a83e60fa65a361c6add",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:56:15Z",
+   "translation_hash": "2ef31aed608290981fe7145b487b21ccca4565c073ac55b29414d2acab091099",
+   "validated_at": "2026-11-30T21:56:15Z",
+   "warnings": []
+  },
   "javascript/organizing_your_javascript_code/classes.md": {
    "errors": [],
    "source_hash": "b2520f8617b80af0430a2c4bc3c33c968c6d1bd0445b5fd091ff4054d062bc91",
