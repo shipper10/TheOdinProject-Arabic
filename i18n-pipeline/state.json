@@ -843,6 +843,46 @@
     "long Latin run (untranslated sentence?): See the Pen  \n  HTML Tables Example  by TheOdinProject"
    ]
   },
+  "javascript/asynchronous_javascript_and_apis/async_and_await.md": {
+   "errors": [],
+   "source_hash": "8ced039ae4e859a25b611a8d0f89614fc7e5b50b8c13448b5f780f8f158b6821",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:57:43Z",
+   "translation_hash": "a07c8873a63eab399e9cc2bdf3e35d0d093c22dd39d010b12f3d7e7d101ed37c",
+   "validated_at": "2026-11-30T21:57:43Z",
+   "warnings": []
+  },
+  "javascript/asynchronous_javascript_and_apis/asynchronous_code.md": {
+   "errors": [],
+   "source_hash": "1d202104f3cf44cdb43e1eb1ba0325a967a6898dcd86f2394dffa2a06e6fe006",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:57:15Z",
+   "translation_hash": "5b11a099c784cbf35197102b241e745ed44ea2bfccb41e2275af150c1b3353e3",
+   "validated_at": "2026-11-30T21:57:15Z",
+   "warnings": []
+  },
+  "javascript/asynchronous_javascript_and_apis/project_weather_app.md": {
+   "errors": [],
+   "source_hash": "f0e2d2509a68b9d1153fbd3ada105257eefeae93221721deb2b72d95bb161501",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:57:15Z",
+   "translation_hash": "2b4f799a05a1be0ed8d24e8ec6ec4f7aa21b053931f8c4c13e54fe74d6ede20e",
+   "validated_at": "2026-11-30T21:57:15Z",
+   "warnings": []
+  },
+  "javascript/asynchronous_javascript_and_apis/working_with_apis.md": {
+   "errors": [],
+   "source_hash": "34f9274266a1379b0521f4a9ddfdb92cb7ab907f4ba75307682c580983344823",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:58:25Z",
+   "translation_hash": "b75339921c27485b57fd3ef6bc7a849d650e1fbb00d6961be5fc9b985a1f37b3",
+   "validated_at": "2026-11-30T21:58:25Z",
+   "warnings": []
+  },
   "javascript/introduction/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "63c178a93574d533685e1e7bbc55bcca54604233b71b65c750b7fbbf0c2c13e0",
