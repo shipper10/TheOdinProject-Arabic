@@ -147,6 +147,16 @@
    "validated_at": "2026-11-29T19:55:41Z",
    "warnings": []
   },
+  "advanced_html_css/responsive_design/project_homepage.md": {
+   "errors": [],
+   "source_hash": "fc15a8310d5f358d30022d605aaeb7f2dfe8de2149ae05601a0883dd71f03f30",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:14:28Z",
+   "translation_hash": "0b63dc6811651521d58de5db2cff780755518b08fa142a5c444d88b4cb7b346d",
+   "validated_at": "2026-11-30T11:14:28Z",
+   "warnings": []
+  },
   "advanced_html_css/responsive_design/responsive_images.md": {
    "errors": [],
    "source_hash": "ac44cdbca0bc91bf3a820c7deb55743d77f25762a38ee627f042d93df2129699",
@@ -832,6 +842,46 @@
    "warnings": [
     "long Latin run (untranslated sentence?): See the Pen  \n  HTML Tables Example  by TheOdinProject"
    ]
+  },
+  "javascript/introduction/how_this_course_will_work.md": {
+   "errors": [],
+   "source_hash": "63c178a93574d533685e1e7bbc55bcca54604233b71b65c750b7fbbf0c2c13e0",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:14:28Z",
+   "translation_hash": "77b7b23deeff57e627b465a0ac41a964f89ed0cd431beced11857c1fdf2a8688",
+   "validated_at": "2026-11-30T11:14:28Z",
+   "warnings": []
+  },
+  "javascript/organizing_your_javascript_code/object_constructors.md": {
+   "errors": [],
+   "source_hash": "d7ebeec9d5258355dd92c691fd91034b45e86ec4dd02f6464988b6b9abb10187",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:16:06Z",
+   "translation_hash": "d3433974753c1b677235af79e664a8d0e68d73d7ead6f9f4ee530c661bf40f13",
+   "validated_at": "2026-11-30T11:16:20Z",
+   "warnings": []
+  },
+  "javascript/organizing_your_javascript_code/organizing_code_with_objects.md": {
+   "errors": [],
+   "source_hash": "4eb7327b9e08458524efe6163225837a6a9036dcec2b0da53effc82a0cb8604b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:15:12Z",
+   "translation_hash": "4eb904ec35b38f69fce485aa2def48556499ef0a043d180a456a0dcf531f5c2c",
+   "validated_at": "2026-11-30T11:15:12Z",
+   "warnings": []
+  },
+  "javascript/organizing_your_javascript_code/project_library.md": {
+   "errors": [],
+   "source_hash": "acb1df27b0dc55fc1f85cd14aa6e98fbfe189acd818763099b27d86e30716ede",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:16:37Z",
+   "translation_hash": "fa5e4df39d9146ed94f97162fa803b42fb6b941e9cec0698f8bd84070aea88f8",
+   "validated_at": "2026-11-30T11:16:37Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
