@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-29T19:53:16Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-30T11:13:25Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,22 +8,22 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **238**
+- لم تُترجم بعد: **232**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **74**
+- اجتازت الفحص الآلي: **80**
 - تحتاج مراجعة بشرية (موسومة): **0**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 104,269 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 109,448 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
 | المقرر | لم تُترجم | اجتازت الفحص | موسومة للمراجعة | روجعت | فاشلة | قديمة |
 |---|---|---|---|---|---|---|
 | `foundations` | 15 | 43 | 0 | 0 | 0 | 0 |
-| `intermediate_html_css` | 2 | 20 | 0 | 0 | 0 | 0 |
-| `advanced_html_css` | 5 | 11 | 0 | 0 | 0 | 0 |
+| `intermediate_html_css` | 0 | 22 | 0 | 0 | 0 | 0 |
+| `advanced_html_css` | 1 | 15 | 0 | 0 | 0 | 0 |
 | `javascript` | 38 | 0 | 0 | 0 | 0 | 0 |
 | `nodeJS` | 28 | 0 | 0 | 0 | 0 | 0 |
 | `react` | 29 | 0 | 0 | 0 | 0 | 0 |
@@ -53,6 +53,9 @@
   HTML Tables Example  by TheOdinProject
 - `intermediate_html_css/intermediate_css_concepts/default_styles.md`: long Latin run (untranslated sentence?): Making the case for CSS normalize and reset stylesheets in
 - `intermediate_html_css/forms/form_validations.md`: long Latin run (untranslated sentence?): Constraint validation is only applied when the value is changed by the | long Latin run (untranslated sentence?): Complete Guide to HTML Forms and Constraint Validation Guide
+- `intermediate_html_css/grid/using_flexbox_and_grid.md`: long Latin run (untranslated sentence?): See the Pen  
+  Combine Grid and Flexbox  by TheOdinProject
+- `advanced_html_css/responsive_design/responsive_images.md`: long Latin run (untranslated sentence?): Guide to the Responsive Images Syntax in HTML
 
 ## ملاحظات
 

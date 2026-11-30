@@ -117,6 +117,48 @@
    "validated_at": "2026-11-29T14:39:31Z",
    "warnings": []
   },
+  "advanced_html_css/responsive_design/introduction_to_responsive_design.md": {
+   "errors": [],
+   "source_hash": "0cf8929a188363c8cd01c3c875e220c5291a33f33f7acaa56de2ffa826c343d0",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:55:41Z",
+   "translation_hash": "f503750c8db175712a3f183317f04ef43a574b26d96f7c471b65f4083176028f",
+   "validated_at": "2026-11-29T19:55:41Z",
+   "warnings": []
+  },
+  "advanced_html_css/responsive_design/media_queries.md": {
+   "errors": [],
+   "source_hash": "5c3b5b3eae511101638104b25eb2019cda08bd4aab0082f4d8f947319754e13b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:12:35Z",
+   "translation_hash": "2c062fdb4068e62a8481fa5584df3db068c71e9d987e87dc65f6aa5fa4e61552",
+   "validated_at": "2026-11-30T11:12:35Z",
+   "warnings": []
+  },
+  "advanced_html_css/responsive_design/natural_responsiveness.md": {
+   "errors": [],
+   "source_hash": "42836bbf7d9fe47419467a116c7f69189f0cf22442024288ca96f99fd9cf7b1c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:55:41Z",
+   "translation_hash": "e9a6d38f56e6344512c839d1e9fee45ad004e8d8ed3a6b00469ced49564d917a",
+   "validated_at": "2026-11-29T19:55:41Z",
+   "warnings": []
+  },
+  "advanced_html_css/responsive_design/responsive_images.md": {
+   "errors": [],
+   "source_hash": "ac44cdbca0bc91bf3a820c7deb55743d77f25762a38ee627f042d93df2129699",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:55:56Z",
+   "translation_hash": "15c9f7f273fa61885991623b2b49db49e129366c6aed976664da0ce8e6dd11d7",
+   "validated_at": "2026-11-29T19:55:56Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Guide to the Responsive Images Syntax in HTML"
+   ]
+  },
   "foundations/html_css/css_foundations/block_and_inline.md": {
    "errors": [],
    "source_hash": "fd601f862b2a77c3d3e9eb0fc78366d4981026dc2ce2b02db6e666adde3b1b81",
@@ -632,6 +674,28 @@
    "translation_hash": "9013293e4f32d917d75e84e8f9fdada4ec9c8c5b9b7a6910467a09fc0a4dc947",
    "validated_at": "2026-11-29T19:51:33Z",
    "warnings": []
+  },
+  "intermediate_html_css/grid/project_admin_dashboard.md": {
+   "errors": [],
+   "source_hash": "b6ca5d2487886f60b4e56c5e0a7f0ab97d0afb909647b1b32aeac05569ce66a8",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:55:07Z",
+   "translation_hash": "d7e2fd05d5c79988a964ab540740994378612c3f9abed2cbb8b1162cd53888d0",
+   "validated_at": "2026-11-29T19:55:07Z",
+   "warnings": []
+  },
+  "intermediate_html_css/grid/using_flexbox_and_grid.md": {
+   "errors": [],
+   "source_hash": "e3c1853e598bb83680d7c4ec156ee8dda3f0e78659fcc58086fe66252c04ea03",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-29T19:54:53Z",
+   "translation_hash": "32ac638a08b5a59bf72d9f5a4c02892ef4dd23becc5ad6682752a7b9bc93e126",
+   "validated_at": "2026-11-29T19:54:53Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): See the Pen  \n  Combine Grid and Flexbox  by TheOdinProject"
+   ]
   },
   "intermediate_html_css/intermediate_css_concepts/advanced_selectors.md": {
    "errors": [],
