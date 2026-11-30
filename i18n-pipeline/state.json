@@ -883,6 +883,16 @@
    "validated_at": "2026-11-30T11:30:10Z",
    "warnings": []
   },
+  "javascript/organizing_your_javascript_code/npm.md": {
+   "errors": [],
+   "source_hash": "e7b2a4daff46ba1537a8c49d23d3c543917cb09413e71d579463cd7e023782ae",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:39:22Z",
+   "translation_hash": "58f4845c4b377b59364d6253f8bc3470b1673a61bd40c9dcaa5f0635aa340a7f",
+   "validated_at": "2026-11-30T11:39:22Z",
+   "warnings": []
+  },
   "javascript/organizing_your_javascript_code/object_constructors.md": {
    "errors": [],
    "source_hash": "d7ebeec9d5258355dd92c691fd91034b45e86ec4dd02f6464988b6b9abb10187",
@@ -913,6 +923,16 @@
    "validated_at": "2026-11-30T11:16:37Z",
    "warnings": []
   },
+  "javascript/organizing_your_javascript_code/project_restaurant_page.md": {
+   "errors": [],
+   "source_hash": "4035f3f970968554dd03f2e77514d4783680cccdc00b9eb9533f3ac94fe2aa7b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:39:22Z",
+   "translation_hash": "0493d9fcd52c0900b3af78a32196c0ba1523dc0b923ae1d6768ed4216aa4ad2b",
+   "validated_at": "2026-11-30T11:39:22Z",
+   "warnings": []
+  },
   "javascript/organizing_your_javascript_code/project_tic_tac_toe.md": {
    "errors": [],
    "source_hash": "5a5d082c5a07bfe6e1f395f789ba7004569ad3a1ac98f30e5847faa538c21b0c",
@@ -921,6 +941,26 @@
    "translated_at": "2026-11-30T11:28:15Z",
    "translation_hash": "3c9e5031de9896824613b2686a3d57ab0aa5a38c1291e1eff10ca161db96d038",
    "validated_at": "2026-11-30T11:28:15Z",
+   "warnings": []
+  },
+  "javascript/organizing_your_javascript_code/revisiting_webpack.md": {
+   "errors": [],
+   "source_hash": "000954bc472c66f4659b61e3cc6cf4816d1454833457723911381b83a045b815",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:39:46Z",
+   "translation_hash": "791cc9663e4552d5ebc356d2efd7d907ee65e7c05cf54dd7372fd560bdc2de39",
+   "validated_at": "2026-11-30T11:39:46Z",
+   "warnings": []
+  },
+  "javascript/organizing_your_javascript_code/webpack.md": {
+   "errors": [],
+   "source_hash": "1b1ce82376b849a8064528d505cafe2fbf28bebd9957b8ff67bd5a98d7c81329",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T11:41:10Z",
+   "translation_hash": "737074ebb645de1ea3f097a5cf8ad8686abab2d9657941d5278cbc33404f4a43",
+   "validated_at": "2026-11-30T11:41:10Z",
    "warnings": []
   }
  },
