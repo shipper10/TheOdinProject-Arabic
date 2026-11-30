@@ -883,6 +883,16 @@
    "validated_at": "2026-11-30T11:30:10Z",
    "warnings": []
   },
+  "javascript/organizing_your_javascript_code/json.md": {
+   "errors": [],
+   "source_hash": "933aed5db61bce921a04121b28fdd66bc012c897e706601323b500e6c32bb73a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:54:57Z",
+   "translation_hash": "424eea7f1f623dd8d94e53d67296fb6e39615e1add2fe08892129bb457f3dbf8",
+   "validated_at": "2026-11-30T21:54:57Z",
+   "warnings": []
+  },
   "javascript/organizing_your_javascript_code/npm.md": {
    "errors": [],
    "source_hash": "e7b2a4daff46ba1537a8c49d23d3c543917cb09413e71d579463cd7e023782ae",
@@ -902,6 +912,18 @@
    "translation_hash": "d3433974753c1b677235af79e664a8d0e68d73d7ead6f9f4ee530c661bf40f13",
    "validated_at": "2026-11-30T11:16:20Z",
    "warnings": []
+  },
+  "javascript/organizing_your_javascript_code/oop_principles.md": {
+   "errors": [],
+   "source_hash": "ef33ff3e68ef401ace263f8372ec62fadb9df0040d7fb9fbd19d1553848e7cc4",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:54:57Z",
+   "translation_hash": "3ed17929250a860b64ebbd3cb196cb995d994e03eab8530881989f2376efdf3a",
+   "validated_at": "2026-11-30T21:54:57Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): How to Write Highly Scalable and Maintainable JavaScript"
+   ]
   },
   "javascript/organizing_your_javascript_code/organizing_code_with_objects.md": {
    "errors": [],
@@ -941,6 +963,16 @@
    "translated_at": "2026-11-30T11:28:15Z",
    "translation_hash": "3c9e5031de9896824613b2686a3d57ab0aa5a38c1291e1eff10ca161db96d038",
    "validated_at": "2026-11-30T11:28:15Z",
+   "warnings": []
+  },
+  "javascript/organizing_your_javascript_code/project_todo_list.md": {
+   "errors": [],
+   "source_hash": "e2947de652340fcf7b4e7cf0931d58ba997150e0302cdfc31bd2626b946b4d7e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T21:54:57Z",
+   "translation_hash": "1638502c5ea8ed9fab640ae5bb435515c15924feab00376f4c1940b1668127eb",
+   "validated_at": "2026-11-30T21:54:57Z",
    "warnings": []
   },
   "javascript/organizing_your_javascript_code/revisiting_webpack.md": {

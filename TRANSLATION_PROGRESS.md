@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-30T17:00:10Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-11-30T21:55:04Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,14 +8,14 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **219**
+- لم تُترجم بعد: **216**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **93**
+- اجتازت الفحص الآلي: **96**
 - تحتاج مراجعة بشرية (موسومة): **0**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 129,311 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 131,155 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
@@ -24,7 +24,7 @@
 | `foundations` | 15 | 43 | 0 | 0 | 0 | 0 |
 | `intermediate_html_css` | 0 | 22 | 0 | 0 | 0 | 0 |
 | `advanced_html_css` | 0 | 16 | 0 | 0 | 0 | 0 |
-| `javascript` | 26 | 12 | 0 | 0 | 0 | 0 |
+| `javascript` | 23 | 15 | 0 | 0 | 0 | 0 |
 | `nodeJS` | 28 | 0 | 0 | 0 | 0 | 0 |
 | `react` | 29 | 0 | 0 | 0 | 0 | 0 |
 | `databases` | 3 | 0 | 0 | 0 | 0 | 0 |
@@ -56,6 +56,7 @@
 - `intermediate_html_css/grid/using_flexbox_and_grid.md`: long Latin run (untranslated sentence?): See the Pen  
   Combine Grid and Flexbox  by TheOdinProject
 - `advanced_html_css/responsive_design/responsive_images.md`: long Latin run (untranslated sentence?): Guide to the Responsive Images Syntax in HTML
+- `javascript/organizing_your_javascript_code/oop_principles.md`: long Latin run (untranslated sentence?): How to Write Highly Scalable and Maintainable JavaScript
 
 ## ملاحظات
 
