@@ -903,6 +903,46 @@
    "validated_at": "2026-11-30T22:00:44Z",
    "warnings": []
   },
+  "javascript/computer_science/project_binary_search_trees.md": {
+   "errors": [],
+   "source_hash": "e601c176d552b756870877d70cb0761545eaa230b12fa5d542b7541dc403acc3",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T13:23:55Z",
+   "translation_hash": "ef1d4611b6c27da34c259868541363ec4064590f44bc23a41501b8476d452ef1",
+   "validated_at": "2026-12-01T13:23:55Z",
+   "warnings": []
+  },
+  "javascript/computer_science/project_hash_map.md": {
+   "errors": [],
+   "source_hash": "78d7c37c6439f8af936f8002f2b0bef2d0cd7ec265d1f614f8032c8bfa0ab880",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T13:24:39Z",
+   "translation_hash": "aeb9c971cac0b26c5fd6a1472a04f628768d7f15d29124cedcbcfdd42c3e412c",
+   "validated_at": "2026-12-01T13:24:39Z",
+   "warnings": []
+  },
+  "javascript/computer_science/project_knights_travails.md": {
+   "errors": [],
+   "source_hash": "5063c16a8573ff2cd7dbe09181a8973a1f8a373dc5a2e09166bacff31baa2768",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T13:24:14Z",
+   "translation_hash": "fa81182593593f1416d909305dddae079ba51d4f9f7b329495e8ba6379089ac5",
+   "validated_at": "2026-12-01T13:24:14Z",
+   "warnings": []
+  },
+  "javascript/computer_science/project_linked_lists.md": {
+   "errors": [],
+   "source_hash": "63f9d3eb23e05ea8220e74a2c53a40dde1e23e444df1529ec6a99ccef94f9228",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T13:23:26Z",
+   "translation_hash": "6ea88d102b74ea65b537899f6dc931202a1132271381871b26bcf999ab079fc2",
+   "validated_at": "2026-12-01T13:23:26Z",
+   "warnings": []
+  },
   "javascript/computer_science/project_recursion.md": {
    "errors": [],
    "source_hash": "61ddc29e4fb854c7b33ead13e75eb555a7f4773277b2e9373b6795fa99dd5890",
