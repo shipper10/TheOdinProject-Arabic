@@ -903,6 +903,16 @@
    "validated_at": "2026-11-30T22:00:44Z",
    "warnings": []
   },
+  "javascript/computer_science/hash_map_data_structure.md": {
+   "errors": [],
+   "source_hash": "d25d2efc9d0c7d7786a265d8533ea4917b7fa24838d9f59335ab03856c96b499",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T21:17:21Z",
+   "translation_hash": "13bc3dabbab59073e20a9994b06bbb874c14b49426d4ed94ee07acf1292debae",
+   "validated_at": "2026-12-01T21:17:21Z",
+   "warnings": []
+  },
   "javascript/computer_science/project_binary_search_trees.md": {
    "errors": [],
    "source_hash": "e601c176d552b756870877d70cb0761545eaa230b12fa5d542b7541dc403acc3",
