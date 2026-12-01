@@ -944,8 +944,8 @@
    "stage": "auto_validated",
    "status": "auto_validated",
    "translated_at": "2026-11-30T22:02:41Z",
-   "translation_hash": "973e0c2c9fa8fa3a07c0fff6fc870464b8d57065ce64943f59d62c71b89e4238",
-   "validated_at": "2026-11-30T22:02:41Z",
+   "translation_hash": "7a378854a3ec852c20b53890c5a82fc989243c0758573c54360a0710c6bc0856",
+   "validated_at": "2026-12-01T13:22:47Z",
    "warnings": [
     "long Latin run (untranslated sentence?): Big O Notation in JavaScript by Doable Danny"
    ]

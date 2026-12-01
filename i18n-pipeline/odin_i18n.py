@@ -110,6 +110,8 @@ def kramdown_ids(heading_texts):
     """Approximate Kramdown basic_generate_id + dedupe, then ActiveSupport parameterize."""
     used, ids = {}, []
     for t in heading_texts:
+        # Kramdown parses entities (e.g. &#178;) into entity elements that add no text to the id
+        t = re.sub(r"&(#\d+|#x[0-9a-fA-F]+|[a-zA-Z][a-zA-Z0-9]*);", "", t)
         g = re.sub(r"^[^a-zA-Z]+", "", t)
         g = re.sub(r"[^a-zA-Z0-9 -]", "", g).replace(" ", "-").lower()
         if not g:
