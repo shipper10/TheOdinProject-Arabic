@@ -883,6 +883,73 @@
    "validated_at": "2026-11-30T21:58:25Z",
    "warnings": []
   },
+  "javascript/computer_science/a_very_brief_intro_to_cs.md": {
+   "errors": [],
+   "source_hash": "fa1a8bb0b7f8661b71454dfa305e3f3cf6d10dc59423a6cd7b0e14c3ef8b0b43",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T22:00:28Z",
+   "translation_hash": "677d67265834f864e295da68f68ea1f2a7e362ca8c079eb563f193df77006285",
+   "validated_at": "2026-11-30T22:00:28Z",
+   "warnings": []
+  },
+  "javascript/computer_science/common_data_structures_algorithms.md": {
+   "errors": [],
+   "source_hash": "93f56c2edcccc22982f35af6cede1c276dedbc4ef23b8a7e2cb739793f5a61bf",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T22:00:44Z",
+   "translation_hash": "b9dfe4b719a79e4897a079f4c901a4b93d6e36ce561db602c3428d3de49f1298",
+   "validated_at": "2026-11-30T22:00:44Z",
+   "warnings": []
+  },
+  "javascript/computer_science/project_recursion.md": {
+   "errors": [],
+   "source_hash": "61ddc29e4fb854c7b33ead13e75eb555a7f4773277b2e9373b6795fa99dd5890",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T22:00:28Z",
+   "translation_hash": "4f19e887bb74e02d58e6a6fc2875fe99ea441228dffe8e3bed26322e29a28f4a",
+   "validated_at": "2026-11-30T22:00:28Z",
+   "warnings": []
+  },
+  "javascript/computer_science/recursive_methods.md": {
+   "errors": [],
+   "source_hash": "1d752f0d0523c33fa7afec86b52aea026a0228403ac8753f22de842c1d5193f3",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T22:00:28Z",
+   "translation_hash": "c5293195182f5fa9cb1bb00f4427769618a7e6ab4a0d76909c59e848d632162e",
+   "validated_at": "2026-11-30T22:00:28Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): is an important algorithm design paradigm based on multi-branched recu",
+    "long Latin run (untranslated sentence?): A divide and conquer algorithm works by recursively breaking down a pr",
+    "long Latin run (untranslated sentence?): until these become simple enough to be solved directly",
+    "long Latin run (untranslated sentence?): The solutions to the sub-problems are then combined to give a solution"
+   ]
+  },
+  "javascript/computer_science/space_complexity.md": {
+   "errors": [],
+   "source_hash": "234a1fe0830b91e7e982c0fa69063b000e5faac7aedaa60a08c9c1d31aaf6f90",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T22:03:24Z",
+   "translation_hash": "f75e394f05b8dec7e6725ff580e76cf71ec2d8c5ed7442b8f30130db6928aa60",
+   "validated_at": "2026-11-30T22:03:24Z",
+   "warnings": []
+  },
+  "javascript/computer_science/time_complexity.md": {
+   "errors": [],
+   "source_hash": "78cdf203e610de53a54d2474d96a47fbf66c2c39510d9b074c7477becfe681d6",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-11-30T22:02:41Z",
+   "translation_hash": "973e0c2c9fa8fa3a07c0fff6fc870464b8d57065ce64943f59d62c71b89e4238",
+   "validated_at": "2026-11-30T22:02:41Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Big O Notation in JavaScript by Doable Danny"
+   ]
+  },
   "javascript/introduction/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "63c178a93574d533685e1e7bbc55bcca54604233b71b65c750b7fbbf0c2c13e0",
