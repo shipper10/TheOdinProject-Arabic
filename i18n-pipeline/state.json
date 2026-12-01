@@ -1000,6 +1000,26 @@
     "long Latin run (untranslated sentence?): Big O Notation in JavaScript by Doable Danny"
    ]
   },
+  "javascript/finishing_up_with_javascript/conclusion.md": {
+   "errors": [],
+   "source_hash": "50bb177755115de7d9a2ad5900a9366f179635299fd7202f78343c281c19051e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T21:19:39Z",
+   "translation_hash": "95e1869e25dd149e54a780e9332edb8ea88c694e5a654f33cf95f004f9f90093",
+   "validated_at": "2026-12-01T21:19:39Z",
+   "warnings": []
+  },
+  "javascript/finishing_up_with_javascript/project_battleship.md": {
+   "errors": [],
+   "source_hash": "0765df5e7330579a4425133f0f0563f56a67f0c8e55fb568ff2cb789b2624141",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T21:19:39Z",
+   "translation_hash": "1106ac0c521d3ee1e4eb36349e60298bcd3327b357106d60b64dcf007715774f",
+   "validated_at": "2026-12-01T21:19:39Z",
+   "warnings": []
+  },
   "javascript/introduction/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "63c178a93574d533685e1e7bbc55bcca54604233b71b65c750b7fbbf0c2c13e0",
@@ -1180,6 +1200,36 @@
    "translated_at": "2026-11-30T11:41:10Z",
    "translation_hash": "737074ebb645de1ea3f097a5cf8ad8686abab2d9657941d5278cbc33404f4a43",
    "validated_at": "2026-11-30T11:41:10Z",
+   "warnings": []
+  },
+  "javascript/testing_javascript/more_testing.md": {
+   "errors": [],
+   "source_hash": "68fc91a55ac88eac147b36674e68be3086d37d00c66845523e8c91dba94007e1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T21:19:13Z",
+   "translation_hash": "a939d7138a61cddae777fadcfad87204206d194b0affb0cee9008db989cb77b6",
+   "validated_at": "2026-12-01T21:19:13Z",
+   "warnings": []
+  },
+  "javascript/testing_javascript/project_testing_practice.md": {
+   "errors": [],
+   "source_hash": "43990fd669b46472db765ebddf6a48728f1f5d10c605dd495a50ad5f76aa6906",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T21:18:54Z",
+   "translation_hash": "6dedb2262d6020ffd081dd4239fdad8bb5a954afc943a7948e427bc2fe4cbb19",
+   "validated_at": "2026-12-01T21:18:54Z",
+   "warnings": []
+  },
+  "javascript/testing_javascript/testing_basics.md": {
+   "errors": [],
+   "source_hash": "9b803205fd8118600c24388691376cb944fafd3c3c476944f07659a07c9d9ba1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T21:18:54Z",
+   "translation_hash": "9a11de04688c8d5864cb25ba3856b766356948fa1db1d8f6fbc574e8a35ce622",
+   "validated_at": "2026-12-01T21:18:54Z",
    "warnings": []
   }
  },
