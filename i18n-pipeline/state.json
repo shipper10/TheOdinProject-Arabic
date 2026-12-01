@@ -1232,6 +1232,16 @@
    "validated_at": "2026-12-01T21:18:54Z",
    "warnings": []
   },
+  "nodeJS/express/controllers.md": {
+   "errors": [],
+   "source_hash": "a7dd3c0d84264e6160961fbcd747953c0186e2e6c21ac4199463d4ea6e630ecc",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T21:23:54Z",
+   "translation_hash": "dbeced7f0c630e29ee4ee2610e74d652bf5e9489d996ad52fccf0668ca6b7de7",
+   "validated_at": "2026-12-01T21:24:01Z",
+   "warnings": []
+  },
   "nodeJS/express/introduction_to_express.md": {
    "errors": [],
    "source_hash": "2c228cbd7cb6c798720c90501f768f33126f0c7565730e348b8d54c50f3cee10",
