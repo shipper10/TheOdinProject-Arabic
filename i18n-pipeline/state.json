@@ -1242,6 +1242,16 @@
    "validated_at": "2026-12-01T21:21:48Z",
    "warnings": []
   },
+  "nodeJS/express/routing.md": {
+   "errors": [],
+   "source_hash": "e18374600b137520438455952cfc78fb30ca1d3cf150499fb00d18b26cb5adb2",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-01T21:22:31Z",
+   "translation_hash": "ac0a099d6e3f305c235c1197ebbf555030ea86f6d6f0ed16998eb938573e13c3",
+   "validated_at": "2026-12-01T21:22:36Z",
+   "warnings": []
+  },
   "nodeJS/introduction_to_nodeJS/debugging_node.md": {
    "errors": [],
    "source_hash": "4f4f441d87f165b5c8b2afa5b509045c6083d8bf4a06433f5b69b154bb9dec90",
