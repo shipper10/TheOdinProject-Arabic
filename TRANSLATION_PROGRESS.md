@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-01T21:24:03Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-02T07:34:27Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,14 +8,14 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **185**
+- لم تُترجم بعد: **182**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **127**
+- اجتازت الفحص الآلي: **130**
 - تحتاج مراجعة بشرية (موسومة): **0**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 166,785 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 169,571 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
@@ -25,7 +25,7 @@
 | `intermediate_html_css` | 0 | 22 | 0 | 0 | 0 | 0 |
 | `advanced_html_css` | 0 | 16 | 0 | 0 | 0 | 0 |
 | `javascript` | 0 | 38 | 0 | 0 | 0 | 0 |
-| `nodeJS` | 20 | 8 | 0 | 0 | 0 | 0 |
+| `nodeJS` | 17 | 11 | 0 | 0 | 0 | 0 |
 | `react` | 29 | 0 | 0 | 0 | 0 | 0 |
 | `databases` | 3 | 0 | 0 | 0 | 0 | 0 |
 | `ruby` | 50 | 0 | 0 | 0 | 0 | 0 |
@@ -59,6 +59,7 @@
 - `javascript/organizing_your_javascript_code/oop_principles.md`: long Latin run (untranslated sentence?): How to Write Highly Scalable and Maintainable JavaScript
 - `javascript/computer_science/recursive_methods.md`: long Latin run (untranslated sentence?): is an important algorithm design paradigm based on multi-branched recu | long Latin run (untranslated sentence?): A divide and conquer algorithm works by recursively breaking down a pr | long Latin run (untranslated sentence?): until these become simple enough to be solved directly | long Latin run (untranslated sentence?): The solutions to the sub-problems are then combined to give a solution
 - `javascript/computer_science/time_complexity.md`: long Latin run (untranslated sentence?): Big O Notation in JavaScript by Doable Danny
+- `nodeJS/express/views.md`: long Latin run (untranslated sentence?): How to Use EJS to Template Your Node
 
 ## ملاحظات
 

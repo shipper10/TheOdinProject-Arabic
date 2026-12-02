@@ -1242,6 +1242,16 @@
    "validated_at": "2026-12-01T21:24:01Z",
    "warnings": []
   },
+  "nodeJS/express/installing_postgresql.md": {
+   "errors": [],
+   "source_hash": "81fdf7640e66896c19aea4b52a45adc007afa492669517fc8d0243943083f148",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-02T07:34:18Z",
+   "translation_hash": "87a15f48bbd564aa90949b36ec0bbd571b9bdc8a7789f0ae3ae270de6fa5c139",
+   "validated_at": "2026-12-02T07:34:18Z",
+   "warnings": []
+  },
   "nodeJS/express/introduction_to_express.md": {
    "errors": [],
    "source_hash": "2c228cbd7cb6c798720c90501f768f33126f0c7565730e348b8d54c50f3cee10",
@@ -1250,6 +1260,16 @@
    "translated_at": "2026-12-01T21:21:43Z",
    "translation_hash": "556463f262eb1fd84eb69483367be3384335e22e1efaf4706abfa538230d0eb5",
    "validated_at": "2026-12-01T21:21:48Z",
+   "warnings": []
+  },
+  "nodeJS/express/project_mini_message_board.md": {
+   "errors": [],
+   "source_hash": "c1166c57a18dfa4ea1054f4cbc2767d1a6c1d3e741206b0033ce79802ac942f1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-02T07:34:18Z",
+   "translation_hash": "30ed196aa4e671a22989b4cfd7f7f39b9821a5e0cf0ba450dc2ec4deddb18f5a",
+   "validated_at": "2026-12-02T07:34:18Z",
    "warnings": []
   },
   "nodeJS/express/routing.md": {
@@ -1261,6 +1281,18 @@
    "translation_hash": "ac0a099d6e3f305c235c1197ebbf555030ea86f6d6f0ed16998eb938573e13c3",
    "validated_at": "2026-12-01T21:22:36Z",
    "warnings": []
+  },
+  "nodeJS/express/views.md": {
+   "errors": [],
+   "source_hash": "1f103cfd4f29ac336c34c89293211fc1e5fd19719917cd29661ce2dfb4891f05",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-02T07:33:54Z",
+   "translation_hash": "7218612a7ce1cfd150df1c60142a8d0a6d60fb819fb57a29ed80ce16d9f09880",
+   "validated_at": "2026-12-02T07:33:54Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): How to Use EJS to Template Your Node"
+   ]
   },
   "nodeJS/introduction_to_nodeJS/debugging_node.md": {
    "errors": [],
