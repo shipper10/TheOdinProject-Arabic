@@ -1242,6 +1242,16 @@
    "validated_at": "2026-12-01T21:24:01Z",
    "warnings": []
   },
+  "nodeJS/express/forms_and_data_handling.md": {
+   "errors": [],
+   "source_hash": "e6be5a44c0f62d2c26303509731fb782e981a69def167af90478b3d257378db1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-02T07:36:18Z",
+   "translation_hash": "6c8cbebd3de709bc8ded84bfa5959fbcb0e89a747bfbfaef3cb05b5c2463d303",
+   "validated_at": "2026-12-02T07:36:23Z",
+   "warnings": []
+  },
   "nodeJS/express/installing_postgresql.md": {
    "errors": [],
    "source_hash": "81fdf7640e66896c19aea4b52a45adc007afa492669517fc8d0243943083f148",
