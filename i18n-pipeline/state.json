@@ -1242,6 +1242,19 @@
    "validated_at": "2026-12-01T21:24:01Z",
    "warnings": []
   },
+  "nodeJS/express/deployment.md": {
+   "errors": [],
+   "flags": [
+    "Contains volatile hosting provider pricing and free-tier details (Railway, Render, Neon, Aiven) translated as in the English source; verify against current offerings"
+   ],
+   "source_hash": "fd761ba72eefb4981eb3017c06517b47ef2d4b8ef600c3d0646698a7c057bfc1",
+   "stage": "needs_human_review",
+   "status": "needs_human_review",
+   "translated_at": "2026-12-02T07:38:29Z",
+   "translation_hash": "cc91fa5723455328371405ae7896d11ab9155d46ed6011755dde9340f4848965",
+   "validated_at": "2026-12-02T07:38:29Z",
+   "warnings": []
+  },
   "nodeJS/express/forms_and_data_handling.md": {
    "errors": [],
    "source_hash": "e6be5a44c0f62d2c26303509731fb782e981a69def167af90478b3d257378db1",
