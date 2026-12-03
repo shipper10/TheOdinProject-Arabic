@@ -1821,6 +1821,16 @@
    "validated_at": "2026-12-03T12:16:25Z",
    "warnings": []
   },
+  "ruby/basic_ruby/arrays.md": {
+   "errors": [],
+   "source_hash": "2c232c596417696db65e50a866a0504d2c78a141b9685db6290ae4228d5ed6ae",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:10:55Z",
+   "translation_hash": "9df4d87065a87b08f17d2734df69552f225274f49b6b3113b6214cb7ba3d38ba",
+   "validated_at": "2026-12-03T20:10:55Z",
+   "warnings": []
+  },
   "ruby/basic_ruby/basic_data_types.md": {
    "errors": [],
    "source_hash": "9e6fde9cff49ba95f441811dfd3e9a6061e8670eb6a1309f29f0942f629ad71b",
@@ -1841,6 +1851,16 @@
    "validated_at": "2026-12-03T20:09:58Z",
    "warnings": []
   },
+  "ruby/basic_ruby/hashes.md": {
+   "errors": [],
+   "source_hash": "c372e28cfc2502dc7da98eb4b8b8cf704380dd6d671702b5cbefa89507f7758c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:11:28Z",
+   "translation_hash": "a2f664004e0e4f560c3aed6cbce9f2b785def0530ee359446d93ad75f544f8ae",
+   "validated_at": "2026-12-03T20:11:28Z",
+   "warnings": []
+  },
   "ruby/basic_ruby/input_and_output.md": {
    "errors": [],
    "source_hash": "fd1b44f367633579f6c495102bad6b1233e72d74fae8f749a3f91a2f6cba3a46",
@@ -1849,6 +1869,16 @@
    "translated_at": "2026-12-03T19:52:32Z",
    "translation_hash": "f69415cd1cca18fb1931e1f00af81b243ab44934a62689f965c195b02f73b809",
    "validated_at": "2026-12-03T19:52:32Z",
+   "warnings": []
+  },
+  "ruby/basic_ruby/loops.md": {
+   "errors": [],
+   "source_hash": "a7c2b546175dbe269e98d859c9bf758d943ae99ec959cf16ef2ccc37cb1d69f6",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:10:31Z",
+   "translation_hash": "79fea817c1f8c4c02a32d75874836cf579d8797ce96bc3224d58b7415abaa5b7",
+   "validated_at": "2026-12-03T20:10:31Z",
    "warnings": []
   },
   "ruby/basic_ruby/variables.md": {
