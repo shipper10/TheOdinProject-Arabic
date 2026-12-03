@@ -1881,6 +1881,16 @@
    "validated_at": "2026-12-03T20:10:31Z",
    "warnings": []
   },
+  "ruby/basic_ruby/methods.md": {
+   "errors": [],
+   "source_hash": "e2cc1fdd33a0613676a730992fe25c0af28851d21c1d3a968404d9da0bd9d480",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:30:02Z",
+   "translation_hash": "cae35983361b805cd37f75e810dbd6a87ab47376acf3b83fa49158372075be74",
+   "validated_at": "2026-12-03T20:30:02Z",
+   "warnings": []
+  },
   "ruby/basic_ruby/variables.md": {
    "errors": [],
    "source_hash": "e0f64affdd6d076f128e45b533a029d0de82e118eeca14b4c0502c4b9d98f7a2",
