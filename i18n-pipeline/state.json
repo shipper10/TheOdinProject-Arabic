@@ -1579,6 +1579,16 @@
    "validated_at": "2026-12-03T06:20:58Z",
    "warnings": []
   },
+  "react/states_and_effects/how_to_deal_with_side_effects.md": {
+   "errors": [],
+   "source_hash": "2eb6d291efdb98c120cc13a5889b5ea70042ae1618faac4db4c4b766d38d651e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:27:35Z",
+   "translation_hash": "976789a16a28089c0629eef7a270362f17895b724a8e6b687d1c8245d7ab6b11",
+   "validated_at": "2026-12-03T06:27:41Z",
+   "warnings": []
+  },
   "react/states_and_effects/introduction_to_state.md": {
    "errors": [],
    "source_hash": "3b82450abb84b6e847a732ef07ae304e35e9c56755836f04790f16a4a1247470",
@@ -1597,6 +1607,26 @@
    "translated_at": "2026-12-03T06:25:31Z",
    "translation_hash": "aadc13c9958421f5698cdc9f9b12261cecb5b07a163d9e62b3d645d4a366b7a5",
    "validated_at": "2026-12-03T06:25:31Z",
+   "warnings": []
+  },
+  "react/states_and_effects/project_cv_application.md": {
+   "errors": [],
+   "source_hash": "7dffa80337038affcaec266431c89fc9874f3a39b0cbc442f9cfa6b7fd23d600",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:27:05Z",
+   "translation_hash": "59186ecc45389e75ca9231e89b959cf96ccd713a98b9fcad921997e26bb5e29d",
+   "validated_at": "2026-12-03T06:27:05Z",
+   "warnings": []
+  },
+  "react/states_and_effects/project_memory_card.md": {
+   "errors": [],
+   "source_hash": "5ebabae4600af2ae72f5c2c81a85b69f9be4b05d4cfd406244ce0719558916e6",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:27:05Z",
+   "translation_hash": "0cfa8250809e68342e3fbef418c95e8eafa335043a9b80828bedc51a1488ce17",
+   "validated_at": "2026-12-03T06:27:05Z",
    "warnings": []
   }
  },
