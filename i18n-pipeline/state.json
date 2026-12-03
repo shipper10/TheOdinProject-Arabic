@@ -1498,6 +1498,56 @@
    "translation_hash": "cc881deddfe683ed7d4a6bcdcd474ab1d5a7162a4f1b2759d7f05ef585d567ba",
    "validated_at": "2026-12-03T01:27:58Z",
    "warnings": []
+  },
+  "react/getting_started_with_react/react_components.md": {
+   "errors": [],
+   "source_hash": "e15e7a40ba8bfdb4bff96e6ab83ef0b7075549dd104aa19818b163c624067080",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:21:16Z",
+   "translation_hash": "3b428456a761c1003ba29087c2180a6e84e81c2b632a213cd3767f99c21fe368",
+   "validated_at": "2026-12-03T06:21:20Z",
+   "warnings": []
+  },
+  "react/getting_started_with_react/what_is_jsx.md": {
+   "errors": [],
+   "source_hash": "f5bafca750397678aae38a150b6bf7e132892d1df81317ef69045061075e0e3a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:21:44Z",
+   "translation_hash": "a3138b45e70950b62c4c433032605f1f423b29c1f16393a3474ed60be6172a61",
+   "validated_at": "2026-12-03T06:21:44Z",
+   "warnings": []
+  },
+  "react/introduction/how_this_course_will_work.md": {
+   "errors": [],
+   "source_hash": "02d9f6477acd5d9e91ac06357cf00b79b6467f5a932e8f1e721b57fafbb6d597",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:20:29Z",
+   "translation_hash": "83aa9072521bdb3755d681cba86cec3ebdf35aa4b477e5eff25a334ebf1e6b89",
+   "validated_at": "2026-12-03T06:20:29Z",
+   "warnings": []
+  },
+  "react/introduction/introduction_to_react.md": {
+   "errors": [],
+   "source_hash": "2ffd7c20677bacada3fc803ccdd54b1d741de71986bceece31606af19edc1140",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:20:29Z",
+   "translation_hash": "f4ee12b0d1d6d35487f221f1366b4506220eeb7b1e501e4f7791af960b9f8549",
+   "validated_at": "2026-12-03T06:20:29Z",
+   "warnings": []
+  },
+  "react/introduction/setting_up_a_react_environment.md": {
+   "errors": [],
+   "source_hash": "4dfa3c0230beb3afa375f9f25c7b640d04ed31be78ea282f5a514b4cf8757ca1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:20:58Z",
+   "translation_hash": "df878c0077317a485f85275fe29bee0f7433940163b4770363c540295a990d73",
+   "validated_at": "2026-12-03T06:20:58Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
