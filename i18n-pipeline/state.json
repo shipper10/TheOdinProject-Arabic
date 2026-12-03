@@ -1820,6 +1820,56 @@
    "translation_hash": "ec7a16749d6062157d006f2d509dcb9d94281e5a12bb627e1acec16a474d8879",
    "validated_at": "2026-12-03T12:16:25Z",
    "warnings": []
+  },
+  "ruby/basic_ruby/basic_data_types.md": {
+   "errors": [],
+   "source_hash": "9e6fde9cff49ba95f441811dfd3e9a6061e8670eb6a1309f29f0942f629ad71b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T19:51:55Z",
+   "translation_hash": "2a9b8e56f11b85774daa1bcae66ae372a66d9fbb6538e204da5f46ed45a3b7d4",
+   "validated_at": "2026-12-03T19:51:55Z",
+   "warnings": []
+  },
+  "ruby/basic_ruby/input_and_output.md": {
+   "errors": [],
+   "source_hash": "fd1b44f367633579f6c495102bad6b1233e72d74fae8f749a3f91a2f6cba3a46",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T19:52:32Z",
+   "translation_hash": "f69415cd1cca18fb1931e1f00af81b243ab44934a62689f965c195b02f73b809",
+   "validated_at": "2026-12-03T19:52:32Z",
+   "warnings": []
+  },
+  "ruby/basic_ruby/variables.md": {
+   "errors": [],
+   "source_hash": "e0f64affdd6d076f128e45b533a029d0de82e118eeca14b4c0502c4b9d98f7a2",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T19:52:31Z",
+   "translation_hash": "55b1fc310d6d3f2e2bf434c92cbf3c2f7f4128af304d0fc89807e1d7d847f085",
+   "validated_at": "2026-12-03T19:52:31Z",
+   "warnings": []
+  },
+  "ruby/introduction/how_this_course_will_work.md": {
+   "errors": [],
+   "source_hash": "44cd6dc55c0137a3c4669dca8f6dd0091a2d81a470fd707151cc736a480ef166",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T19:51:16Z",
+   "translation_hash": "e5bf9a683b7a17a34386cb6f62659039364187d490398ab0e9478ab902de9088",
+   "validated_at": "2026-12-03T19:51:16Z",
+   "warnings": []
+  },
+  "ruby/introduction/installing_ruby.md": {
+   "errors": [],
+   "source_hash": "ce992f26c371540b07419d68594876845d96fa03747cf2298b8f68756aae0e4e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T19:51:16Z",
+   "translation_hash": "649dccb61451c0788d52715473c5677b1bacf7204953d30c69d6c9b55bdb4501",
+   "validated_at": "2026-12-03T19:51:16Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
