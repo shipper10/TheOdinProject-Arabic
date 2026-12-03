@@ -1599,6 +1599,36 @@
    "validated_at": "2026-12-03T06:20:58Z",
    "warnings": []
   },
+  "react/more_react_concepts/managing_state_with_context_api.md": {
+   "errors": [],
+   "source_hash": "5f7ca39c7508129bea791f85fa05db75be4733935424c0f7287b7b6a5c5a3307",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:17:21Z",
+   "translation_hash": "f9a7f76cd505c3473e9a8dd9e62d838f962d8ae8c3cc08a2f0f69d1b9b857bbd",
+   "validated_at": "2026-12-03T12:17:21Z",
+   "warnings": []
+  },
+  "react/more_react_concepts/reducing_state.md": {
+   "errors": [],
+   "source_hash": "4fe5dad8016c6416c76855b7f64daf54c7cff1f076491fda2713ecc873769339",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:17:34Z",
+   "translation_hash": "806b2e3aa9c012eb89b151827e00d8920249dd5820aec93279375815fe7d88a3",
+   "validated_at": "2026-12-03T12:17:34Z",
+   "warnings": []
+  },
+  "react/more_react_concepts/refs_and_memoization.md": {
+   "errors": [],
+   "source_hash": "02f9c83b208d1d95d9a69178243384eae77c58d75ad597ceb618f4a365f2d7ae",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:18:37Z",
+   "translation_hash": "aa4459f770138418de9659a19f32cd7940e5d291fee9e4667d158414320f9500",
+   "validated_at": "2026-12-03T12:18:37Z",
+   "warnings": []
+  },
   "react/react_testing/introduction_to_react_testing.md": {
    "errors": [],
    "source_hash": "bdd613687afe764a634673a6cfad3a5443d487ee061d32c716e3d94514234306",
