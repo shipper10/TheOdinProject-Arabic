@@ -1499,6 +1499,26 @@
    "validated_at": "2026-12-03T01:27:58Z",
    "warnings": []
   },
+  "react/getting_started_with_react/keys_in_react.md": {
+   "errors": [],
+   "source_hash": "2a2531ae87e18aa447d282148c59290dd03c5a8d5133a9da23fcb33d18a9ca76",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:24:00Z",
+   "translation_hash": "924f6b1fdc80040c6cc6718b9826ae1fe2074e7b3b8db43e4a464590729c1abe",
+   "validated_at": "2026-12-03T06:24:00Z",
+   "warnings": []
+  },
+  "react/getting_started_with_react/passing_data_between_components.md": {
+   "errors": [],
+   "source_hash": "841fe9cdf699d3db915b5d15829a987feda38a69acc1c9d2d7d4dac480b8e6aa",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:24:26Z",
+   "translation_hash": "bc47918f9598f1d96d8c28bd3fb5c00421ea828862c48b7594e568b266adfe11",
+   "validated_at": "2026-12-03T06:24:26Z",
+   "warnings": []
+  },
   "react/getting_started_with_react/react_components.md": {
    "errors": [],
    "source_hash": "e15e7a40ba8bfdb4bff96e6ab83ef0b7075549dd104aa19818b163c624067080",
@@ -1507,6 +1527,16 @@
    "translated_at": "2026-12-03T06:21:16Z",
    "translation_hash": "3b428456a761c1003ba29087c2180a6e84e81c2b632a213cd3767f99c21fe368",
    "validated_at": "2026-12-03T06:21:20Z",
+   "warnings": []
+  },
+  "react/getting_started_with_react/rendering_techniques.md": {
+   "errors": [],
+   "source_hash": "ec578356fe51403ed895aa7d5bc84a9cd6988071ceef79b3c0f0ff3bda0cdfae",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:23:29Z",
+   "translation_hash": "10afd67829c2a180b9ec4c46cccef96965c34ab093cff42d41902d2092a90417",
+   "validated_at": "2026-12-03T06:23:29Z",
    "warnings": []
   },
   "react/getting_started_with_react/what_is_jsx.md": {
