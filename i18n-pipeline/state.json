@@ -1933,6 +1933,46 @@
    "validated_at": "2026-12-03T19:52:31Z",
    "warnings": []
   },
+  "ruby/basic_ruby_projects/project_bubble_sort.md": {
+   "errors": [],
+   "source_hash": "f4ca9df2f5de1db96a728d03f2d2b3343ba8dde2433d0a9d20c2d0cee875ee2e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:33:14Z",
+   "translation_hash": "66a21c4901f73cf610ab9c85a67837fc6fe5d2010bf2e9c003d7bff46b3e29ef",
+   "validated_at": "2026-12-03T20:33:14Z",
+   "warnings": []
+  },
+  "ruby/basic_ruby_projects/project_caesar_cipher.md": {
+   "errors": [],
+   "source_hash": "e7ed11da8bfd30f8537e2447985d82a9326069814de540852df0e344117c1eb9",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:33:14Z",
+   "translation_hash": "fe70293ec23bef748c96d5d0d2f92ba3deece4bd6078516ddac6d4288d7a4fe9",
+   "validated_at": "2026-12-03T20:33:14Z",
+   "warnings": []
+  },
+  "ruby/basic_ruby_projects/project_stock_picker.md": {
+   "errors": [],
+   "source_hash": "197442791e568144ce5212cf751b34c76897e59523f5baa4040c611f35850549",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:33:14Z",
+   "translation_hash": "27be1f4b97cfa5eed93bc40758b78ec9865591b1a8248333c3545865b0f38f71",
+   "validated_at": "2026-12-03T20:33:14Z",
+   "warnings": []
+  },
+  "ruby/basic_ruby_projects/project_sub_strings.md": {
+   "errors": [],
+   "source_hash": "814ae10ecb453ae4acb4465a7beb4dcca1e572b7a6571f90ad21fdab3586dacc",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:33:14Z",
+   "translation_hash": "525f707761495ae733d8f15b8fa7b151688d8303fd46a4a699bae7bfaf87ad38",
+   "validated_at": "2026-12-03T20:33:14Z",
+   "warnings": []
+  },
   "ruby/introduction/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "44cd6dc55c0137a3c4669dca8f6dd0091a2d81a470fd707151cc736a480ef166",
