@@ -1232,6 +1232,48 @@
    "validated_at": "2026-12-01T21:18:54Z",
    "warnings": []
   },
+  "nodeJS/apis/api_basics.md": {
+   "errors": [],
+   "source_hash": "2b3e40ff21b5c45f005300593a3937d218f4682e1c09ab0e3bf8a9397eed4da5",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:26:24Z",
+   "translation_hash": "0c55ef693b07962a2dab332efeec814a5d25ba9f7f5a325e80d1319f04e33802",
+   "validated_at": "2026-12-03T01:26:24Z",
+   "warnings": []
+  },
+  "nodeJS/apis/api_security.md": {
+   "errors": [],
+   "source_hash": "a65c3b00f296c66ca682eca10fe35e570ae32d696a41fd9a553d6f260f5911f5",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:26:38Z",
+   "translation_hash": "36eeeccd882a862b260e6e70f37782fcedf07a8f28904b4a40d54fb28fc95270",
+   "validated_at": "2026-12-03T01:26:38Z",
+   "warnings": []
+  },
+  "nodeJS/authentication/authentication_basics.md": {
+   "errors": [],
+   "source_hash": "42a372a85d5e2e4eeeaa9e5010be77a931d6a9ad0eb417603189a1066b8bcb1e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:25:32Z",
+   "translation_hash": "2a0282df577d22a65c748bfc90bde2bc3466b0ea047207db0da5a49890370c09",
+   "validated_at": "2026-12-03T01:25:38Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Your complete guide to understanding the express-session library"
+   ]
+  },
+  "nodeJS/authentication/project_members_only.md": {
+   "errors": [],
+   "source_hash": "90880399f13df59be940416125a3ff459797f965a5b2de4442163a2b748f84df",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:25:56Z",
+   "translation_hash": "d76dee62f44480b5ea6187d7cb52736a77b84e7d1deccf975f32a4040e197454",
+   "validated_at": "2026-12-03T01:25:56Z",
+   "warnings": []
+  },
   "nodeJS/express/controllers.md": {
    "errors": [],
    "source_hash": "a7dd3c0d84264e6160961fbcd747953c0186e2e6c21ac4199463d4ea6e630ecc",
