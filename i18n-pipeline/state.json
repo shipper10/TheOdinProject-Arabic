@@ -1669,6 +1669,28 @@
    "validated_at": "2026-12-03T06:27:05Z",
    "warnings": []
   },
+  "react/the_react_ecosystem/fetching_data_in_react.md": {
+   "errors": [],
+   "source_hash": "51dfe52c2bdcce31ba8e2edd4f9d65b1bf431eb97764c45a64ba0d289fd1ab24",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:15:59Z",
+   "translation_hash": "d6bc67f36831593ebe8dba59f3e57491e4c0d98bb8bb8d9a4e3858ec254dc6fc",
+   "validated_at": "2026-12-03T12:15:59Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): How to fetch data in React with performance in mind"
+   ]
+  },
+  "react/the_react_ecosystem/project_shopping_cart.md": {
+   "errors": [],
+   "source_hash": "f33c803b679959517cb8ef14a5896ee1f6c8186a873fa35c112462400c2c2356",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:16:25Z",
+   "translation_hash": "0feef2b93e7d534de2440a2d24fa78800cb204cbecec008974154968f7f49088",
+   "validated_at": "2026-12-03T12:16:25Z",
+   "warnings": []
+  },
   "react/the_react_ecosystem/react_router.md": {
    "errors": [],
    "source_hash": "70bcd099fecf4f69c87601deb0c822043373418157a980c78b43ddcc9b35976f",
@@ -1677,6 +1699,16 @@
    "translated_at": "2026-12-03T12:15:07Z",
    "translation_hash": "1c597fa7ec82e53bff0ac6e41789eed986de2f5a29f356b6889d349fd2acbc7b",
    "validated_at": "2026-12-03T12:15:07Z",
+   "warnings": []
+  },
+  "react/the_react_ecosystem/styling_react_applications.md": {
+   "errors": [],
+   "source_hash": "c69f0b5d5bad3e1815180d36b1ed036c24310970dd8380f65480a99b8613c282",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:16:25Z",
+   "translation_hash": "ec7a16749d6062157d006f2d509dcb9d94281e5a12bb627e1acec16a474d8879",
+   "validated_at": "2026-12-03T12:16:25Z",
    "warnings": []
   }
  },
