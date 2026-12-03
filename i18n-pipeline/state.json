@@ -1831,6 +1831,16 @@
    "validated_at": "2026-12-03T19:51:55Z",
    "warnings": []
   },
+  "ruby/basic_ruby/conditional_logic.md": {
+   "errors": [],
+   "source_hash": "5abbe1f6a25de73b047251d931d0b232c0f5b6469530efb4601f91bad8af794f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:09:58Z",
+   "translation_hash": "5000023c703ee412e1e9817192148490b88224a5a0763789bbfe7b75c2fe9d30",
+   "validated_at": "2026-12-03T20:09:58Z",
+   "warnings": []
+  },
   "ruby/basic_ruby/input_and_output.md": {
    "errors": [],
    "source_hash": "fd1b44f367633579f6c495102bad6b1233e72d74fae8f749a3f91a2f6cba3a46",
