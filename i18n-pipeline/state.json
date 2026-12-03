@@ -1863,6 +1863,16 @@
    "validated_at": "2026-12-03T20:09:58Z",
    "warnings": []
   },
+  "ruby/basic_ruby/debugging.md": {
+   "errors": [],
+   "source_hash": "d60d25646f70845b2b055dd6a4781b2182685f6f87e44a50f5c933c9d869ee89",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:32:41Z",
+   "translation_hash": "2fa4d1120dc11fd7347a2d7765aa5e851f96b3e8e42962f02860003de3b1daa1",
+   "validated_at": "2026-12-03T20:32:41Z",
+   "warnings": []
+  },
   "ruby/basic_ruby/hashes.md": {
    "errors": [],
    "source_hash": "c372e28cfc2502dc7da98eb4b8b8cf704380dd6d671702b5cbefa89507f7758c",
@@ -1901,6 +1911,16 @@
    "translated_at": "2026-12-03T20:30:02Z",
    "translation_hash": "cae35983361b805cd37f75e810dbd6a87ab47376acf3b83fa49158372075be74",
    "validated_at": "2026-12-03T20:30:02Z",
+   "warnings": []
+  },
+  "ruby/basic_ruby/predicate_enumerable_methods.md": {
+   "errors": [],
+   "source_hash": "d016edf0bd966cd5d3dabaa8ae707bf4a599f28052e19cc58070b24e64936f5a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:31:49Z",
+   "translation_hash": "b9cd2badfa7efcea9bc9e52341e88385ab96dc6104b7b6ba59e0d41a691437ec",
+   "validated_at": "2026-12-03T20:31:49Z",
    "warnings": []
   },
   "ruby/basic_ruby/variables.md": {
