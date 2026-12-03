@@ -1841,6 +1841,18 @@
    "validated_at": "2026-12-03T19:51:55Z",
    "warnings": []
   },
+  "ruby/basic_ruby/basic_enumerable_methods.md": {
+   "errors": [],
+   "source_hash": "ac6bbb87ded2fe481d38c72f0e1d05eb56da5b1a1300bbbc97998a7636a4ba8f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:31:15Z",
+   "translation_hash": "ff11786622761d29eb0d1017d5e4ad8dd01e22e347bf119760ed08800baa7456",
+   "validated_at": "2026-12-03T20:31:15Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): end vs curly braces for blocks in Ruby"
+   ]
+  },
   "ruby/basic_ruby/conditional_logic.md": {
    "errors": [],
    "source_hash": "5abbe1f6a25de73b047251d931d0b232c0f5b6469530efb4601f91bad8af794f",

@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-03T20:11:36Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-03T20:31:24Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,14 +8,14 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **126**
+- لم تُترجم بعد: **124**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **185**
+- اجتازت الفحص الآلي: **187**
 - تحتاج مراجعة بشرية (موسومة): **1**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 237,189 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 243,258 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
@@ -28,7 +28,7 @@
 | `nodeJS` | 2 | 25 | 1 | 0 | 0 | 0 |
 | `react` | 0 | 29 | 0 | 0 | 0 | 0 |
 | `databases` | 0 | 3 | 0 | 0 | 0 | 0 |
-| `ruby` | 41 | 9 | 0 | 0 | 0 | 0 |
+| `ruby` | 39 | 11 | 0 | 0 | 0 | 0 |
 | `ruby_on_rails` | 46 | 0 | 0 | 0 | 0 | 0 |
 | `git` | 6 | 0 | 0 | 0 | 0 | 0 |
 | `getting_hired` | 14 | 0 | 0 | 0 | 0 | 0 |
@@ -66,6 +66,7 @@
 - `nodeJS/express/views.md`: long Latin run (untranslated sentence?): How to Use EJS to Template Your Node
 - `nodeJS/authentication/authentication_basics.md`: long Latin run (untranslated sentence?): Your complete guide to understanding the express-session library
 - `react/the_react_ecosystem/fetching_data_in_react.md`: long Latin run (untranslated sentence?): How to fetch data in React with performance in mind
+- `ruby/basic_ruby/basic_enumerable_methods.md`: long Latin run (untranslated sentence?): end vs curly braces for blocks in Ruby
 
 ## ملاحظات
 
