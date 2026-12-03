@@ -1386,6 +1386,26 @@
    "translation_hash": "65961337a267c20d65860ac908b35ed72facf9c2a02db1995f9424977fe325f5",
    "validated_at": "2026-12-01T21:20:40Z",
    "warnings": []
+  },
+  "nodeJS/orms/prisma_orm.md": {
+   "errors": [],
+   "source_hash": "b6a4404ffd33d9ef5a62535d6cc64568eb0a9581ad3b7a38b2a083ee25e2de0b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:23:44Z",
+   "translation_hash": "2bde79a3e5166f67025634b7fe5912a9889eb22db6fd1d632df6dc0702403589",
+   "validated_at": "2026-12-03T01:23:44Z",
+   "warnings": []
+  },
+  "nodeJS/orms/project_file_uploader.md": {
+   "errors": [],
+   "source_hash": "47889ffecddaad54951cc5471ed9836e6c2113ee6c4ff42f887f6350fd58afa6",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:23:44Z",
+   "translation_hash": "eaa90eac5537d62788b3ca5ff38b326e1dec2b9b892af1415a4cfce0d8fc668c",
+   "validated_at": "2026-12-03T01:23:44Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
