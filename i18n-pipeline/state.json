@@ -1519,6 +1519,16 @@
    "validated_at": "2026-12-03T06:29:02Z",
    "warnings": []
   },
+  "react/conclusion/conclusion_full_stack_javascript.md": {
+   "errors": [],
+   "source_hash": "73d3157413aaf677fe1b9631b652f6100e6fd637267d8a27be543c44481cbdd2",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:20:24Z",
+   "translation_hash": "5e31ee88977bc118860e43912c9b21a9e6e103e6de7738f82987ba242f4a81d2",
+   "validated_at": "2026-12-03T12:20:24Z",
+   "warnings": []
+  },
   "react/getting_started_with_react/keys_in_react.md": {
    "errors": [],
    "source_hash": "2a2531ae87e18aa447d282148c59290dd03c5a8d5133a9da23fcb33d18a9ca76",
@@ -1627,6 +1637,36 @@
    "translated_at": "2026-12-03T12:18:37Z",
    "translation_hash": "aa4459f770138418de9659a19f32cd7940e5d291fee9e4667d158414320f9500",
    "validated_at": "2026-12-03T12:18:37Z",
+   "warnings": []
+  },
+  "react/react_and_the_backend/project_messaging_app.md": {
+   "errors": [],
+   "source_hash": "7c4f9980e7a652f1fa4fd07a52445e10424ce6cbb63f1e8c40e86837757a173e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:20:06Z",
+   "translation_hash": "334a4a8d41f84aa829c29e0b795f6862c09ca707dc1e5d48bc7b3c6278fd4907",
+   "validated_at": "2026-12-03T12:20:06Z",
+   "warnings": []
+  },
+  "react/react_and_the_backend/project_wheres_waldo_a_photo_tagging_app.md": {
+   "errors": [],
+   "source_hash": "794f5a672cec875d70a2e52428e47c105d49fbfeecfc3860c11dfdf471572379",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:20:06Z",
+   "translation_hash": "731bf0485f83865b1ed1cd5193cb30d2aff1807a8a00919d693bc47f0d5759ce",
+   "validated_at": "2026-12-03T12:20:06Z",
+   "warnings": []
+  },
+  "react/react_and_the_backend/using_ruby_on_rails_for_your_backend.md": {
+   "errors": [],
+   "source_hash": "fd8df717b09decce28971d457dff8852bcd17fe2a27547736763e6d237391835",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:19:40Z",
+   "translation_hash": "dd13406a4f3689c7e000f4140fb15a81230e5375a00bb4edcbfedf4daca3b59e",
+   "validated_at": "2026-12-03T12:19:40Z",
    "warnings": []
   },
   "react/react_testing/introduction_to_react_testing.md": {
