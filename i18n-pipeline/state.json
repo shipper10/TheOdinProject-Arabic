@@ -1668,6 +1668,16 @@
    "translation_hash": "0cfa8250809e68342e3fbef418c95e8eafa335043a9b80828bedc51a1488ce17",
    "validated_at": "2026-12-03T06:27:05Z",
    "warnings": []
+  },
+  "react/the_react_ecosystem/react_router.md": {
+   "errors": [],
+   "source_hash": "70bcd099fecf4f69c87601deb0c822043373418157a980c78b43ddcc9b35976f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:15:07Z",
+   "translation_hash": "1c597fa7ec82e53bff0ac6e41789eed986de2f5a29f356b6889d349fd2acbc7b",
+   "validated_at": "2026-12-03T12:15:07Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
