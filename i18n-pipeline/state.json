@@ -1578,6 +1578,26 @@
    "translation_hash": "df878c0077317a485f85275fe29bee0f7433940163b4770363c540295a990d73",
    "validated_at": "2026-12-03T06:20:58Z",
    "warnings": []
+  },
+  "react/states_and_effects/introduction_to_state.md": {
+   "errors": [],
+   "source_hash": "3b82450abb84b6e847a732ef07ae304e35e9c56755836f04790f16a4a1247470",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:24:57Z",
+   "translation_hash": "bd66173eac1b30767f4caa142a3d885afd803f8aaf7be1af781007ff30be6d04",
+   "validated_at": "2026-12-03T06:24:57Z",
+   "warnings": []
+  },
+  "react/states_and_effects/more_on_state.md": {
+   "errors": [],
+   "source_hash": "ba830f3de785488683b8d20ee427a8ffad59030ecedd65d1546a9e9c8fb435e2",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:25:31Z",
+   "translation_hash": "aadc13c9958421f5698cdc9f9b12261cecb5b07a163d9e62b3d645d4a366b7a5",
+   "validated_at": "2026-12-03T06:25:31Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
