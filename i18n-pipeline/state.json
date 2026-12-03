@@ -1599,6 +1599,26 @@
    "validated_at": "2026-12-03T06:20:58Z",
    "warnings": []
   },
+  "react/react_testing/introduction_to_react_testing.md": {
+   "errors": [],
+   "source_hash": "bdd613687afe764a634673a6cfad3a5443d487ee061d32c716e3d94514234306",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:29:50Z",
+   "translation_hash": "27ccb2d6ce6de28f7572a2b60e1f46450d1a9e408b38066e619061abab4420a6",
+   "validated_at": "2026-12-03T06:29:50Z",
+   "warnings": []
+  },
+  "react/react_testing/mocking_callbacks_and_components.md": {
+   "errors": [],
+   "source_hash": "13d10ac850070f43ad6436f11a85a1b4fd1de1e2d1cfa1b21d483a2d94362c41",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:30:24Z",
+   "translation_hash": "688c4c522371426be18818c8a3695a214728d2b29849adb6ed8f74d3236f10de",
+   "validated_at": "2026-12-03T06:30:24Z",
+   "warnings": []
+  },
   "react/states_and_effects/how_to_deal_with_side_effects.md": {
    "errors": [],
    "source_hash": "2eb6d291efdb98c120cc13a5889b5ea70042ae1618faac4db4c4b766d38d651e",
