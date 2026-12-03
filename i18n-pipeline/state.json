@@ -1499,6 +1499,26 @@
    "validated_at": "2026-12-03T01:27:58Z",
    "warnings": []
   },
+  "react/class_components/class_based_components.md": {
+   "errors": [],
+   "source_hash": "785234e091d270502a2b3164b40aa828ce29da388d6ad8863bc7945dd985fc28",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:29:02Z",
+   "translation_hash": "8c37fd06f7a5618e81bf88eb2082e8245774d64a5ce0f9b02c867a72a431257e",
+   "validated_at": "2026-12-03T06:29:02Z",
+   "warnings": []
+  },
+  "react/class_components/component_lifecycle_methods.md": {
+   "errors": [],
+   "source_hash": "9ba30fd3010bb58dd12f0e783989f602159c286eede47cc2317b59a1239da976",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T06:29:02Z",
+   "translation_hash": "6478f25b4afc8ac326fdff3497bf081be329783cbd7adf963127e05154582477",
+   "validated_at": "2026-12-03T06:29:02Z",
+   "warnings": []
+  },
   "react/getting_started_with_react/keys_in_react.md": {
    "errors": [],
    "source_hash": "2a2531ae87e18aa447d282148c59290dd03c5a8d5133a9da23fcb33d18a9ca76",
