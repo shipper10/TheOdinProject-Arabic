@@ -169,6 +169,36 @@
     "long Latin run (untranslated sentence?): Guide to the Responsive Images Syntax in HTML"
    ]
   },
+  "databases/databases/databases.md": {
+   "errors": [],
+   "source_hash": "2b6d41bb4d6e7cb56cd7e6ea71349285f1dbc8b119effb47f4e0ad3c181f6834",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:22:22Z",
+   "translation_hash": "2905d66a1ef740688dd26a926287a5b7fefab8f9309fb249b1d5781e19ddb247",
+   "validated_at": "2026-12-03T12:22:22Z",
+   "warnings": []
+  },
+  "databases/databases/databases_and_sql.md": {
+   "errors": [],
+   "source_hash": "5e6267136044a4fe1eaddfe5fe8c1f29685d1c47849a383319c01c4f1def2c9f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:23:22Z",
+   "translation_hash": "b3366d1082d05e72718c97fe6faf0cd5de3e6bf38e98b98145359610a3372f60",
+   "validated_at": "2026-12-03T12:23:22Z",
+   "warnings": []
+  },
+  "databases/databases/project_sql_zoo.md": {
+   "errors": [],
+   "source_hash": "8639aadcec2c68c984ecf07593861d5986b17e71a262616e8065e8bd2c76c562",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:22:22Z",
+   "translation_hash": "c7e8fcf372da96fe6f8e38e20134ae15b32350a452db8095c9112bfe7b1aeb92",
+   "validated_at": "2026-12-03T12:22:22Z",
+   "warnings": []
+  },
   "foundations/html_css/css_foundations/block_and_inline.md": {
    "errors": [],
    "source_hash": "fd601f862b2a77c3d3e9eb0fc78366d4981026dc2ce2b02db6e666adde3b1b81",
@@ -1527,6 +1557,16 @@
    "translated_at": "2026-12-03T12:20:24Z",
    "translation_hash": "5e31ee88977bc118860e43912c9b21a9e6e103e6de7738f82987ba242f4a81d2",
    "validated_at": "2026-12-03T12:20:24Z",
+   "warnings": []
+  },
+  "react/conclusion/conclusion_ruby_on_rails.md": {
+   "errors": [],
+   "source_hash": "bf53eff3c1fed2e03e7386aab221b9f7648bc978eb6bf4e005f600b7d30e33be",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T12:22:22Z",
+   "translation_hash": "5c4bd9e9f99b72e12395f9144240ca5a221f00a65c12490839c6274968f8f8bb",
+   "validated_at": "2026-12-03T12:22:22Z",
    "warnings": []
   },
   "react/getting_started_with_react/keys_in_react.md": {
