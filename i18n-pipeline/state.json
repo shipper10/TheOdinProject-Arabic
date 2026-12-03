@@ -1252,6 +1252,16 @@
    "validated_at": "2026-12-03T01:26:38Z",
    "warnings": []
   },
+  "nodeJS/apis/project_blog_api.md": {
+   "errors": [],
+   "source_hash": "df78fc229c72335b2fee1fba616a4254162a3e70fdb8ecdb06951403290de4ef",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:27:35Z",
+   "translation_hash": "26cc4731747c189599ce66db4ddf114cfae1b8b7ff79caf3ef0993a878826c87",
+   "validated_at": "2026-12-03T01:27:35Z",
+   "warnings": []
+  },
   "nodeJS/authentication/authentication_basics.md": {
    "errors": [],
    "source_hash": "42a372a85d5e2e4eeeaa9e5010be77a931d6a9ad0eb417603189a1066b8bcb1e",
@@ -1379,6 +1389,26 @@
     "long Latin run (untranslated sentence?): How to Use EJS to Template Your Node"
    ]
   },
+  "nodeJS/final_project/conclusion.md": {
+   "errors": [],
+   "source_hash": "d9d430906ffebf3cb2af8b25d546ac42035c3b45822666eebd85e5e371164be8",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:29:12Z",
+   "translation_hash": "f564a7e2dbb31070aa0a67a82abc4870cf1a1a6a71096225e7f98143c92d8902",
+   "validated_at": "2026-12-03T01:29:19Z",
+   "warnings": []
+  },
+  "nodeJS/final_project/project_odin_book.md": {
+   "errors": [],
+   "source_hash": "f1d640814791c918dcfae448abeecbb83f679f2d22a7679fe19fccd5f496c68d",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:28:48Z",
+   "translation_hash": "e569d2ba41291088903e8d49b49cab8dc0a17bd22c9126a27e55dae907263924",
+   "validated_at": "2026-12-03T01:28:48Z",
+   "warnings": []
+  },
   "nodeJS/introduction_to_nodeJS/debugging_node.md": {
    "errors": [],
    "source_hash": "4f4f441d87f165b5c8b2afa5b509045c6083d8bf4a06433f5b69b154bb9dec90",
@@ -1447,6 +1477,26 @@
    "translated_at": "2026-12-03T01:23:44Z",
    "translation_hash": "eaa90eac5537d62788b3ca5ff38b326e1dec2b9b892af1415a4cfce0d8fc668c",
    "validated_at": "2026-12-03T01:23:44Z",
+   "warnings": []
+  },
+  "nodeJS/testing_express/testing_database_operations.md": {
+   "errors": [],
+   "source_hash": "61876d375eea4ec12c66bbd492f9cfcb6b83933270fe9266c0442129a8670827",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:28:19Z",
+   "translation_hash": "09882b698286a68b809a1ac0f69f28317cc03aae50b30599e189fbcc5cda1309",
+   "validated_at": "2026-12-03T01:28:26Z",
+   "warnings": []
+  },
+  "nodeJS/testing_express/testing_routes_and_controllers.md": {
+   "errors": [],
+   "source_hash": "c002d5f45e94a227174f9f13a4034d7ce68516ee4db8cabe325dff9159bc4e28",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T01:27:58Z",
+   "translation_hash": "cc881deddfe683ed7d4a6bcdcd474ab1d5a7162a4f1b2759d7f05ef585d567ba",
+   "validated_at": "2026-12-03T01:27:58Z",
    "warnings": []
   }
  },
