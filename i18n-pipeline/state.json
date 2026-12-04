@@ -1993,6 +1993,16 @@
    "validated_at": "2026-12-03T19:51:16Z",
    "warnings": []
   },
+  "ruby/object_oriented_programming_basics/linting_and_rubocop.md": {
+   "errors": [],
+   "source_hash": "b92ecedf4acf1f90c27949731358eb87dd894cef42c839fe8d211b7913efdc37",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T05:55:17Z",
+   "translation_hash": "33c6f6d9ee1fb33fe188e17392cff81c27f0684f852a541f97290c7267d8c76c",
+   "validated_at": "2026-12-04T05:55:23Z",
+   "warnings": []
+  },
   "ruby/object_oriented_programming_basics/managing_ruby_projects.md": {
    "errors": [],
    "source_hash": "bb489f412f0030db116805dc3f006f1e3d81a6f1ab764151e0582ce294c1f81d",
