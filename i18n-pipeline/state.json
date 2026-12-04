@@ -1821,6 +1821,16 @@
    "validated_at": "2026-12-03T12:16:25Z",
    "warnings": []
   },
+  "ruby/advanced_ruby/blocks.md": {
+   "errors": [],
+   "source_hash": "fd0601106f4e935feedd893104553eeec35a748744980f2d8d5a2aa940a4a845",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T05:57:15Z",
+   "translation_hash": "92b90320539a5fcb2f7a213a352649bd78539b53cd9cc13688529c079a2a70b9",
+   "validated_at": "2026-12-04T05:57:15Z",
+   "warnings": []
+  },
   "ruby/basic_ruby/arrays.md": {
    "errors": [],
    "source_hash": "2c232c596417696db65e50a866a0504d2c78a141b9685db6290ae4228d5ed6ae",
