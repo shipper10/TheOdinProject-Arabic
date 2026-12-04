@@ -2023,6 +2023,26 @@
    "validated_at": "2026-12-04T06:13:10Z",
    "warnings": []
   },
+  "ruby/computer_science/space_complexity.md": {
+   "errors": [],
+   "source_hash": "9f90d1830e8053d3b220a26b68081ed8dac9d770eb560dee1e898deaead28a0f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T19:08:22Z",
+   "translation_hash": "a30c146b369a3d5cef46e59eda90eb4c12fce5e9aeb8fb42939e5a48ac532e9f",
+   "validated_at": "2026-12-04T19:08:22Z",
+   "warnings": []
+  },
+  "ruby/computer_science/time_complexity.md": {
+   "errors": [],
+   "source_hash": "8720e526cc6ed2537e69919f0a6fd441b7c2399ca681973862633f0cbffa3740",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T19:07:41Z",
+   "translation_hash": "1d8e73cc3b7c0cba29a59715ebcc49daa7d9a3d15679841e4d476d8ea95f1b6f",
+   "validated_at": "2026-12-04T19:07:41Z",
+   "warnings": []
+  },
   "ruby/files_and_serialization/files_and_serialization.md": {
    "errors": [],
    "source_hash": "7166e10046b6b1d8d9840df21ae589a158ebcdf3984f7d2f13a2f854ee7a8d1c",
