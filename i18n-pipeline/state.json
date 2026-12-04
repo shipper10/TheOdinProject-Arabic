@@ -1992,6 +1992,36 @@
    "translation_hash": "649dccb61451c0788d52715473c5677b1bacf7204953d30c69d6c9b55bdb4501",
    "validated_at": "2026-12-03T19:51:16Z",
    "warnings": []
+  },
+  "ruby/object_oriented_programming_basics/object_oriented_programming.md": {
+   "errors": [],
+   "source_hash": "cec3d11ada7a7a03a4ae7942acf386a111dbb3041ec89229f78609dd0f87afab",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:33:49Z",
+   "translation_hash": "a98baad3fd016cf28597c8c7fb167fe3309009c1d3f267df2d2f0349cd219ffd",
+   "validated_at": "2026-12-03T20:33:49Z",
+   "warnings": []
+  },
+  "ruby/object_oriented_programming_basics/project_mastermind.md": {
+   "errors": [],
+   "source_hash": "0dcc05a7c00b60efa57f1bb5d59aea15ef9d448b7d3b6c069938f1feed146b9f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:33:49Z",
+   "translation_hash": "3d53727dc319319095c54fe5eea82287dfe08901060298b53f2e2484cb20d6c3",
+   "validated_at": "2026-12-03T20:33:49Z",
+   "warnings": []
+  },
+  "ruby/object_oriented_programming_basics/project_tic_tac_toe.md": {
+   "errors": [],
+   "source_hash": "10002eb5bd97c8aaae85ff9940ff1aea4d1a8cd3e64541724db861876fe827e8",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-03T20:33:49Z",
+   "translation_hash": "2e5ebbcdcd8edcda2d8c9e73b6d831493a517ac87c0b64261554824e536f3a49",
+   "validated_at": "2026-12-03T20:33:49Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
