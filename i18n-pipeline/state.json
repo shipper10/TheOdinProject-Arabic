@@ -1973,6 +1973,28 @@
    "validated_at": "2026-12-03T20:33:14Z",
    "warnings": []
   },
+  "ruby/files_and_serialization/files_and_serialization.md": {
+   "errors": [],
+   "source_hash": "7166e10046b6b1d8d9840df21ae589a158ebcdf3984f7d2f13a2f854ee7a8d1c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T05:55:57Z",
+   "translation_hash": "b18595a12be201b56a9f03b3f806eaf79c690279c0d044d477ab46d5ecf1f0db",
+   "validated_at": "2026-12-04T05:55:57Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Everything You Need to know about Serialization in Ruby on Rails"
+   ]
+  },
+  "ruby/files_and_serialization/project_hangman.md": {
+   "errors": [],
+   "source_hash": "9e8690d799280a6a42afb98d229b5dc9ba81e617a9a66031c4c20fd300040672",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T05:55:57Z",
+   "translation_hash": "a6d2439646053e81e25881eb353a09dfb12b3849e69dd5ac0d4259a568e1a403",
+   "validated_at": "2026-12-04T05:55:57Z",
+   "warnings": []
+  },
   "ruby/introduction/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "44cd6dc55c0137a3c4669dca8f6dd0091a2d81a470fd707151cc736a480ef166",
