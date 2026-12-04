@@ -2176,6 +2176,36 @@
    "translation_hash": "2e5ebbcdcd8edcda2d8c9e73b6d831493a517ac87c0b64261554824e536f3a49",
    "validated_at": "2026-12-03T20:33:49Z",
    "warnings": []
+  },
+  "ruby/testing_ruby_with_rspec/introduction_to_rspec.md": {
+   "errors": [],
+   "source_hash": "bb177f43941376364e69fd5f167cb94287ed115480e7cf4b01f6e26d45389670",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T19:15:59Z",
+   "translation_hash": "aef9891dd9991eec2898ee2bea8d538dde7175d593326de9951904482f30d2fd",
+   "validated_at": "2026-12-04T19:16:04Z",
+   "warnings": []
+  },
+  "ruby/testing_ruby_with_rspec/project_connect_four.md": {
+   "errors": [],
+   "source_hash": "537fa1aab125d532c47c66c6552975aac252b03da9bd7108d5e35b5bbbc9df70",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T19:16:26Z",
+   "translation_hash": "563fd5739da52fc031c668903ce85bb8fd68b0647ccbe6a50fa7045a07e00246",
+   "validated_at": "2026-12-04T19:16:26Z",
+   "warnings": []
+  },
+  "ruby/testing_ruby_with_rspec/test_driven_development.md": {
+   "errors": [],
+   "source_hash": "fc4c946e32cbfdc50e8dc116cfb0aab2365583a4f475788258c6633cec006ab2",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T19:15:17Z",
+   "translation_hash": "faf405eb1ea0b93742706107ec2bf3387a20bd799ba84b20b9dc67d3e77ea703",
+   "validated_at": "2026-12-04T19:15:17Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
