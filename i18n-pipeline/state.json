@@ -2003,6 +2003,48 @@
    "validated_at": "2026-12-04T06:12:54Z",
    "warnings": []
   },
+  "ruby/computer_science/common_data_structures_algorithms.md": {
+   "errors": [],
+   "source_hash": "3801c5712978536fdb66f05deeb0a843e46937be2f7cfa6951dd150eadba3a2b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T19:13:14Z",
+   "translation_hash": "f607ce9f271b7d85bca5c2ebe684c85a1d0ebc5fdbccd79afe0d69d336632cf2",
+   "validated_at": "2026-12-04T19:13:14Z",
+   "warnings": []
+  },
+  "ruby/computer_science/project_binary_search_trees.md": {
+   "errors": [],
+   "source_hash": "abc3846389322e9646e88dff7dcb4ba797c797eaa49c35c79d35f84bea248004",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T19:13:59Z",
+   "translation_hash": "fea4476f3567252f9c149c22a370acb6c172cae38365592c29b1e782402c81a8",
+   "validated_at": "2026-12-04T19:13:59Z",
+   "warnings": []
+  },
+  "ruby/computer_science/project_knights_travails.md": {
+   "errors": [],
+   "source_hash": "9bae400fef46b02133c513407455d9929683948035868a93379023bafff7ae3f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T19:14:15Z",
+   "translation_hash": "796f127fc7b0f0d1f7f41e775ba0093107efb75c744e52783907e6c3d17d82bf",
+   "validated_at": "2026-12-04T19:14:15Z",
+   "warnings": []
+  },
+  "ruby/computer_science/project_linked_lists.md": {
+   "errors": [],
+   "source_hash": "88a9ac1754551fc71a54722ea95d060219aea8d57d9653b034ac7aa5d91944f4",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T19:13:33Z",
+   "translation_hash": "79ee9ed3e636e77a491bdf62be01ca0f0fdb4eb90d0f6c69b9848594e071b565",
+   "validated_at": "2026-12-04T19:13:33Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): A more verbose explanation with plenty of diagrams"
+   ]
+  },
   "ruby/computer_science/project_recursion.md": {
    "errors": [],
    "source_hash": "cd476ed7d8b46c7c4b12b191db32cc22f5f4866ad82f68c8e49f126bc5fa8515",
