@@ -1831,6 +1831,16 @@
    "validated_at": "2026-12-04T05:57:15Z",
    "warnings": []
   },
+  "ruby/advanced_ruby/pattern_matching.md": {
+   "errors": [],
+   "source_hash": "84d1b40c89d295f08e8aa61174a55fee76d82ef6a04f2b9060e10afc94619e8c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T06:12:29Z",
+   "translation_hash": "608a7537a1af93379c2aba2b9600c4cdfdad4fd055cffc3e07972f4d5b695e07",
+   "validated_at": "2026-12-04T06:12:39Z",
+   "warnings": []
+  },
   "ruby/basic_ruby/arrays.md": {
    "errors": [],
    "source_hash": "2c232c596417696db65e50a866a0504d2c78a141b9685db6290ae4228d5ed6ae",
@@ -1981,6 +1991,36 @@
    "translated_at": "2026-12-03T20:33:14Z",
    "translation_hash": "525f707761495ae733d8f15b8fa7b151688d8303fd46a4a699bae7bfaf87ad38",
    "validated_at": "2026-12-03T20:33:14Z",
+   "warnings": []
+  },
+  "ruby/computer_science/a_very_brief_intro_to_cs.md": {
+   "errors": [],
+   "source_hash": "57e1488949b13bb302f9b03dedfd66ce765e6701f3f1d8a7a259d5702b087edb",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T06:12:54Z",
+   "translation_hash": "e82f3118d8a52bf428d0dcc7d156ecd1cf95bc82481cb65276efed9e3121802f",
+   "validated_at": "2026-12-04T06:12:54Z",
+   "warnings": []
+  },
+  "ruby/computer_science/project_recursion.md": {
+   "errors": [],
+   "source_hash": "cd476ed7d8b46c7c4b12b191db32cc22f5f4866ad82f68c8e49f126bc5fa8515",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T18:52:09Z",
+   "translation_hash": "9c0ab1fdb5b97fd9efbef5e2fbd57a32f6e257addc04f19a518d50f9bd4a4201",
+   "validated_at": "2026-12-04T18:52:09Z",
+   "warnings": []
+  },
+  "ruby/computer_science/recursive_methods.md": {
+   "errors": [],
+   "source_hash": "a355d9076961e179d51c820e248736c361dcf69174917204e4cf32fe50c3624c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T06:13:10Z",
+   "translation_hash": "912f15da6afc4efb1dc3cc0687763016bc5569bad1c26a2c99b4396eb76c2894",
+   "validated_at": "2026-12-04T06:13:10Z",
    "warnings": []
   },
   "ruby/files_and_serialization/files_and_serialization.md": {
