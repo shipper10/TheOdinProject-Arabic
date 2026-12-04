@@ -1993,6 +1993,16 @@
    "validated_at": "2026-12-03T19:51:16Z",
    "warnings": []
   },
+  "ruby/object_oriented_programming_basics/managing_ruby_projects.md": {
+   "errors": [],
+   "source_hash": "bb489f412f0030db116805dc3f006f1e3d81a6f1ab764151e0582ce294c1f81d",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-04T05:53:42Z",
+   "translation_hash": "24b869cac011fc2d2d23bb2987b2b5c8e4f4768b555a09455d2d4f685c59f67b",
+   "validated_at": "2026-12-04T05:53:42Z",
+   "warnings": []
+  },
   "ruby/object_oriented_programming_basics/object_oriented_programming.md": {
    "errors": [],
    "source_hash": "cec3d11ada7a7a03a4ae7942acf386a111dbb3041ec89229f78609dd0f87afab",
