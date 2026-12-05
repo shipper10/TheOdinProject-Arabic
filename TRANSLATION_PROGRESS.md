@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-05T21:47:18Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-05T21:51:21Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,14 +8,14 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **86**
+- لم تُترجم بعد: **83**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **225**
-- تحتاج مراجعة بشرية (موسومة): **1**
+- اجتازت الفحص الآلي: **227**
+- تحتاج مراجعة بشرية (موسومة): **2**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 294,823 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 301,310 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
@@ -29,7 +29,7 @@
 | `react` | 0 | 29 | 0 | 0 | 0 | 0 |
 | `databases` | 0 | 3 | 0 | 0 | 0 | 0 |
 | `ruby` | 6 | 44 | 0 | 0 | 0 | 0 |
-| `ruby_on_rails` | 41 | 5 | 0 | 0 | 0 | 0 |
+| `ruby_on_rails` | 38 | 7 | 1 | 0 | 0 | 0 |
 | `git` | 6 | 0 | 0 | 0 | 0 | 0 |
 | `getting_hired` | 14 | 0 | 0 | 0 | 0 | 0 |
 | `shared` | 2 | 0 | 0 | 0 | 0 | 0 |
@@ -37,6 +37,7 @@
 ## ملفات موسومة للمراجعة البشرية وأسبابها
 
 - `nodeJS/express/deployment.md`: Contains volatile hosting provider pricing and free-tier details (Railway, Render, Neon, Aiven) translated as in the English source; verify against current offerings
+- `ruby_on_rails/rails_basics/deployment.md`: Volatile hosting prices, free tiers and provider plans (Render, Koyeb, Fly.io, Railway, Heroku, Aiven, Neon) copied from the English snapshot; verify against current provider pages before publishing
 
 ## تحذيرات آلية غير حاجبة (تحتاج نظرة بشرية)
 

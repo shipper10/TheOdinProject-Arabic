@@ -2307,6 +2307,29 @@
    "validated_at": "2026-12-05T21:47:08Z",
    "warnings": []
   },
+  "ruby_on_rails/rails_basics/deployment.md": {
+   "errors": [],
+   "flags": [
+    "Volatile hosting prices, free tiers and provider plans (Render, Koyeb, Fly.io, Railway, Heroku, Aiven, Neon) copied from the English snapshot; verify against current provider pages before publishing"
+   ],
+   "source_hash": "144b33becd31fd76dcf567322a7ce46c93d0134afe5889c4152ca950c1b27dc5",
+   "stage": "needs_human_review",
+   "status": "needs_human_review",
+   "translated_at": "2026-12-05T21:50:14Z",
+   "translation_hash": "8b9c9d03918b85cda86a886a0ab93619f0c6287050a7e9448ba03518c24d60ed",
+   "validated_at": "2026-12-05T21:51:16Z",
+   "warnings": []
+  },
+  "ruby_on_rails/rails_basics/project_store_app.md": {
+   "errors": [],
+   "source_hash": "f2150d2cc54e8032118f87db78564f723e856c1f0c1f1a4501a14bbf1dbe15e5",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T21:49:05Z",
+   "translation_hash": "3ef5bf7c5f0490260c4d448c3495d952e17233d179124a20431baed6b4edc582",
+   "validated_at": "2026-12-05T21:49:05Z",
+   "warnings": []
+  },
   "ruby_on_rails/rails_basics/routing.md": {
    "errors": [],
    "source_hash": "868afef63373e12d09d22c314e27fb720ece2a82755d20c411a2b93eb015f59b",
@@ -2315,6 +2338,16 @@
    "translated_at": "2026-12-05T06:22:00Z",
    "translation_hash": "6b7852629d1e87fd82680b87d1c9ac8b85d92106306e5825ab6c955183906f64",
    "validated_at": "2026-12-05T06:22:04Z",
+   "warnings": []
+  },
+  "ruby_on_rails/rails_basics/views.md": {
+   "errors": [],
+   "source_hash": "c39d242c1f1e25f0cc51c198cd4dfa6b85b98945b0c041c83062b5db91bfbdee",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T21:48:40Z",
+   "translation_hash": "29e21e1227dac49ea27d5e3be55d6c817475ac89886a9e58e8317f15f19b8397",
+   "validated_at": "2026-12-05T21:48:48Z",
    "warnings": []
   }
  },
