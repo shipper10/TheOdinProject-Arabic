@@ -1841,6 +1841,16 @@
    "validated_at": "2026-12-04T06:12:39Z",
    "warnings": []
   },
+  "ruby/advanced_ruby/project_custom_enumerables.md": {
+   "errors": [],
+   "source_hash": "df03c7feb7af06898e909ab88a940d33efe06470975a8952a7c9dc5ebc6b6581",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:06:45Z",
+   "translation_hash": "b31f67b3b13ca843625e29b78b848351145737cc60621e8f9b15e085374e39b8",
+   "validated_at": "2026-12-05T06:06:45Z",
+   "warnings": []
+  },
   "ruby/basic_ruby/arrays.md": {
    "errors": [],
    "source_hash": "2c232c596417696db65e50a866a0504d2c78a141b9685db6290ae4228d5ed6ae",
@@ -1931,6 +1941,16 @@
    "translated_at": "2026-12-03T20:30:02Z",
    "translation_hash": "cae35983361b805cd37f75e810dbd6a87ab47376acf3b83fa49158372075be74",
    "validated_at": "2026-12-03T20:30:02Z",
+   "warnings": []
+  },
+  "ruby/basic_ruby/nested_collections.md": {
+   "errors": [],
+   "source_hash": "8f0ed2ef3e912d982914aa71d6fa34515d136483e4a7e26227a10ebe81b58ebd",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:07:36Z",
+   "translation_hash": "6110004300bdce7c7b7e611d9aac038c6bd1dff523d2d000fb0cb8e0fb198e15",
+   "validated_at": "2026-12-05T06:07:36Z",
    "warnings": []
   },
   "ruby/basic_ruby/predicate_enumerable_methods.md": {
@@ -2083,6 +2103,26 @@
    "translated_at": "2026-12-04T19:07:41Z",
    "translation_hash": "1d8e73cc3b7c0cba29a59715ebcc49daa7d9a3d15679841e4d476d8ea95f1b6f",
    "validated_at": "2026-12-04T19:07:41Z",
+   "warnings": []
+  },
+  "ruby/conclusion/conclusion.md": {
+   "errors": [],
+   "source_hash": "08ca450c294ef4fd2313a9ccc4fac4e061125b7157d2c05374c74bdcc439fc0e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:06:30Z",
+   "translation_hash": "828742e21a44e5931060f0076c73001c7e20307d112504d6889c217b93d043ed",
+   "validated_at": "2026-12-05T06:06:30Z",
+   "warnings": []
+  },
+  "ruby/conclusion/project_chess.md": {
+   "errors": [],
+   "source_hash": "69b0876b69b8bdeaf9006583a702110b611afe0cbc44d617135c29c6baf898e1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:06:30Z",
+   "translation_hash": "bdc7245709dc71c30ebadced944d3a13dd53ce68228873c65c9a8b9f498b845c",
+   "validated_at": "2026-12-05T06:06:30Z",
    "warnings": []
   },
   "ruby/files_and_serialization/files_and_serialization.md": {
