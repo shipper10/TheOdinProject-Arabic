@@ -2283,8 +2283,8 @@
    "stage": "auto_validated",
    "status": "auto_validated",
    "translated_at": "2026-12-05T06:15:10Z",
-   "translation_hash": "7bc342fcc556db479f47220c7b3c0348b3773c542940f1307d0f7f732bdbec77",
-   "validated_at": "2026-12-05T06:15:13Z",
+   "translation_hash": "3b55bfac89e7ef638d303d3eb8af4a0c137b2831bd081d662eb74580be6c1d66",
+   "validated_at": "2026-12-05T06:16:37Z",
    "warnings": []
   },
   "ruby_on_rails/introduction/web_refresher.md": {
