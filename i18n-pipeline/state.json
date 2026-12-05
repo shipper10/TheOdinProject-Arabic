@@ -2267,6 +2267,36 @@
    "validated_at": "2026-12-04T19:15:17Z",
    "warnings": []
   },
+  "ruby_on_rails/active_record_basics/active_record_basics.md": {
+   "errors": [],
+   "source_hash": "bce8e9af332313710b0213264d949113a81085672a8fd9bb3916f679b386f202",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T22:04:13Z",
+   "translation_hash": "4231ea7fc92fd3f22fb4edb5d1ca686c8e31750f4242689d9862a9879793040f",
+   "validated_at": "2026-12-05T22:04:16Z",
+   "warnings": []
+  },
+  "ruby_on_rails/active_record_basics/project_micro_reddit.md": {
+   "errors": [],
+   "source_hash": "314f00dabb4dbea926fd3b1a10b7d383c1bc26e17f9a4b138087c4fae9dbf6f1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T22:05:04Z",
+   "translation_hash": "69346fb29d70da2e55215daea495413163ff46d33614d07b504f89eb9658accf",
+   "validated_at": "2026-12-05T22:05:04Z",
+   "warnings": []
+  },
+  "ruby_on_rails/assets_and_navigation/asset_pipeline.md": {
+   "errors": [],
+   "source_hash": "09d7eda121c15f2ddfa7c049645c584fe2c776048a543bd1dd3594bfe85bf4b4",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T22:05:31Z",
+   "translation_hash": "f922dc3e9a8d2c59138e75d61c401743bb677ccb6872e56de49b6da16de5af11",
+   "validated_at": "2026-12-05T22:05:31Z",
+   "warnings": []
+  },
   "ruby_on_rails/introduction/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "b2d3daf6940a2a2c2351a3457a0c2891070e3239be01b7ce627f3d89e5ccb8d7",
