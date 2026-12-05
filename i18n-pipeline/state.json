@@ -2266,6 +2266,36 @@
    "translation_hash": "faf405eb1ea0b93742706107ec2bf3387a20bd799ba84b20b9dc67d3e77ea703",
    "validated_at": "2026-12-04T19:15:17Z",
    "warnings": []
+  },
+  "ruby_on_rails/introduction/how_this_course_will_work.md": {
+   "errors": [],
+   "source_hash": "b2d3daf6940a2a2c2351a3457a0c2891070e3239be01b7ce627f3d89e5ccb8d7",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:15:10Z",
+   "translation_hash": "5a45eef2c775c666510ae7f56b8447af2a6b94f6f79021aa140bc682eba2fe78",
+   "validated_at": "2026-12-05T06:15:10Z",
+   "warnings": []
+  },
+  "ruby_on_rails/introduction/project_installing_rails.md": {
+   "errors": [],
+   "source_hash": "290e1a587d460ec80736930078e8f4a0d8d93b721607ee2c60cf56c6ec691f55",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:15:10Z",
+   "translation_hash": "7bc342fcc556db479f47220c7b3c0348b3773c542940f1307d0f7f732bdbec77",
+   "validated_at": "2026-12-05T06:15:13Z",
+   "warnings": []
+  },
+  "ruby_on_rails/introduction/web_refresher.md": {
+   "errors": [],
+   "source_hash": "b504fb2c1ac37f89370b72ca18fe200b960899c614ad44a265ae0ae7a972d740",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:16:03Z",
+   "translation_hash": "81529c3e3c9fcb216ec6c91d2be87278dff69c81497380c4e11cf8f17bb39f27",
+   "validated_at": "2026-12-05T06:16:08Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
