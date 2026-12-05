@@ -2033,6 +2033,16 @@
    "validated_at": "2026-12-04T19:13:14Z",
    "warnings": []
   },
+  "ruby/computer_science/hash_map_data_structure.md": {
+   "errors": [],
+   "source_hash": "60bef7c7acb5b34912f2ecb24eccac58820ea3647e36da7097f3da5668c08965",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:08:44Z",
+   "translation_hash": "78e830cbbc1358c9469559c57a3b1f3a1d06d391e0a50a4b2ace7655893b89c2",
+   "validated_at": "2026-12-05T06:08:48Z",
+   "warnings": []
+  },
   "ruby/computer_science/project_binary_search_trees.md": {
    "errors": [],
    "source_hash": "abc3846389322e9646e88dff7dcb4ba797c797eaa49c35c79d35f84bea248004",
@@ -2041,6 +2051,16 @@
    "translated_at": "2026-12-04T19:13:59Z",
    "translation_hash": "fea4476f3567252f9c149c22a370acb6c172cae38365592c29b1e782402c81a8",
    "validated_at": "2026-12-04T19:13:59Z",
+   "warnings": []
+  },
+  "ruby/computer_science/project_hash_map.md": {
+   "errors": [],
+   "source_hash": "ba28cd9106d700bcee80517ba5bcf4fd367bd87ad0015c1173c6b74d4d2ef766",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:09:11Z",
+   "translation_hash": "85a30bb95b80ec564e25b9d052ed583462714e87bdf3e71afec057bd0b519b7e",
+   "validated_at": "2026-12-05T06:09:16Z",
    "warnings": []
   },
   "ruby/computer_science/project_knights_travails.md": {
