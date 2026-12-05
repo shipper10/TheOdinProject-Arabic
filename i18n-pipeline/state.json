@@ -2296,6 +2296,26 @@
    "translation_hash": "81529c3e3c9fcb216ec6c91d2be87278dff69c81497380c4e11cf8f17bb39f27",
    "validated_at": "2026-12-05T06:16:08Z",
    "warnings": []
+  },
+  "ruby_on_rails/rails_basics/controllers.md": {
+   "errors": [],
+   "source_hash": "0a8fccf5a4b4d244749df590c6d0745a661601b2f45bb899251661a3c1abd559",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:22:57Z",
+   "translation_hash": "2a1262db4acf556353c2388eecc8fe6f09ad1612763638065a06dcdafe069d9a",
+   "validated_at": "2026-12-05T21:47:08Z",
+   "warnings": []
+  },
+  "ruby_on_rails/rails_basics/routing.md": {
+   "errors": [],
+   "source_hash": "868afef63373e12d09d22c314e27fb720ece2a82755d20c411a2b93eb015f59b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-05T06:22:00Z",
+   "translation_hash": "6b7852629d1e87fd82680b87d1c9ac8b85d92106306e5825ab6c955183906f64",
+   "validated_at": "2026-12-05T06:22:04Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
