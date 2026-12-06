@@ -2297,6 +2297,26 @@
    "validated_at": "2026-12-05T22:05:31Z",
    "warnings": []
   },
+  "ruby_on_rails/assets_and_navigation/importmap.md": {
+   "errors": [],
+   "source_hash": "804fd054e1a8b9c907954f66adc3798dfc8000ff5ac7cdae457c14cdac8b1d76",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T08:17:20Z",
+   "translation_hash": "cc007810e0c073c0925d9bfa2570b72822f07283a63941770b1fb749cbaa5a1a",
+   "validated_at": "2026-12-06T08:17:20Z",
+   "warnings": []
+  },
+  "ruby_on_rails/assets_and_navigation/turbo_drive.md": {
+   "errors": [],
+   "source_hash": "f917e2fcfb939f21a407ce3722d5702ecf52dc6f75339a0264284c96deb4c61c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T08:18:02Z",
+   "translation_hash": "60df6d6291de81b16ade47596b0738d6b3517c8a62222db2017465e49de4e3a9",
+   "validated_at": "2026-12-06T08:18:07Z",
+   "warnings": []
+  },
   "ruby_on_rails/introduction/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "b2d3daf6940a2a2c2351a3457a0c2891070e3239be01b7ce627f3d89e5ccb8d7",
