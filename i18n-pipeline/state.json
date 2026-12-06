@@ -2347,6 +2347,16 @@
    "validated_at": "2026-12-06T14:51:38Z",
    "warnings": []
   },
+  "ruby_on_rails/apis/apis_and_building_your_own.md": {
+   "errors": [],
+   "source_hash": "e8375adac59fb5a5f432596270924d2ff5bc5ac13fb89409e1d6450fb0caa718",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T21:57:38Z",
+   "translation_hash": "4c49b29069a5427f84f9df48354982a9cfdf2eca4eab4e1b0fc88754c1f1e966",
+   "validated_at": "2026-12-06T21:57:45Z",
+   "warnings": []
+  },
   "ruby_on_rails/assets_and_navigation/asset_pipeline.md": {
    "errors": [],
    "source_hash": "09d7eda121c15f2ddfa7c049645c584fe2c776048a543bd1dd3594bfe85bf4b4",
