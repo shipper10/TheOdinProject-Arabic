@@ -2317,6 +2317,38 @@
    "validated_at": "2026-12-06T08:18:07Z",
    "warnings": []
   },
+  "ruby_on_rails/forms_and_authentication/form_basics.md": {
+   "errors": [],
+   "source_hash": "9ed49c27d0e8b28f8b727dd850e6b4e884a89058d6b517036391ec247519ca0e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T08:19:28Z",
+   "translation_hash": "efd16ba7086920af5ba2dcc5592617cd487fb0c275c6b8d279dd304c3242ba30",
+   "validated_at": "2026-12-06T08:19:35Z",
+   "warnings": []
+  },
+  "ruby_on_rails/forms_and_authentication/project_forms.md": {
+   "errors": [],
+   "source_hash": "ccc409ca8cf2a496b14428a98e41b72bc689848da86442abcdc62317e2a998cf",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T08:20:30Z",
+   "translation_hash": "71c249a55345dad90f64bbb1a4444cdbe80b3bc95e64ff29734f8a2995d39d66",
+   "validated_at": "2026-12-06T08:20:30Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): This is part of the Forms Project in The Odin Project's Ruby on Rails "
+   ]
+  },
+  "ruby_on_rails/forms_and_authentication/project_members_only.md": {
+   "errors": [],
+   "source_hash": "e5d484d570a8a7564f02163dd16ab2976023d7165f06e621d62f448238e89ec1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T08:20:30Z",
+   "translation_hash": "fccb1e9752799d31a5118500f0c5b1fd63452ba02f9478e14cf46f3f5f7301c9",
+   "validated_at": "2026-12-06T08:20:35Z",
+   "warnings": []
+  },
   "ruby_on_rails/introduction/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "b2d3daf6940a2a2c2351a3457a0c2891070e3239be01b7ce627f3d89e5ccb8d7",
