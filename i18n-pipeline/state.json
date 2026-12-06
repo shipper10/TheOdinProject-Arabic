@@ -2357,6 +2357,28 @@
    "validated_at": "2026-12-06T21:57:45Z",
    "warnings": []
   },
+  "ruby_on_rails/apis/project_kittens_api.md": {
+   "errors": [],
+   "source_hash": "8be893919516e139597fd00c115b5f6d40ee1eb2fb5206b6bdfec25cc21f4e0a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T22:00:39Z",
+   "translation_hash": "3f3f3921adb4514c29a5ee8d7777c3f6b9e808db2d7c3a9d31d94afb5b2eb1b6",
+   "validated_at": "2026-12-06T22:00:39Z",
+   "warnings": []
+  },
+  "ruby_on_rails/apis/working_with_external_apis.md": {
+   "errors": [],
+   "source_hash": "86f81fc0f51c48596ae27bb6eb135008a19cffb81f561bac8b4a6a1d46d43c37",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T21:59:51Z",
+   "translation_hash": "95674a2f28d5f5242db025eb36a1aa3c0b8cd9354e45ba01b77bc616a3dc052a",
+   "validated_at": "2026-12-06T21:59:51Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Consuming APIs like a Pro by Cecy Correa"
+   ]
+  },
   "ruby_on_rails/assets_and_navigation/asset_pipeline.md": {
    "errors": [],
    "source_hash": "09d7eda121c15f2ddfa7c049645c584fe2c776048a543bd1dd3594bfe85bf4b4",
