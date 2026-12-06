@@ -2287,6 +2287,16 @@
    "validated_at": "2026-12-05T22:05:04Z",
    "warnings": []
   },
+  "ruby_on_rails/advanced_forms_and_activerecord/active_record_queries.md": {
+   "errors": [],
+   "source_hash": "f24006d1b28ad273c8932d27a8b91f484e833210beceda422cca10278f1c2210",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T09:43:24Z",
+   "translation_hash": "3cad91408d730d89b1bf9a91309d81fffc280fbc48ffd7dea40a150e52bd9b6e",
+   "validated_at": "2026-12-06T09:43:30Z",
+   "warnings": []
+  },
   "ruby_on_rails/assets_and_navigation/asset_pipeline.md": {
    "errors": [],
    "source_hash": "09d7eda121c15f2ddfa7c049645c584fe2c776048a543bd1dd3594bfe85bf4b4",
