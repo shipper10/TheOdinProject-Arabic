@@ -2317,6 +2317,26 @@
    "validated_at": "2026-12-06T09:43:30Z",
    "warnings": []
   },
+  "ruby_on_rails/advanced_forms_and_activerecord/forms_advanced.md": {
+   "errors": [],
+   "source_hash": "e026421d2c450f148499d73777d01ee3b3b22a90f6fa2f8306e5e8c9bad749e0",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T21:55:58Z",
+   "translation_hash": "403787079eda4c9d9a076ccd112f289dd20ea059f36e3a620d860bda51ecc0b2",
+   "validated_at": "2026-12-06T21:56:26Z",
+   "warnings": []
+  },
+  "ruby_on_rails/advanced_forms_and_activerecord/project_flight_booker.md": {
+   "errors": [],
+   "source_hash": "ffb01535f0c756abc175494524ff580ebaaea65d13ca9a11c676479f1ca2ca44",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T21:56:26Z",
+   "translation_hash": "7b63d6aab211113f1012ff6a24e63b881e1e58dc93bfcd485f46d659187c5c7a",
+   "validated_at": "2026-12-06T21:56:26Z",
+   "warnings": []
+  },
   "ruby_on_rails/advanced_forms_and_activerecord/project_private_events.md": {
    "errors": [],
    "source_hash": "2e314422c752f9d780948a9a136b42c2f6bbeae34da9f03dd0920a3657091efa",
