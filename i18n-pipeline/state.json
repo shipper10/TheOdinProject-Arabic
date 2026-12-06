@@ -2349,6 +2349,16 @@
    "validated_at": "2026-12-06T08:20:35Z",
    "warnings": []
   },
+  "ruby_on_rails/forms_and_authentication/sessions_cookies_authentication.md": {
+   "errors": [],
+   "source_hash": "b24787a1e8ac86162f61c7a212a27527f976ed785913bdda442d376288edf807",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T09:41:06Z",
+   "translation_hash": "5ccf9ef884f4bc42cc39a54e6f7e1a6f328a18c71de30667ac40b5651cb116a7",
+   "validated_at": "2026-12-06T09:41:10Z",
+   "warnings": []
+  },
   "ruby_on_rails/introduction/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "b2d3daf6940a2a2c2351a3457a0c2891070e3239be01b7ce627f3d89e5ccb8d7",
