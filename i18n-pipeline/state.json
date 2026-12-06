@@ -2287,6 +2287,26 @@
    "validated_at": "2026-12-05T22:05:04Z",
    "warnings": []
   },
+  "ruby_on_rails/advanced_forms_and_activerecord/active_record_associations.md": {
+   "errors": [],
+   "source_hash": "62aef0931f5b41bd104c735431e96fa64b375bf58e3d3069892ad9652038ba9a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T14:50:58Z",
+   "translation_hash": "d75c73afc8a750315b914b432ec442310bdc5942e8c303185901550cd6feba74",
+   "validated_at": "2026-12-06T14:50:58Z",
+   "warnings": []
+  },
+  "ruby_on_rails/advanced_forms_and_activerecord/active_record_callbacks.md": {
+   "errors": [],
+   "source_hash": "13b3e4b45525896e7179cfca35f9608ee98b73ae1cc0c2e30f32a35c38eddca1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T14:51:38Z",
+   "translation_hash": "fd062f5ef864886cefdda9e56ceb4d4c188e2472c24f9d0e692ad033266f57fb",
+   "validated_at": "2026-12-06T14:51:38Z",
+   "warnings": []
+  },
   "ruby_on_rails/advanced_forms_and_activerecord/active_record_queries.md": {
    "errors": [],
    "source_hash": "f24006d1b28ad273c8932d27a8b91f484e833210beceda422cca10278f1c2210",
@@ -2295,6 +2315,16 @@
    "translated_at": "2026-12-06T09:43:24Z",
    "translation_hash": "3cad91408d730d89b1bf9a91309d81fffc280fbc48ffd7dea40a150e52bd9b6e",
    "validated_at": "2026-12-06T09:43:30Z",
+   "warnings": []
+  },
+  "ruby_on_rails/advanced_forms_and_activerecord/project_private_events.md": {
+   "errors": [],
+   "source_hash": "2e314422c752f9d780948a9a136b42c2f6bbeae34da9f03dd0920a3657091efa",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-06T14:51:38Z",
+   "translation_hash": "762d25fc462fceef0e0c561d31ba4d865207a7bc03c76010392910d6d476ed04",
+   "validated_at": "2026-12-06T14:51:38Z",
    "warnings": []
   },
   "ruby_on_rails/assets_and_navigation/asset_pipeline.md": {
