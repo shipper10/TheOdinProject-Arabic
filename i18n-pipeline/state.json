@@ -2491,6 +2491,18 @@
    "validated_at": "2026-12-05T06:16:08Z",
    "warnings": []
   },
+  "ruby_on_rails/mailers_advanced_topics/advanced_topics.md": {
+   "errors": [],
+   "source_hash": "c9f7f075f7f13e59af910f2523be4466a62321a811918a58ab6c967562acad0c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T06:47:39Z",
+   "translation_hash": "1a9fa046224b31eef23e7cab2ed78b20b83a1497e18501d5453a6a1d70bbd1dd",
+   "validated_at": "2026-12-07T06:47:39Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): In Relentless Pursuit of REST by Derek Prior"
+   ]
+  },
   "ruby_on_rails/mailers_advanced_topics/mailers.md": {
    "errors": [],
    "source_hash": "71f534ac9e8c180b97dbb8c8adf3b4888feb0eefd3ff931c0ce5a2d7f6c9dbea",
@@ -2499,6 +2511,26 @@
    "translated_at": "2026-12-07T06:43:28Z",
    "translation_hash": "4b3f9d4e0e531a5113ff12e38c779a3d5c6740f8e9f1d2d9d581ac9b7fe5a642",
    "validated_at": "2026-12-07T06:43:28Z",
+   "warnings": []
+  },
+  "ruby_on_rails/mailers_advanced_topics/project_odin_book.md": {
+   "errors": [],
+   "source_hash": "55b8b9eecc402575c76d0661ffcf4d0bdb78c4f1c1bf81bde9db948f9d6d92d7",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T06:46:17Z",
+   "translation_hash": "9b647f07f2d8d6f445d43fd5ccc1c46abc2b18c3a1e02ae77ba5976a1e62149e",
+   "validated_at": "2026-12-07T06:46:17Z",
+   "warnings": []
+  },
+  "ruby_on_rails/mailers_advanced_topics/project_sending_confirmation_emails.md": {
+   "errors": [],
+   "source_hash": "00b99aca111e86518eec3b77493394d1d5c5b666c8d13a437da8c8ea8782e300",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T06:46:17Z",
+   "translation_hash": "13a3adac4f18ece73281a617eb2bea44daeb95a07127dc57a820af8054752745",
+   "validated_at": "2026-12-07T06:46:17Z",
    "warnings": []
   },
   "ruby_on_rails/rails_basics/controllers.md": {
