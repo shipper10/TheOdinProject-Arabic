@@ -2471,6 +2471,16 @@
    "validated_at": "2026-12-05T06:15:10Z",
    "warnings": []
   },
+  "ruby_on_rails/introduction/installing_psql.md": {
+   "errors": [],
+   "source_hash": "23152534bafb991578932e21b63fd7437b8364b4f5c49ac72b77fc7ac88f9b70",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:13:47Z",
+   "translation_hash": "23c7b8feb4b989a15a4f7a413ce00494ab366eba1181ed6623d979cf5037b9aa",
+   "validated_at": "2026-12-07T12:13:47Z",
+   "warnings": []
+  },
   "ruby_on_rails/introduction/project_installing_rails.md": {
    "errors": [],
    "source_hash": "290e1a587d460ec80736930078e8f4a0d8d93b721607ee2c60cf56c6ec691f55",
@@ -2503,6 +2513,16 @@
     "long Latin run (untranslated sentence?): In Relentless Pursuit of REST by Derek Prior"
    ]
   },
+  "ruby_on_rails/mailers_advanced_topics/conclusion.md": {
+   "errors": [],
+   "source_hash": "441624ff8df1ee659fd79c877bf341e75996f62734ad0e0aed4485196f93b2bf",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:13:47Z",
+   "translation_hash": "4b95e8274fbf0512a0dfe0270a5d879bfc6c313d75ab24a4c484c351e981ab74",
+   "validated_at": "2026-12-07T12:13:47Z",
+   "warnings": []
+  },
   "ruby_on_rails/mailers_advanced_topics/mailers.md": {
    "errors": [],
    "source_hash": "71f534ac9e8c180b97dbb8c8adf3b4888feb0eefd3ff931c0ce5a2d7f6c9dbea",
@@ -2532,6 +2552,18 @@
    "translation_hash": "13a3adac4f18ece73281a617eb2bea44daeb95a07127dc57a820af8054752745",
    "validated_at": "2026-12-07T06:46:17Z",
    "warnings": []
+  },
+  "ruby_on_rails/mailers_advanced_topics/websockets_and_actioncable.md": {
+   "errors": [],
+   "source_hash": "0719d6fef4ff19a91f0f1ccc23301c88d153f6f0aba831e4683526c166b24bdd",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:12:56Z",
+   "translation_hash": "ef802e460b8a020c0e903cd88e17f57346ae2cad831b77c0e4f78631bed833cc",
+   "validated_at": "2026-12-07T12:12:56Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): bundle exec' to your command may solve this"
+   ]
   },
   "ruby_on_rails/rails_basics/controllers.md": {
    "errors": [],
