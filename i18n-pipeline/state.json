@@ -2491,6 +2491,16 @@
    "validated_at": "2026-12-05T06:16:08Z",
    "warnings": []
   },
+  "ruby_on_rails/mailers_advanced_topics/mailers.md": {
+   "errors": [],
+   "source_hash": "71f534ac9e8c180b97dbb8c8adf3b4888feb0eefd3ff931c0ce5a2d7f6c9dbea",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T06:43:28Z",
+   "translation_hash": "4b3f9d4e0e531a5113ff12e38c779a3d5c6740f8e9f1d2d9d581ac9b7fe5a642",
+   "validated_at": "2026-12-07T06:43:28Z",
+   "warnings": []
+  },
   "ruby_on_rails/rails_basics/controllers.md": {
    "errors": [],
    "source_hash": "0a8fccf5a4b4d244749df590c6d0745a661601b2f45bb899251661a3c1abd559",
@@ -2563,6 +2573,28 @@
    "translation_hash": "281e774e65a3a6e29196f4fe8a085844cae5ac7e2eb6805ac5e3ba3a64b87072",
    "validated_at": "2026-12-07T06:22:47Z",
    "warnings": []
+  },
+  "ruby_on_rails/rails_sprinkles/stimulus_js.md": {
+   "errors": [],
+   "source_hash": "cae09464be087e7c9f6bd6fe0409da09a6c24ebba4cda42fbcdd10d826153f85",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T06:42:50Z",
+   "translation_hash": "b23189c6ece9dd8182143f4fe91879d8268596c5d9a3f9046f5064b8bf26fb04",
+   "validated_at": "2026-12-07T06:42:50Z",
+   "warnings": []
+  },
+  "ruby_on_rails/rails_sprinkles/turbo.md": {
+   "errors": [],
+   "source_hash": "906205baa26328694499e1d014066cb7cdb59d07b4077f545df99fc5ddc1890d",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T06:42:05Z",
+   "translation_hash": "289f0ef1e673b78b6c6a6c13a4b41ee4bb97fbd0ebab3d8064bb740dacb60022",
+   "validated_at": "2026-12-07T06:42:05Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): What Are Single Page Applications and Why Do People Like Them So Much"
+   ]
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"

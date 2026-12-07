@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-07T06:23:34Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-07T06:43:37Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,14 +8,14 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **62**
+- لم تُترجم بعد: **59**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **248**
+- اجتازت الفحص الآلي: **251**
 - تحتاج مراجعة بشرية (موسومة): **2**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 340,824 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 347,572 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
@@ -29,7 +29,7 @@
 | `react` | 0 | 29 | 0 | 0 | 0 | 0 |
 | `databases` | 0 | 3 | 0 | 0 | 0 | 0 |
 | `ruby` | 6 | 44 | 0 | 0 | 0 | 0 |
-| `ruby_on_rails` | 17 | 28 | 1 | 0 | 0 | 0 |
+| `ruby_on_rails` | 14 | 31 | 1 | 0 | 0 | 0 |
 | `git` | 6 | 0 | 0 | 0 | 0 | 0 |
 | `getting_hired` | 14 | 0 | 0 | 0 | 0 | 0 |
 | `shared` | 2 | 0 | 0 | 0 | 0 | 0 |
@@ -72,6 +72,7 @@
 - `ruby/computer_science/project_linked_lists.md`: long Latin run (untranslated sentence?): A more verbose explanation with plenty of diagrams
 - `ruby_on_rails/forms_and_authentication/project_forms.md`: long Latin run (untranslated sentence?): This is part of the Forms Project in The Odin Project's Ruby on Rails 
 - `ruby_on_rails/apis/working_with_external_apis.md`: long Latin run (untranslated sentence?): Consuming APIs like a Pro by Cecy Correa
+- `ruby_on_rails/rails_sprinkles/turbo.md`: long Latin run (untranslated sentence?): What Are Single Page Applications and Why Do People Like Them So Much
 
 ## ملاحظات
 
