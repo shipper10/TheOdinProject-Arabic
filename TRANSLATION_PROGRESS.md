@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-07T12:16:54Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-07T12:18:41Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,14 +8,14 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **50**
+- لم تُترجم بعد: **47**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **260**
+- اجتازت الفحص الآلي: **263**
 - تحتاج مراجعة بشرية (موسومة): **2**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 362,385 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 366,590 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
@@ -30,7 +30,7 @@
 | `databases` | 0 | 3 | 0 | 0 | 0 | 0 |
 | `ruby` | 6 | 44 | 0 | 0 | 0 | 0 |
 | `ruby_on_rails` | 5 | 40 | 1 | 0 | 0 | 0 |
-| `git` | 6 | 0 | 0 | 0 | 0 | 0 |
+| `git` | 3 | 3 | 0 | 0 | 0 | 0 |
 | `getting_hired` | 14 | 0 | 0 | 0 | 0 | 0 |
 | `shared` | 2 | 0 | 0 | 0 | 0 | 0 |
 
@@ -75,6 +75,8 @@
 - `ruby_on_rails/rails_sprinkles/turbo.md`: long Latin run (untranslated sentence?): What Are Single Page Applications and Why Do People Like Them So Much
 - `ruby_on_rails/mailers_advanced_topics/advanced_topics.md`: long Latin run (untranslated sentence?): In Relentless Pursuit of REST by Derek Prior
 - `ruby_on_rails/mailers_advanced_topics/websockets_and_actioncable.md`: long Latin run (untranslated sentence?): bundle exec' to your command may solve this
+- `git/foundations_git/git_basics.md`: long Latin run (untranslated sentence?): Support for password authentication was removed on August
+- `git/foundations_git/commit_messages.md`: long Latin run (untranslated sentence?): Add missing link and alt text to the company's logo | long Latin run (untranslated sentence?): Screen readers won't read the images to users with disabilities withou
 
 ## ملاحظات
 

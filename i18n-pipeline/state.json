@@ -642,6 +642,41 @@
     "long Latin run (untranslated sentence?): disabled due to unique and intended lesson structure"
    ]
   },
+  "git/foundations_git/commit_messages.md": {
+   "errors": [],
+   "source_hash": "1a7c2cec596b4204e2467d6a6231d982f52fb819087c07869518b28a646a9fa0",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:17:41Z",
+   "translation_hash": "59f76f551a1482179e3e394fbca62625039189ecbb4960ac0482889727d510d9",
+   "validated_at": "2026-12-07T12:17:41Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Add missing link and alt text to the company's logo",
+    "long Latin run (untranslated sentence?): Screen readers won't read the images to users with disabilities withou"
+   ]
+  },
+  "git/foundations_git/git_basics.md": {
+   "errors": [],
+   "source_hash": "11d54ee61c8a8ed0b7fefedcd782f5d197a6deb28c0a2e85b8fa94afef8c815c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:18:31Z",
+   "translation_hash": "e52e10f2d50cffe7890843c9d7051ca5b3dab88159cac03b09c8f777b8cfff6b",
+   "validated_at": "2026-12-07T12:18:31Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Support for password authentication was removed on August"
+   ]
+  },
+  "git/foundations_git/introduction_to_git.md": {
+   "errors": [],
+   "source_hash": "b522350fa2fe4404a5575f9cce3d730689bc25bd22b744af9e94a9381f1ec068",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:17:41Z",
+   "translation_hash": "7fe9ace3dbcc6dd3354278a1168bc0190d0bc66faf97a20b5f925c728f003380",
+   "validated_at": "2026-12-07T12:17:41Z",
+   "warnings": []
+  },
   "intermediate_html_css/forms/form_basics.md": {
    "errors": [],
    "source_hash": "00ddd100131e37a2f4089fa8d26b7176c19887b3f368698cd34ca508ccddad5a",
