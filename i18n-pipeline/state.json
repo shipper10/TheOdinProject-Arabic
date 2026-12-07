@@ -2367,6 +2367,16 @@
    "validated_at": "2026-12-06T22:00:39Z",
    "warnings": []
   },
+  "ruby_on_rails/apis/project_pexels_api.md": {
+   "errors": [],
+   "source_hash": "639f465bc4ecde8f08cae1d1556f1b59c94ef7118fd5a56e745c828c98791522",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T06:21:34Z",
+   "translation_hash": "d6c00b548d4f4e40b7abd3c378d054a7f7a228c3dfeba083d41bff7a7d26af1f",
+   "validated_at": "2026-12-07T06:21:34Z",
+   "warnings": []
+  },
   "ruby_on_rails/apis/working_with_external_apis.md": {
    "errors": [],
    "source_hash": "86f81fc0f51c48596ae27bb6eb135008a19cffb81f561bac8b4a6a1d46d43c37",
@@ -2532,6 +2542,26 @@
    "translated_at": "2026-12-05T21:48:40Z",
    "translation_hash": "29e21e1227dac49ea27d5e3be55d6c817475ac89886a9e58e8317f15f19b8397",
    "validated_at": "2026-12-05T21:48:48Z",
+   "warnings": []
+  },
+  "ruby_on_rails/rails_sprinkles/css_bundling.md": {
+   "errors": [],
+   "source_hash": "bc55aecca17d57deccc2dec743380bbbe75d7814bf6037cff36d777ba546e630",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T06:21:59Z",
+   "translation_hash": "a4451c7a3c8140a9754b6d3161ee3b7f0068203da4d49330da865849e0742da2",
+   "validated_at": "2026-12-07T06:21:59Z",
+   "warnings": []
+  },
+  "ruby_on_rails/rails_sprinkles/js_bundling.md": {
+   "errors": [],
+   "source_hash": "5822046bb2071ed3f8c46c98ddc57f175a1ee9e878682e4867c438591816cb83",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T06:22:47Z",
+   "translation_hash": "281e774e65a3a6e29196f4fe8a085844cae5ac7e2eb6805ac5e3ba3a64b87072",
+   "validated_at": "2026-12-07T06:22:47Z",
    "warnings": []
   }
  },
