@@ -2277,6 +2277,36 @@
    "validated_at": "2026-12-05T22:04:16Z",
    "warnings": []
   },
+  "ruby_on_rails/active_record_basics/basic_associations.md": {
+   "errors": [],
+   "source_hash": "6dfdff458a5faf5c471480d990adcb60dc29b25907aaf3feb5280f539f572181",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:16:12Z",
+   "translation_hash": "8160229b3232e3bb075ecfb87f14e4e28e38251d821df28c663cb8cd177e9858",
+   "validated_at": "2026-12-07T12:16:12Z",
+   "warnings": []
+  },
+  "ruby_on_rails/active_record_basics/basic_validations.md": {
+   "errors": [],
+   "source_hash": "ef4657256ceff7bcaf4d6b7594fbe79df772adac593208b6164691e8f5978b23",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:16:12Z",
+   "translation_hash": "e97a49ca6ed2d109b522563854236778ea181f30298d6cab7a47b45fe6121c0e",
+   "validated_at": "2026-12-07T12:16:12Z",
+   "warnings": []
+  },
+  "ruby_on_rails/active_record_basics/migrations.md": {
+   "errors": [],
+   "source_hash": "f7373c8c097e617504b5d0c97787000114c8c53977f911aebe6d815c4113e7e4",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:16:46Z",
+   "translation_hash": "3c5730c22828aba788d1bc212651af09574a159b77e1bcd216f5b7fc0752b204",
+   "validated_at": "2026-12-07T12:16:46Z",
+   "warnings": []
+  },
   "ruby_on_rails/active_record_basics/project_micro_reddit.md": {
    "errors": [],
    "source_hash": "314f00dabb4dbea926fd3b1a10b7d383c1bc26e17f9a4b138087c4fae9dbf6f1",
