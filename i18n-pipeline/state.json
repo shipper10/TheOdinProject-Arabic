@@ -677,6 +677,36 @@
    "validated_at": "2026-12-07T12:17:41Z",
    "warnings": []
   },
+  "git/intermediate_git/a_deeper_look_at_git.md": {
+   "errors": [],
+   "source_hash": "a9f31bfee59c6b92bf30013c2f0808774e4330857e7ddcf4736ff0c839007daa",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:19:40Z",
+   "translation_hash": "56fe0498be0b8faa432fdd8c784d4656ecc5232804db92c398eb466859de3797",
+   "validated_at": "2026-12-07T12:19:40Z",
+   "warnings": []
+  },
+  "git/intermediate_git/using_git_in_the_real_world.md": {
+   "errors": [],
+   "source_hash": "75439731ce710ad997b348dc0a6ec540ac1e724a04c90eee75adf829563a8b5a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:20:38Z",
+   "translation_hash": "7162f4c0fce9b125fcebb34761e17b55a6c5c4860e70a88f1bdac8f462a52c13",
+   "validated_at": "2026-12-07T12:20:50Z",
+   "warnings": []
+  },
+  "git/intermediate_git/working_with_remotes.md": {
+   "errors": [],
+   "source_hash": "8093f9cbf474152d9afb831043811f683e1047e1d13e6637d370228f2edf2d9b",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T12:20:38Z",
+   "translation_hash": "0c12bae1a53c9fffa676cf12db47ad06f83d647ae8c5a12d5956f8caf3019ed8",
+   "validated_at": "2026-12-07T12:20:38Z",
+   "warnings": []
+  },
   "intermediate_html_css/forms/form_basics.md": {
    "errors": [],
    "source_hash": "00ddd100131e37a2f4089fa8d26b7176c19887b3f368698cd34ca508ccddad5a",
