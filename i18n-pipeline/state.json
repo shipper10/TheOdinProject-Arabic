@@ -479,6 +479,21 @@
    "validated_at": "2026-12-08T07:17:13Z",
    "warnings": []
   },
+  "foundations/installations/installation_guides/linux/virtual_machine.md": {
+   "errors": [],
+   "flags": [
+    "Pinned VirtualBox 7.2.22 / Xubuntu 24.04.5 versions and UI steps are volatile; verify"
+   ],
+   "source_hash": "c33e7bf40bcf05d573c00300f276a26e6d38c1f29b89277b9b7d6f611344e8cb",
+   "stage": "needs_human_review",
+   "status": "needs_human_review",
+   "translated_at": "2026-12-08T07:19:08Z",
+   "translation_hash": "29e16c5092645f26c95460149ef617a62e5bd09325e7513ea9bbb39343edbf8b",
+   "validated_at": "2026-12-08T07:19:15Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): What apps would you like to install to start with"
+   ]
+  },
   "foundations/installations/installation_guides/linux/wsl2.md": {
    "errors": [],
    "source_hash": "0bd914070b78f011e65022944a29f5a70cddbdb311dd873a85da7e1ebc7e4552",

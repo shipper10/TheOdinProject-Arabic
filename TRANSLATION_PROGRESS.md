@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-08T07:16:33Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-08T07:17:20Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,20 +8,20 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **5**
+- لم تُترجم بعد: **3**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **305**
-- تحتاج مراجعة بشرية (موسومة): **2**
+- اجتازت الفحص الآلي: **306**
+- تحتاج مراجعة بشرية (موسومة): **3**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 399,195 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 400,849 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
 | المقرر | لم تُترجم | اجتازت الفحص | موسومة للمراجعة | روجعت | فاشلة | قديمة |
 |---|---|---|---|---|---|---|
-| `foundations` | 3 | 55 | 0 | 0 | 0 | 0 |
+| `foundations` | 1 | 56 | 1 | 0 | 0 | 0 |
 | `intermediate_html_css` | 0 | 22 | 0 | 0 | 0 | 0 |
 | `advanced_html_css` | 0 | 16 | 0 | 0 | 0 | 0 |
 | `javascript` | 0 | 38 | 0 | 0 | 0 | 0 |
@@ -38,6 +38,7 @@
 
 - `nodeJS/express/deployment.md`: Contains volatile hosting provider pricing and free-tier details (Railway, Render, Neon, Aiven) translated as in the English source; verify against current offerings
 - `ruby_on_rails/rails_basics/deployment.md`: Volatile hosting prices, free tiers and provider plans (Render, Koyeb, Fly.io, Railway, Heroku, Aiven, Neon) copied from the English snapshot; verify against current provider pages before publishing
+- `foundations/installations/installation_guides/linux/dual_boot.md`: Ubuntu LTS version (24.04) and third-party installer steps are volatile; verify against current Ubuntu docs
 
 ## تحذيرات آلية غير حاجبة (تحتاج نظرة بشرية)
 
