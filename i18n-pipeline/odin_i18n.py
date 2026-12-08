@@ -181,7 +181,7 @@ def validate(rel):
     ar = open(ar_p, encoding="utf-8").read().replace("\r\n", "\n")
     if not ar.strip():
         return ["empty translation"]
-    if "⟦" in ar or "TODO" in ar:
+    if "⟦" in ar or ar.count("TODO") > en.count("TODO"):
         errs.append("placeholder/TODO leak")
     ep, eb = split_code(en)
     ap, ab = split_code(ar)

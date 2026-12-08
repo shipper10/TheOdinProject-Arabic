@@ -642,6 +642,82 @@
     "long Latin run (untranslated sentence?): disabled due to unique and intended lesson structure"
    ]
   },
+  "getting_hired/applying_and_interviewing/applying.md": {
+   "errors": [],
+   "source_hash": "9f69b5b9abed6f4ad98c3c112906130bdf7cf0d8ba1be2fe6b461ee88d83000c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:28:45Z",
+   "translation_hash": "cb9a967d80cd63ec9b8969db25abac0bf46eb535a0cdf51d7bd130b77fcce790",
+   "validated_at": "2026-12-08T00:28:45Z",
+   "warnings": []
+  },
+  "getting_hired/applying_and_interviewing/collect_leads.md": {
+   "errors": [],
+   "source_hash": "1940131f2c5b16a8a7c4d9c62811b91b9dc03aca9d7759b223b63c0e4dec350c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:28:02Z",
+   "translation_hash": "815555e880bcd84bc3ff5a3038c5d651080f1e4fafc7b80615c7d0ae5a0a43da",
+   "validated_at": "2026-12-08T00:28:02Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): overflow div required as table would render wider than content width"
+   ]
+  },
+  "getting_hired/applying_and_interviewing/conclusion.md": {
+   "errors": [],
+   "source_hash": "779cc410326c78460e82bc14b7735f3634cbe45b1254f9cfc031acaaf25ac19f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:28:45Z",
+   "translation_hash": "1e20e879239d076f37d0029d3649701b01fe97fbb9761be095a7a4258a139cf4",
+   "validated_at": "2026-12-08T00:28:45Z",
+   "warnings": []
+  },
+  "getting_hired/applying_and_interviewing/handling_an_offer.md": {
+   "errors": [],
+   "source_hash": "f3739c85c0451bc4d15c1cb70f8ebd3c9b06988bf0dcc33099e0bbb02e2ff244",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:28:45Z",
+   "translation_hash": "45b44d77c774b1ad9253b21d697828f61da01b988b199b0d24a24183696a6120",
+   "validated_at": "2026-12-08T00:28:45Z",
+   "warnings": []
+  },
+  "getting_hired/applying_and_interviewing/preparing_to_interview_and_interviewing.md": {
+   "errors": [],
+   "source_hash": "67ee5d6b0a4c2434582cbec796859dbf881cbf123561ff3ff54eada03b71ceeb",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:30:14Z",
+   "translation_hash": "65224081d0e9e0a67999e3596273cb28bcfbfca916f057d592ca13cbcb1417af",
+   "validated_at": "2026-12-08T00:30:29Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): A much more technical phone screen from Coding Horror",
+    "long Latin run (untranslated sentence?): How You Can Stand Out in Your Next Web Developer Interview",
+    "long Latin run (untranslated sentence?): Key Computer Science Concepts Explained In Layman’s Terms"
+   ]
+  },
+  "getting_hired/applying_and_interviewing/project_resume.md": {
+   "errors": [],
+   "source_hash": "1ae88d691fb9c49b1f8b93edcd57ac1e8d47ae64cd99f519919ae3cc9d804d66",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:28:02Z",
+   "translation_hash": "a8eede8b20fdb7c112d66cf82a0ac4b2e5c41e92ecd5b420e5892d54d1b7cead",
+   "validated_at": "2026-12-08T00:28:02Z",
+   "warnings": []
+  },
+  "getting_hired/applying_and_interviewing/qualify_leads.md": {
+   "errors": [],
+   "source_hash": "ed3218dd3078304792d05ef76c6e46d3a897c2acda445f9a6a2569ec55eb8e11",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:28:02Z",
+   "translation_hash": "2eb97c11081e35cb36caa5f605aa9468ba947fb4ddb8a58c353cf957976ba0dc",
+   "validated_at": "2026-12-08T00:28:02Z",
+   "warnings": []
+  },
   "getting_hired/preparing_for_job_search/how_this_course_will_work.md": {
    "errors": [],
    "source_hash": "50fe306f58dca5d38512575be21684b3ff5913b8637354b0a5465c9d63c7e5ad",
@@ -663,6 +739,16 @@
    "warnings": [
     "long Latin run (untranslated sentence?): How to use LinkedIn as a developer to get a job in tech"
    ]
+  },
+  "getting_hired/preparing_for_job_search/project_portfolio.md": {
+   "errors": [],
+   "source_hash": "5f629cd397d88b585831c5b04b2e32ef438537e2e945cdf25e42bcdbb9425255",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:28:02Z",
+   "translation_hash": "9c2aabd8601d293bf17f42d1c5d52a90e5a5952162abe4e948a2b62be29f9aaf",
+   "validated_at": "2026-12-08T00:28:02Z",
+   "warnings": []
   },
   "getting_hired/preparing_for_job_search/starts_with_you.md": {
    "errors": [],
