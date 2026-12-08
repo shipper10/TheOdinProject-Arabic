@@ -642,6 +642,36 @@
     "long Latin run (untranslated sentence?): disabled due to unique and intended lesson structure"
    ]
   },
+  "getting_hired/preparing_for_job_search/how_this_course_will_work.md": {
+   "errors": [],
+   "source_hash": "50fe306f58dca5d38512575be21684b3ff5913b8637354b0a5465c9d63c7e5ad",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T17:09:42Z",
+   "translation_hash": "809139a04a71803af9505c70143c6cf42ca6c6e04797019937b8d3d09cfa7128",
+   "validated_at": "2026-12-07T17:09:42Z",
+   "warnings": []
+  },
+  "getting_hired/preparing_for_job_search/starts_with_you.md": {
+   "errors": [],
+   "source_hash": "90017ede479ff1f96bd5a0182395ee6ed2a6699da6f4bf4e8deae148469df534",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T17:09:42Z",
+   "translation_hash": "4dd5b65a505d758a95962dca79c3b2e15cfe8d63cfb56c52f623e8e706db77e7",
+   "validated_at": "2026-12-07T17:09:42Z",
+   "warnings": []
+  },
+  "getting_hired/preparing_for_job_search/strategy.md": {
+   "errors": [],
+   "source_hash": "8835e62b1cd74efcf22f155ab1e45d79750347c2fc726366d52593124e4a7aed",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-07T17:09:42Z",
+   "translation_hash": "df60d853b41694e3d28d1de73831392d2628f4330fbdc4929e2c48c78341d834",
+   "validated_at": "2026-12-07T17:09:42Z",
+   "warnings": []
+  },
   "git/foundations_git/commit_messages.md": {
    "errors": [],
    "source_hash": "1a7c2cec596b4204e2467d6a6231d982f52fb819087c07869518b28a646a9fa0",
