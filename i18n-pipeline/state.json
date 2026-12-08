@@ -466,6 +466,29 @@
    "validated_at": "2026-12-08T00:35:11Z",
    "warnings": []
   },
+  "foundations/installations/installation_guides/linux/dual_boot.md": {
+   "errors": [],
+   "flags": [
+    "Ubuntu LTS version (24.04) and third-party installer steps are volatile; verify against current Ubuntu docs"
+   ],
+   "source_hash": "947faef9d9bdfb3adde67be6586a394074ab23b63b5890f8a629d8c5abf66aae",
+   "stage": "needs_human_review",
+   "status": "needs_human_review",
+   "translated_at": "2026-12-08T07:17:07Z",
+   "translation_hash": "dbd2bcb8d3ffbd02140a0d8c4ac2c64cc16e5aeb68f694967fd9d39093ed8a6d",
+   "validated_at": "2026-12-08T07:17:13Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/linux/wsl2.md": {
+   "errors": [],
+   "source_hash": "0bd914070b78f011e65022944a29f5a70cddbdb311dd873a85da7e1ebc7e4552",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:17:07Z",
+   "translation_hash": "a26fde302b2857bb853fc717bd49e9467a698c3466a3ba28592d15248d9ebf98",
+   "validated_at": "2026-12-08T07:17:07Z",
+   "warnings": []
+  },
   "foundations/installations/installation_guides/text_editors/linux.md": {
    "errors": [],
    "source_hash": "e9fe67889dfebb3466ba39734fa2f68e5f5ef6d0e192eab0315ccbf4a6510e1c",
