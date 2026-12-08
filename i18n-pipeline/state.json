@@ -2208,6 +2208,29 @@
    "validated_at": "2026-12-05T06:06:45Z",
    "warnings": []
   },
+  "ruby/automated_testing/introduction.md": {
+   "errors": [],
+   "source_hash": "d536e612c58e124557a1ead411b328036aa2dd4a357b4d8009a75b57b6932ef1",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:14:11Z",
+   "translation_hash": "69e4245f2182a95b5ff29a4dcf3a2d44151c2b0c0f70cf14bc314a7af04c2fde",
+   "validated_at": "2026-12-08T07:14:11Z",
+   "warnings": []
+  },
+  "ruby/automated_testing/test_driven_development.md": {
+   "errors": [],
+   "source_hash": "50d8347b7636a50c80713495df2beb708e2ab84510516f97fb4737795b74af98",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:14:11Z",
+   "translation_hash": "2b73e1ad14dd13bc36010b132bf24e96e6e68dc23f8c720e1c7e0bb21c29992f",
+   "validated_at": "2026-12-08T07:14:11Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): Finishing TDD'ing a few more methods in the example class used in the ",
+    "long Latin run (untranslated sentence?): TDD a class that has a collaborator which doesn't exist yet using mock"
+   ]
+  },
   "ruby/basic_ruby/arrays.md": {
    "errors": [],
    "source_hash": "2c232c596417696db65e50a866a0504d2c78a141b9685db6290ae4228d5ed6ae",
@@ -3086,6 +3109,26 @@
    "warnings": [
     "long Latin run (untranslated sentence?): What Are Single Page Applications and Why Do People Like Them So Much"
    ]
+  },
+  "shared/the_back_end/introduction_to_frameworks.md": {
+   "errors": [],
+   "source_hash": "7ce362e9a8137880d725db9899db405b8976ede7a5a3a111d57de7bc40ab5b73",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:13:21Z",
+   "translation_hash": "af0ab87e7506a5e2b4bb628fb7775ecccf7c13bf25e273e974e97561300395b8",
+   "validated_at": "2026-12-08T07:13:21Z",
+   "warnings": []
+  },
+  "shared/the_back_end/introduction_to_the_backend_lesson.md": {
+   "errors": [],
+   "source_hash": "d47409d3b958a4372daa73517554a450ab581a67dc3f7a3c34aa54a3911f5a28",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:13:21Z",
+   "translation_hash": "a2f2a2db2cbaa3005123b94bab0dc3425032340a63692f24413e1f4ebe804917",
+   "validated_at": "2026-12-08T07:13:21Z",
+   "warnings": []
   }
  },
  "upstream_commit": "beeabd53c5f7f2d488faed918444ec670f3f6dfc"
