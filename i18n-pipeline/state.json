@@ -618,6 +618,26 @@
    "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
+  "foundations/javascript_basics/installation_guides/linux.md": {
+   "errors": [],
+   "source_hash": "07634868d964cb9d4315f143f0f0dbec518d3a7646ac110ebfc4e25de48a5cc6",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:12:00Z",
+   "translation_hash": "9fce789843b14a0952eb3cb021c68cdd22b2e7a94e93560bac9c03fc0e9e3b60",
+   "validated_at": "2026-12-08T07:12:00Z",
+   "warnings": []
+  },
+  "foundations/javascript_basics/installation_guides/macos.md": {
+   "errors": [],
+   "source_hash": "af7912ec085d20dd2bb5a7e0b2ceeb6a938958ea6b3d7ba7dece2a96d91f7238",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:12:00Z",
+   "translation_hash": "d5031af042def9a8e91f55e686d20daa41c80ca2646cee2cd153cba3f621561a",
+   "validated_at": "2026-12-08T07:12:00Z",
+   "warnings": []
+  },
   "foundations/javascript_basics/installing_nodejs.md": {
    "errors": [],
    "source_hash": "94c7cd081049fdf5a45d8e852264e21065e0c70cfa3c6a2511c82d906609b1d2",
@@ -1664,6 +1684,26 @@
    "validated_at": "2026-12-02T07:36:23Z",
    "warnings": []
   },
+  "nodeJS/express/installation_guides/postgresql/linux.md": {
+   "errors": [],
+   "source_hash": "971ba80fc8c12afdfeeb3f3fd33b082c0845e662bdaea3c82470abe23d0009bc",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:12:21Z",
+   "translation_hash": "146cde97c95e5da7e2554aa7f12c86c0176f68fbb355e126a1f923d03bbd3973",
+   "validated_at": "2026-12-08T07:12:21Z",
+   "warnings": []
+  },
+  "nodeJS/express/installation_guides/postgresql/macos.md": {
+   "errors": [],
+   "source_hash": "adf689f389b5aa90d7d82b710c209b23fd8c995b398ed2bc175272bf196f53da",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:12:00Z",
+   "translation_hash": "0450bc36e469a2ba1910a83e35e23a541afcb0ed393c99d83df3fb6b73b46587",
+   "validated_at": "2026-12-08T07:12:00Z",
+   "warnings": []
+  },
   "nodeJS/express/installing_postgresql.md": {
    "errors": [],
    "source_hash": "81fdf7640e66896c19aea4b52a45adc007afa492669517fc8d0243943083f148",
@@ -2494,6 +2534,26 @@
    "validated_at": "2026-12-03T19:51:16Z",
    "warnings": []
   },
+  "ruby/introduction/installation_guides/ruby/linux.md": {
+   "errors": [],
+   "source_hash": "752a5f6698d5f6f4e51291745c2e2338a01836b8112b233e256511031c092017",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:12:52Z",
+   "translation_hash": "1411eb69e1cb078c15585a269984063c975eb784c37609e432d7bb2cd220694e",
+   "validated_at": "2026-12-08T07:12:52Z",
+   "warnings": []
+  },
+  "ruby/introduction/installation_guides/ruby/macos.md": {
+   "errors": [],
+   "source_hash": "0d06fad68c626376990de05a7983d7ff129c6f8b57add102dc76c5c5efed3192",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:12:37Z",
+   "translation_hash": "1c16c786a2187ada245902f25d2f65b893d3a900f2f8710e9a34f0d9b60bf556",
+   "validated_at": "2026-12-08T07:12:37Z",
+   "warnings": []
+  },
   "ruby/introduction/installing_ruby.md": {
    "errors": [],
    "source_hash": "ce992f26c371540b07419d68594876845d96fa03747cf2298b8f68756aae0e4e",
@@ -2816,6 +2876,26 @@
    "translated_at": "2026-12-05T06:15:10Z",
    "translation_hash": "5a45eef2c775c666510ae7f56b8447af2a6b94f6f79021aa140bc682eba2fe78",
    "validated_at": "2026-12-05T06:15:10Z",
+   "warnings": []
+  },
+  "ruby_on_rails/introduction/installation_guides/postgresql/linux.md": {
+   "errors": [],
+   "source_hash": "44c1506d6ba869643a0647df59d3db46843b5f034e8ed6138ac59d39b28936c2",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:12:21Z",
+   "translation_hash": "69e1f4d603f7d5873da47ebe2fa45f79fd78986bb418bc825e61e8c221d3580b",
+   "validated_at": "2026-12-08T07:12:21Z",
+   "warnings": []
+  },
+  "ruby_on_rails/introduction/installation_guides/postgresql/macos.md": {
+   "errors": [],
+   "source_hash": "a03ba416f0b38876900605d5c30adeb7cbeed0855fe2e2eb6f416497b5d7cc64",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:12:00Z",
+   "translation_hash": "8c659e1a53636ffff3d350d2e6901cc8e4ccc3c2c38ae589301e75cf3ed07e22",
+   "validated_at": "2026-12-08T07:12:00Z",
    "warnings": []
   },
   "ruby_on_rails/introduction/installing_psql.md": {
