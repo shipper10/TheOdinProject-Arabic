@@ -396,6 +396,106 @@
    "validated_at": "2026-11-28T23:18:26Z",
    "warnings": []
   },
+  "foundations/installations/installation_guides/chrome/linux.md": {
+   "errors": [],
+   "source_hash": "dbb36cb4e0e15a88099e4e6c915dd765a101ee5c43253fa7532b64269ccb6ecc",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:35:49Z",
+   "translation_hash": "3c4f26a3cc97eceb4c63431b2692334a00534188c1815a66ce208cb79333beea",
+   "validated_at": "2026-12-08T00:35:49Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/chrome/macos.md": {
+   "errors": [],
+   "source_hash": "be6f53f12233c48225c4ff55bb8219ee5fcd3e7853be4ab0d63e8c448d22445e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:35:11Z",
+   "translation_hash": "929e06d25f36e8d42c57b4e54f8f9ead91b08cbc2993ffd070a71e63334b16ad",
+   "validated_at": "2026-12-08T00:35:26Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/chrome/wsl2.md": {
+   "errors": [],
+   "source_hash": "f0acce3988ae006d370024899fb365452b4c89ef2a33a425ea8d55e4c293ad08",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:35:11Z",
+   "translation_hash": "186c2ebcb323071b1014d0e8ec94334ae46ae63e9e985ba8cc1288eb9aa95689",
+   "validated_at": "2026-12-08T00:35:11Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/git/chromeos.md": {
+   "errors": [],
+   "source_hash": "872bc12ec0d4f44d9c9d622e51a28b79497bc5fc61b9f95601fed8e875d96bb6",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:35:49Z",
+   "translation_hash": "71fd7210cd363e3259506c841b1027082af4455526ca8b2284a3dd35adc1e7c8",
+   "validated_at": "2026-12-08T00:35:49Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/git/linux.md": {
+   "errors": [],
+   "source_hash": "3cc40c3e0dfecd1d3e9172e416deb76fe852cf53f1082e68d6a3d82199b22ee3",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:35:49Z",
+   "translation_hash": "4bc442c111119018fd1bb1364334056b490fa7edbbdee69b89fe553599c818f0",
+   "validated_at": "2026-12-08T00:35:49Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/git/macos.md": {
+   "errors": [],
+   "source_hash": "38992d2d83bf5b96fc6a7befdf6929d860fa88820e82019797082146b0d107ee",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:36:07Z",
+   "translation_hash": "9f266a62621cbdb12c107d3c3d7b68ea2ffd7ab17249ed98c7b540b48f419cf7",
+   "validated_at": "2026-12-08T00:36:07Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/linux/chromeos.md": {
+   "errors": [],
+   "source_hash": "1d39de4c7e22aa19fec122338fbfddb8f95e114d0fde4867ad323eaf64817124",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:35:11Z",
+   "translation_hash": "bc35361a9785e4bd71834c11b0a68987f6f543aba25e2f55ba22f17971321115",
+   "validated_at": "2026-12-08T00:35:11Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/text_editors/linux.md": {
+   "errors": [],
+   "source_hash": "e9fe67889dfebb3466ba39734fa2f68e5f5ef6d0e192eab0315ccbf4a6510e1c",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:36:07Z",
+   "translation_hash": "a8222cc895b49bbbc150fdcedf00a789f7020d9b9ee3f70914c47c99bf29fb6c",
+   "validated_at": "2026-12-08T00:36:07Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/text_editors/macos.md": {
+   "errors": [],
+   "source_hash": "10eba6be11aa6a67d40feff7964ee56a4c1c6730daa66bddb0882a5d6a6ab759",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:35:11Z",
+   "translation_hash": "4f7ec115513ccb52517970bba8687b3bfa01a9d7316858647464a73be5bffefe",
+   "validated_at": "2026-12-08T00:35:11Z",
+   "warnings": []
+  },
+  "foundations/installations/installation_guides/text_editors/wsl2.md": {
+   "errors": [],
+   "source_hash": "4bc619c38b14a25519dd904f7f76cccf2de6da3be5a50465ef95f19670daaefe",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:35:49Z",
+   "translation_hash": "ba2869f19350adf647658c5243c62c718e78309262c2300482a3182b610ad6dd",
+   "validated_at": "2026-12-08T00:35:49Z",
+   "warnings": []
+  },
   "foundations/installations/installations.md": {
    "errors": [],
    "source_hash": "972b5892df337f48cc77757481f7e730ccdab35440b26e38a18e97817ee9cb3f",
