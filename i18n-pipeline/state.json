@@ -2256,6 +2256,26 @@
    "validated_at": "2026-12-08T07:14:11Z",
    "warnings": []
   },
+  "ruby/automated_testing/rspec_part_one_basics.md": {
+   "errors": [],
+   "source_hash": "d79192a97d2cc8ecf6bb87cf834aec8d2225fc2396838bb6a1b27385f320090e",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:20:46Z",
+   "translation_hash": "98675a25da98f2cb1872b1053b00398d0c846f5d1b776795c38af33e28855143",
+   "validated_at": "2026-12-08T12:12:06Z",
+   "warnings": []
+  },
+  "ruby/automated_testing/rspec_part_two_code_sharing.md": {
+   "errors": [],
+   "source_hash": "58c6ca94bb3cac1f929e437e00b2114959b061741665809d7b0e506099c37413",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T12:13:02Z",
+   "translation_hash": "b76145e1fa017378ec72056a8c3d42bcd1ef646c0cfd6ed37d36decd35437728",
+   "validated_at": "2026-12-08T12:13:02Z",
+   "warnings": []
+  },
   "ruby/automated_testing/test_driven_development.md": {
    "errors": [],
    "source_hash": "50d8347b7636a50c80713495df2beb708e2ab84510516f97fb4737795b74af98",

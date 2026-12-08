@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-08T07:17:20Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-08T12:13:14Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,27 +8,27 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **3**
+- لم تُترجم بعد: **0**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **306**
-- تحتاج مراجعة بشرية (موسومة): **3**
+- اجتازت الفحص الآلي: **308**
+- تحتاج مراجعة بشرية (موسومة): **4**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 400,849 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 413,793 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
 | المقرر | لم تُترجم | اجتازت الفحص | موسومة للمراجعة | روجعت | فاشلة | قديمة |
 |---|---|---|---|---|---|---|
-| `foundations` | 1 | 56 | 1 | 0 | 0 | 0 |
+| `foundations` | 0 | 56 | 2 | 0 | 0 | 0 |
 | `intermediate_html_css` | 0 | 22 | 0 | 0 | 0 | 0 |
 | `advanced_html_css` | 0 | 16 | 0 | 0 | 0 | 0 |
 | `javascript` | 0 | 38 | 0 | 0 | 0 | 0 |
 | `nodeJS` | 0 | 27 | 1 | 0 | 0 | 0 |
 | `react` | 0 | 29 | 0 | 0 | 0 | 0 |
 | `databases` | 0 | 3 | 0 | 0 | 0 | 0 |
-| `ruby` | 2 | 48 | 0 | 0 | 0 | 0 |
+| `ruby` | 0 | 50 | 0 | 0 | 0 | 0 |
 | `ruby_on_rails` | 0 | 45 | 1 | 0 | 0 | 0 |
 | `git` | 0 | 6 | 0 | 0 | 0 | 0 |
 | `getting_hired` | 0 | 14 | 0 | 0 | 0 | 0 |
@@ -39,6 +39,7 @@
 - `nodeJS/express/deployment.md`: Contains volatile hosting provider pricing and free-tier details (Railway, Render, Neon, Aiven) translated as in the English source; verify against current offerings
 - `ruby_on_rails/rails_basics/deployment.md`: Volatile hosting prices, free tiers and provider plans (Render, Koyeb, Fly.io, Railway, Heroku, Aiven, Neon) copied from the English snapshot; verify against current provider pages before publishing
 - `foundations/installations/installation_guides/linux/dual_boot.md`: Ubuntu LTS version (24.04) and third-party installer steps are volatile; verify against current Ubuntu docs
+- `foundations/installations/installation_guides/linux/virtual_machine.md`: Pinned VirtualBox 7.2.22 / Xubuntu 24.04.5 versions and UI steps are volatile; verify
 
 ## تحذيرات آلية غير حاجبة (تحتاج نظرة بشرية)
 
@@ -82,6 +83,7 @@
 - `getting_hired/preparing_for_job_search/what_you_can_do_to_prepare.md`: long Latin run (untranslated sentence?): The Importance of Portfolio Building for Web Developers | long Latin run (untranslated sentence?): How Important Is It for a Programmer to Have an Online Presence | long Latin run (untranslated sentence?): How to Build Your Digital Presence as a Software Developer
 - `getting_hired/applying_and_interviewing/collect_leads.md`: long Latin run (untranslated sentence?): overflow div required as table would render wider than content width
 - `getting_hired/applying_and_interviewing/preparing_to_interview_and_interviewing.md`: long Latin run (untranslated sentence?): A much more technical phone screen from Coding Horror | long Latin run (untranslated sentence?): How You Can Stand Out in Your Next Web Developer Interview | long Latin run (untranslated sentence?): Key Computer Science Concepts Explained In Layman’s Terms
+- `foundations/installations/installation_guides/linux/virtual_machine.md`: long Latin run (untranslated sentence?): What apps would you like to install to start with
 - `ruby/automated_testing/test_driven_development.md`: long Latin run (untranslated sentence?): Finishing TDD'ing a few more methods in the example class used in the  | long Latin run (untranslated sentence?): TDD a class that has a collaborator which doesn't exist yet using mock
 
 ## ملاحظات
