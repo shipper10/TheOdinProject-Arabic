@@ -652,6 +652,18 @@
    "validated_at": "2026-12-07T17:09:42Z",
    "warnings": []
   },
+  "getting_hired/preparing_for_job_search/professional_networking.md": {
+   "errors": [],
+   "source_hash": "a8d7e0c0ee0ecb40e5bf0f6b4fd73865d07f3573d6b5b0c90216d1115dbdcfcc",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:24:48Z",
+   "translation_hash": "21aae7860c25cb1a8a11bba78dbb6dde8156d21e16ac5f08b97feee085dea9dd",
+   "validated_at": "2026-12-08T00:25:00Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): How to use LinkedIn as a developer to get a job in tech"
+   ]
+  },
   "getting_hired/preparing_for_job_search/starts_with_you.md": {
    "errors": [],
    "source_hash": "90017ede479ff1f96bd5a0182395ee6ed2a6699da6f4bf4e8deae148469df534",
@@ -671,6 +683,30 @@
    "translation_hash": "df60d853b41694e3d28d1de73831392d2628f4330fbdc4929e2c48c78341d834",
    "validated_at": "2026-12-07T17:09:42Z",
    "warnings": []
+  },
+  "getting_hired/preparing_for_job_search/what_companies_want.md": {
+   "errors": [],
+   "source_hash": "4b9d567a50307769e4e142a66a6aea5e1b7b37564db74a8eff4e13357a0ea038",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:23:29Z",
+   "translation_hash": "3063c949d3decd8e12e214ef29e67e273c6cd378e9dc921085e3318645d65695",
+   "validated_at": "2026-12-08T00:23:29Z",
+   "warnings": []
+  },
+  "getting_hired/preparing_for_job_search/what_you_can_do_to_prepare.md": {
+   "errors": [],
+   "source_hash": "d79d5b8e0c6af35f9069c3503eec0041049e17463dc86eabd59428b71d94e38f",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T00:24:00Z",
+   "translation_hash": "c42fda3c921a3ee2b9bacf6b4bc273ac1a26c6852d90e9649301e47e18dda014",
+   "validated_at": "2026-12-08T00:24:00Z",
+   "warnings": [
+    "long Latin run (untranslated sentence?): The Importance of Portfolio Building for Web Developers",
+    "long Latin run (untranslated sentence?): How Important Is It for a Programmer to Have an Online Presence",
+    "long Latin run (untranslated sentence?): How to Build Your Digital Presence as a Software Developer"
+   ]
   },
   "git/foundations_git/commit_messages.md": {
    "errors": [],

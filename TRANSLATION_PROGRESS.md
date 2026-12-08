@@ -1,6 +1,6 @@
 # تقدّم الترجمة (TRANSLATION_PROGRESS)
 
-> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-08T00:23:05Z
+> يُولَّد آليًا بواسطة `i18n-pipeline/odin_i18n.py status` — آخر تحديث: 2026-12-08T00:24:53Z
 > نسخة المنهج الإنجليزي المثبّتة: `beeabd53c5f7f2d488faed918444ec670f3f6dfc`
 
 > **تنبيه:** اجتياز الفحص الآلي لا يعني أن الترجمة صحيحة لغويًا أو تقنيًا؛ هو يتحقق فقط من سلامة البنية (الشيفرة، الروابط، العناوين...). المراجعة اللغوية والتقنية البشرية منفصلة.
@@ -8,14 +8,14 @@
 ## الملخص
 
 - إجمالي الملفات المؤهلة: **312**
-- لم تُترجم بعد: **41**
+- لم تُترجم بعد: **38**
 - مترجمة (لم تُفحص): **0**
-- اجتازت الفحص الآلي: **269**
+- اجتازت الفحص الآلي: **272**
 - تحتاج مراجعة بشرية (موسومة): **2**
 - تمت مراجعتها بشريًا: **0**
 - فاشلة (لم تُعتمد): **0**
 - قديمة (تغيّر المصدر): **0**
-- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 373,429 من 413,793 (العدّ يشمل الشيفرة)
+- الكلمات المترجمة (اجتازت الفحص) تقريبًا: 377,950 من 413,793 (العدّ يشمل الشيفرة)
 
 ## حسب المقرر
 
@@ -31,7 +31,7 @@
 | `ruby` | 6 | 44 | 0 | 0 | 0 | 0 |
 | `ruby_on_rails` | 5 | 40 | 1 | 0 | 0 | 0 |
 | `git` | 0 | 6 | 0 | 0 | 0 | 0 |
-| `getting_hired` | 11 | 3 | 0 | 0 | 0 | 0 |
+| `getting_hired` | 8 | 6 | 0 | 0 | 0 | 0 |
 | `shared` | 2 | 0 | 0 | 0 | 0 | 0 |
 
 ## ملفات موسومة للمراجعة البشرية وأسبابها
@@ -77,6 +77,8 @@
 - `ruby_on_rails/mailers_advanced_topics/websockets_and_actioncable.md`: long Latin run (untranslated sentence?): bundle exec' to your command may solve this
 - `git/foundations_git/git_basics.md`: long Latin run (untranslated sentence?): Support for password authentication was removed on August
 - `git/foundations_git/commit_messages.md`: long Latin run (untranslated sentence?): Add missing link and alt text to the company's logo | long Latin run (untranslated sentence?): Screen readers won't read the images to users with disabilities withou
+- `getting_hired/preparing_for_job_search/professional_networking.md`: long Latin run (untranslated sentence?): What path did you take to get to this point | long Latin run (untranslated sentence?): What do you do in a typical work day | long Latin run (untranslated sentence?): What advice would you give to someone like me | long Latin run (untranslated sentence?): Tell me about the challenges you face in your role | long Latin run (untranslated sentence?): How to use LinkedIn as a developer to get a job in tech
+- `getting_hired/preparing_for_job_search/what_you_can_do_to_prepare.md`: long Latin run (untranslated sentence?): The Importance of Portfolio Building for Web Developers | long Latin run (untranslated sentence?): How Important Is It for a Programmer to Have an Online Presence | long Latin run (untranslated sentence?): How to Build Your Digital Presence as a Software Developer
 
 ## ملاحظات
 
