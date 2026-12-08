@@ -3110,6 +3110,26 @@
     "long Latin run (untranslated sentence?): What Are Single Page Applications and Why Do People Like Them So Much"
    ]
   },
+  "ruby_on_rails/testing/model_testing.md": {
+   "errors": [],
+   "source_hash": "e0bea7e3fe97e867c53d6bb890273b6e70bc198b48feb2c0ce00830cd192fd7a",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:14:57Z",
+   "translation_hash": "5c1d15e6f42406290125d3027b16002681b02854128bc96458470387765d2853",
+   "validated_at": "2026-12-08T07:15:03Z",
+   "warnings": []
+  },
+  "ruby_on_rails/testing/unit_testing.md": {
+   "errors": [],
+   "source_hash": "eb41aed58f11e8dea0fcee4c4410cacba2ad969a4fcef965186b857c45d16d7d",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:14:57Z",
+   "translation_hash": "d23677b7e3177408655eda3f4677a447f2c7589b4fc1281211044e39a878b2e5",
+   "validated_at": "2026-12-08T07:14:57Z",
+   "warnings": []
+  },
   "shared/the_back_end/introduction_to_frameworks.md": {
    "errors": [],
    "source_hash": "7ce362e9a8137880d725db9899db405b8976ede7a5a3a111d57de7bc40ab5b73",
