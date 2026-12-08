@@ -2951,6 +2951,16 @@
    "validated_at": "2026-12-05T06:16:08Z",
    "warnings": []
   },
+  "ruby_on_rails/mailers_advanced_topics/actioncable_lesson.md": {
+   "errors": [],
+   "source_hash": "29cf3aa41e469cffb7b30de40ceeca7995ba1070254dd5f25ba765eaddeb6fbf",
+   "stage": "auto_validated",
+   "status": "auto_validated",
+   "translated_at": "2026-12-08T07:16:15Z",
+   "translation_hash": "a80c4a740a9609bbbad2ec1411da4f53e5b4c075318b1d0be9ba0578aa6472bc",
+   "validated_at": "2026-12-08T07:16:24Z",
+   "warnings": []
+  },
   "ruby_on_rails/mailers_advanced_topics/advanced_topics.md": {
    "errors": [],
    "source_hash": "c9f7f075f7f13e59af910f2523be4466a62321a811918a58ab6c967562acad0c",
