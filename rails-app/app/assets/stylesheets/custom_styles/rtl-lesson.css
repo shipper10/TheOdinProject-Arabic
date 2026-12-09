@@ -1,0 +1,59 @@
+/* Arabic fork: right-to-left lesson body with isolated left-to-right code/Latin runs. */
+.lesson-ar {
+  direction: rtl;
+  text-align: start;
+
+  /* Code, tables of code and diagrams stay left-to-right and isolated from the Arabic flow. */
+  & pre,
+  & pre code,
+  & code,
+  & kbd,
+  & samp {
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  & pre,
+  & pre code {
+    text-align: left;
+  }
+
+  /* Latin text that sits between Arabic words (tool/product names, URLs) is isolated so
+     punctuation next to it does not jump to the wrong side. */
+  & [lang="en"],
+  & .latin {
+    unicode-bidi: isolate;
+    direction: ltr;
+  }
+
+  /* Note boxes: move the accent bar and icon spacing to the right-hand side. */
+  & .lesson-note {
+    border-left-width: 0;
+    border-right-width: 4px;
+    border-right-style: solid;
+  }
+
+  & .lesson-note > *:first-child::before {
+    margin-right: 0;
+    margin-left: 0.5rem;
+  }
+
+  & blockquote {
+    border-left-width: 0;
+    border-right-width: 4px;
+    padding-left: 0;
+    padding-right: 1rem;
+  }
+
+  & ul,
+  & ol {
+    padding-left: 0;
+    padding-inline-start: 1.625em;
+  }
+
+  & img,
+  & video,
+  & iframe {
+    direction: ltr;
+  }
+}

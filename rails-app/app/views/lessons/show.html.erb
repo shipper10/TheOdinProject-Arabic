@@ -31,7 +31,9 @@
 
             <article>
               <%= render ContentContainerComponent.new(classes: 'xl:mx-0 pb-6', data_attributes: { lesson_toc_target: 'lessonContent' }) do |component| %>
-                <%= @lesson.body.html_safe %>
+                <div class="lesson-ar" dir="rtl" lang="ar">
+                  <%= @lesson.body.html_safe %>
+                </div>
 
                 <% component.with_footer do %>
                   <div class="flex flex-col gap-2">
