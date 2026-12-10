@@ -4,6 +4,7 @@ Rails.application.routes.draw do
   match '500' => 'errors#internal_server_error', via: :all
 
   get 'up' => 'rails/health#show', as: :rails_health_check
+  get 'health' => 'health#show'
 
   draw(:redirects)
 

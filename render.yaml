@@ -1,6 +1,7 @@
 # Render Blueprint — STAGING ONLY (free tier). Proposal; never deployed by Claude.
 # No secrets here: sync:false values are entered in the Render dashboard.
-# Free-tier limits: web sleeps after 15 min idle; free Postgres expires after 30 days.
+# Free-tier limits: web sleeps after 15 min idle (an UptimeRobot ping on /health keeps it awake).
+# Database: Supabase free plan (paused after ~7 days without activity; /health sends a query).
 services:
   - type: web
     name: odin-arabic-staging
@@ -10,7 +11,7 @@ services:
     buildCommand: bundle install && yarn install --frozen-lockfile && bundle exec rails assets:precompile
     # No worker on free tier: run the release task (db:prepare, seed, import Arabic content) before Puma.
     startCommand: bin/rails heroku:release && bundle exec puma -C config/puma.rb
-    healthCheckPath: /
+    healthCheckPath: /up   # does not touch the DB; /health (DB query) is for UptimeRobot
     envVars:
       - key: RAILS_ENV
         value: production
@@ -26,10 +27,10 @@ services:
         value: filesystem
       - key: SECRET_KEY_BASE
         generateValue: true
+      # Supabase (free) Postgres: paste the *Session pooler* URI (port 5432) in the Render dashboard.
+      # Never commit it. Render's own free Postgres (expires after 30 days) is not used.
       - key: DATABASE_URL
-        fromDatabase:
-          name: odin-arabic-db
-          property: connectionString
+        sync: false
       - key: REDIS_URL
         fromService:
           type: keyvalue
@@ -53,8 +54,3 @@ services:
     name: odin-arabic-kv
     plan: free
     ipAllowList: []
-
-databases:
-  - name: odin-arabic-db
-    plan: free
-    databaseName: odin_arabic
