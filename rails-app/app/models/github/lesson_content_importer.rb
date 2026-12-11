@@ -48,7 +48,7 @@ class Github::LessonContentImporter
   end
 
   def decoded_content
-    return File.read(filesystem_path, encoding: 'UTF-8') if filesystem_source?
+    return rewrite_curriculum_links(File.read(filesystem_path, encoding: 'UTF-8')) if filesystem_source?
 
     Base64.decode64(github_response[:content]).force_encoding('UTF-8')
   end
@@ -61,6 +61,21 @@ class Github::LessonContentImporter
   # from CURRICULUM_PATH (default: curriculum/ar of this repository) instead of GitHub.
   def filesystem_source?
     ENV['CURRICULUM_SOURCE'] == 'filesystem'
+  end
+
+  # Links to other curriculum files on the original GitHub repo (installation guides, etc.)
+  # are pointed at the Arabic translation of the same file when one exists.
+  UPSTREAM_BLOB = %r{https://github\.com/TheOdinProject/curriculum/blob/main/([^)\s"'#<>]+\.md)}
+
+  def rewrite_curriculum_links(markdown)
+    base = ENV.fetch('CURRICULUM_AR_BASE_URL') do
+      'https://github.com/shipper10/TheOdinProject-Arabic/blob/translation/curriculum-ar/curriculum/ar'
+    end
+    root = ENV.fetch('CURRICULUM_PATH') { Rails.root.join('curriculum').to_s }
+
+    markdown.gsub(UPSTREAM_BLOB) do |url|
+      File.file?(File.join(root, Regexp.last_match(1))) ? "#{base}/#{Regexp.last_match(1)}" : url
+    end
   end
 
   def filesystem_path

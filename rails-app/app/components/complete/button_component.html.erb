@@ -8,11 +8,11 @@
       ) do %>
     <% if lesson.completed? %>
       <span class="flex items-center group-aria-busy:opacity-0 transition-opacity delay-100">
-        <%= inline_svg_tag 'icons/checkmark-circle-solid.svg', class: "h-6 pr-2 #{'pulse-once' if animate}", aria: true, title: 'check', desc: 'checkmark icon' %>
-        <span>Lesson Completed</span>
+        <%= inline_svg_tag 'icons/checkmark-circle-solid.svg', class: "h-6 pe-2 #{'pulse-once' if animate}", aria: true, title: 'علامة صح', desc: 'أيقونة علامة صح' %>
+        <span>تم إكمال الدرس</span>
       </span>
     <% else %>
-      <span class="group-aria-busy:opacity-0 transition-opacity delay-100">Mark Complete</span>
+      <span class="group-aria-busy:opacity-0 transition-opacity delay-100">تحديد كمكتمل</span>
     <% end %>
 
     <div class="group-aria-busy:opacity-100 opacity-0 absolute inset-0 flex items-center justify-center transition-opacity delay-100">

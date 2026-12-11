@@ -8,7 +8,7 @@ module Lessons
           if @preview.save
             format.turbo_stream
           else
-            flash.now[:alert] = 'Unable to share preview'
+            flash.now[:alert] = 'تعذّرت مشاركة المعاينة'
 
             format.turbo_stream { render turbo_stream: turbo_stream.update('flash-messages', partial: 'shared/flash') }
           end

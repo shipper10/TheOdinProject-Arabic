@@ -5,6 +5,6 @@ class InterviewSurveysController < ApplicationController
 
   def create
     # puts params[:survey]
-    redirect_to dashboard_path, notice: 'Survey Submitted'
+    redirect_to dashboard_path, notice: 'تم إرسال الاستبيان'
   end
 end

@@ -31,7 +31,7 @@ module Lessons
         if @project_submission.save
           @project_submission.like(current_user)
 
-          format.html { redirect_to lesson_path(@lesson), notice: 'Project submitted' }
+          format.html { redirect_to lesson_path(@lesson), notice: 'تم إرسال المشروع' }
           format.turbo_stream
         else
           format.html { render :new, status: :unprocessable_content }
@@ -44,7 +44,7 @@ module Lessons
 
       respond_to do |format|
         if @project_submission.update(project_submission_params)
-          format.html { redirect_to lesson_path(@lesson), notice: 'Project updated' }
+          format.html { redirect_to lesson_path(@lesson), notice: 'تم تحديث المشروع' }
           format.turbo_stream
         else
           format.html { render :edit, status: :unprocessable_content }
@@ -86,7 +86,7 @@ module Lessons
     def can_add_solution
       return if @lesson.accepts_submission?
 
-      redirect_to lesson_url(@lesson), alert: 'This project does not accept submissions'
+      redirect_to lesson_url(@lesson), alert: 'هذا المشروع لا يقبل التسليمات'
     end
   end
 end

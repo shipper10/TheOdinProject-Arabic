@@ -1,7 +1,11 @@
 class Course < ApplicationRecord
   extend FriendlyId
 
-  friendly_id :title, use: %i[scoped slugged history finders], scope: :path
+  include LocalizedContent
+
+  localized_attributes :title, :description
+
+  friendly_id :raw_title, use: %i[scoped slugged history finders], scope: :path
 
   belongs_to :path
   has_many :sections, -> { order(:position) }, dependent: :destroy, inverse_of: :course

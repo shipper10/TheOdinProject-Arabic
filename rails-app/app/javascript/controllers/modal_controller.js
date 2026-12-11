@@ -30,10 +30,10 @@ export default class ModalController extends Controller {
   }
 
   lockScroll () {
-    document.body.classList.add('overflow-hidden', 'sm:pr-[15px]')
+    document.body.classList.add('overflow-hidden', 'sm:pe-[15px]')
   }
 
   unlockScroll () {
-    document.body.classList.remove('overflow-hidden', 'sm:pr-[15px]')
+    document.body.classList.remove('overflow-hidden', 'sm:pe-[15px]')
   }
 }

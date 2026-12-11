@@ -1,14 +1,14 @@
 <%= link_to notification_path(@notification), class: 'no-underline px-4 py-4', data: { turbo_method: :patch, test_id: "notification-#{@notification.id}" } do %>
   <li class="bg-white dark:bg-gray-800 dark:shadow-none dark:ring-1 dark:ring-white/10 dark:ring-inset shadow-sm overflow-hidden p-4 sm:rounded-md">
     <div class="flex">
-      <div class="mr-4 shrink-0">
+      <div class="me-4 shrink-0">
         <% if @notification.read? %>
           <%= inline_svg_tag(
                 'icons/icon-read-notification.svg',
                 class: 'h-6 w-6 text-gray-400 dark:text-gray-500',
                 aria: true,
-                title: 'read notification',
-                desc: 'an image showing that a notification has been read',
+                title: 'إشعار مقروء',
+                desc: 'صورة توضح أن الإشعار قد قُرئ',
                 data: { test_id: 'notification-read-icon' }
               ) %>
         <% else %>
@@ -16,8 +16,8 @@
                 'icons/icon-unread-notification.svg',
                 class: 'h-6 w-6 text-gold-600',
                 aria: true,
-                title: 'unread notification',
-                desc: 'an image showing that a notification has not been read',
+                title: 'إشعار غير مقروء',
+                desc: 'صورة توضح أن الإشعار لم يُقرأ بعد',
                 data: { test_id: 'notification-unread-icon' }
               ) %>
         <% end %>

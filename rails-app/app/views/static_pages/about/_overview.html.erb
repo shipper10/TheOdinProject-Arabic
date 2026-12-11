@@ -1,46 +1,46 @@
 <section class="bg-gray-100 dark:bg-gray-700/10">
   <div class="page-container">
-    <h2 class="mb-12 text-center text-2xl font-semibold">Overview of The Odin Project</h2>
+    <h2 class="mb-12 text-center text-2xl font-semibold">نظرة عامة على The Odin Project</h2>
 
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-x-8 gap-y-16">
       <%= render CardComponent.new(classes: 'col-span-3 lg:col-span-1') do |card| %>
         <% card.with_body(classes: 'text-center') do %>
           <p class="font-bold text-2xl"><%= number_with_delimiter(Path.pluck(:users_count).sum) %></p>
-          <p class="text-gray-500 dark:text-gray-400">Learners</p>
+          <p class="text-gray-500 dark:text-gray-400">المتعلّمون</p>
         <% end %>
       <% end %>
 
       <%= render CardComponent.new(classes: 'col-span-3 lg:col-span-1') do |card| %>
         <% card.with_body(classes: 'text-center') do %>
           <p class="font-bold text-2xl">5000+</p>
-          <p class="text-gray-500 dark:text-gray-400">Contributors</p>
+          <p class="text-gray-500 dark:text-gray-400">المساهمون</p>
         <% end %>
       <% end %>
 
       <%= render CardComponent.new(classes: 'col-span-3 lg:col-span-1') do |card| %>
         <% card.with_body(classes: 'text-center') do %>
           <p class="font-bold text-2xl">2013</p>
-          <p class="text-gray-500 dark:text-gray-400">Founded</p>
+          <p class="text-gray-500 dark:text-gray-400">سنة التأسيس</p>
         <% end %>
       <% end %>
 
       <div class="col-span-3 lg:col-span-2">
         <%= render CardComponent.new(classes: 'h-full') do |card| %>
           <% card.with_header do %>
-            <h3 class="font-bold text-2xl">Origin of The Odin Project</h3>
+            <h3 class="font-bold text-2xl">نشأة The Odin Project</h3>
           <% end %>
 
           <% card.with_body(classes: 'prose prose-gray max-w-none dark:prose-invert text-gray-500 dark:text-gray-300') do %>
             <p>
-              The Odin Project provides a free open source coding curriculum that can be taken entirely online.
-              Since its inception, it has helped many students get hired as developers and has assisted countless
-              others in learning enough programming to work on their own personal projects.
+              يقدّم The Odin Project منهجًا مجانيًا مفتوح المصدر لتعلّم البرمجة يمكن دراسته بالكامل عبر الإنترنت.
+              ومنذ انطلاقه ساعد كثيرًا من الطلاب على الحصول على وظائف مطوّرين، وساعد عددًا لا يُحصى من الآخرين
+              على تعلّم ما يكفي من البرمجة للعمل على مشاريعهم الشخصية.
             </p>
             <p>
-              Erik Trautman founded The Odin Project in 2013. Currently it is maintained and continually improved
-              by a <%= link_to 'team of volunteers', team_path %> many of whom learned to code with us. Many find
-              success from Odin Project&apos;s curriculum because of its hands-on approach with learning and emphasis
-              on building projects. The curriculum is meticulously curated to ensure the content is up-to-date.</p>
+              أسّس Erik Trautman مشروع The Odin Project عام 2013. ويتولّى صيانته وتحسينه باستمرار
+              <%= link_to 'فريق من المتطوعين', team_path %> تعلّم كثير منهم البرمجة معنا. ويجد كثيرون النجاح
+              في منهج The Odin Project بفضل أسلوبه العملي في التعلّم وتركيزه على بناء المشاريع.
+              ويُنتقى المنهج بعناية لضمان بقاء المحتوى محدَّثًا.</p>
           <% end %>
         <% end %>
       </div>
@@ -48,15 +48,15 @@
       <div class="col-span-3 lg:col-span-1">
         <%= render CardComponent.new do |card| %>
           <% card.with_header(classes: 'flex items-center') do %>
-            <%= link_to 'https://www.github.com/theodinproject', target: '_blank', aria: { label: 'View The Odin Project on GitHub' } do %>
+            <%= link_to 'https://www.github.com/theodinproject', target: '_blank', aria: { label: 'عرض The Odin Project على GitHub' } do %>
               <%= inline_svg_tag 'socials/github.svg', class: 'h-10 w-10' %>
             <% end %>
 
-            <h3 class="font-bold text-2xl inline-block ml-4">Open Source</h3>
+            <h3 class="font-bold text-2xl inline-block ms-4">المصدر المفتوح</h3>
           <% end %>
           <% card.with_body(classes: 'prose prose-gray dark:prose-invert text-gray-500 dark:text-gray-300') do %>
-            <p>This website and the curriculum it hosts are completely open source. That means anyone can work on new features or fix existing bugs on the website. This also extends to the curriculum itself, anyone can work on new lessons, add new resources and improve existing lessons.</p>
-            <p>The Odin Project would not be possible without the hard work of contributors from all across the world. If you're interested in helping us make The Odin Project better, please find out <a href="<%= contributing_path %>">how to contribute.</a></p>
+            <p>هذا الموقع والمنهج الذي يستضيفه مفتوحا المصدر بالكامل. ويعني ذلك أن بإمكان أي شخص العمل على ميزات جديدة أو إصلاح الأخطاء البرمجية الحالية في الموقع. وينطبق الأمر نفسه على المنهج، إذ يمكن لأي شخص كتابة دروس جديدة وإضافة مصادر جديدة وتحسين الدروس الحالية.</p>
+            <p>ما كان The Odin Project ليوجد لولا جهد المساهمين من شتى أنحاء العالم. وإذا كنت مهتمًا بمساعدتنا على تحسينه، فتعرّف على <a href="<%= contributing_path %>">كيفية المساهمة.</a></p>
           <% end %>
         <% end %>
       </div>

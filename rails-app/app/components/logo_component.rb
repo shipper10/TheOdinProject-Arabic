@@ -1,6 +1,6 @@
 class LogoComponent < ApplicationComponent
   renders_one(:small_icon, lambda do |classes:|
-    image_tag 'icons/odin-icon.svg', alt: 'Odin Logo', class: "block lg:hidden #{classes}"
+    image_tag 'icons/odin-icon.svg', alt: 'شعار Odin', class: "block lg:hidden #{classes}"
   end)
 
   def initialize(classes:, path: nil)

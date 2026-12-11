@@ -15,7 +15,7 @@ class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
   alias google github
 
   def failure
-    redirect_to new_user_session_path, alert: 'Authentication failed'
+    redirect_to new_user_session_path, alert: 'فشلت المصادقة'
   end
 
   private

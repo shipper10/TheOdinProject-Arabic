@@ -1,0 +1,10 @@
+ar:
+  team_members:
+    core:
+      description: فريق «Core» هم الأعضاء الذين خدموا طويلًا وقدّموا مساهمات كبيرة في The Odin Project. يتولّون القيادة، وهم مسؤولون عن صياغة اتجاه المنصة وتوجيهه.
+    maintainers:
+      description: يشرف المشرفون التقنيون (Maintainers) على مستودعات GitHub لدينا. يعملون بلا كلل على فرز المشكلات ودمج طلبات السحب (pull requests) وإدارة المشاريع الهادفة إلى جعل The Odin Project تجربة أفضل لمتعلّمينا.
+    moderators:
+      description: يحافظ فريق المشرفين (Moderators) بإخلاص على بيئة ترحيبية وآمنة ومنتجة لجميع الأعضاء في مجتمع The Odin Project على Discord.
+    alumni:
+      description: نتقدّم بالشكر لجميع أعضاء فريقنا السابقين. كان لتفانيهم ومساهماتهم دور لا يقدّر بثمن في تطوير The Odin Project.

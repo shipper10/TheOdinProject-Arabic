@@ -3,7 +3,7 @@
     <% if markdown.present? %>
       <%= sanitize MarkdownConverter.new(markdown).as_html, tags: allowed_tags, attributes: allowed_attributes %>
     <% else %>
-      <p>Nothing to preview yet!</p>
+      <p>لا يوجد ما يمكن معاينته بعد!</p>
     <% end %>
   <% end %>
 </div>

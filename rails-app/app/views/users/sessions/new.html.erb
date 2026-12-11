@@ -1,13 +1,13 @@
-<%= title('Sign in') %>
+<%= title('تسجيل الدخول') %>
 
 <div class="bg-gray-50 min-h-screen dark:bg-gray-900">
   <div class="page-container">
 
     <div class="sm:mx-auto sm:w-full sm:max-w-md">
-      <h2 class="mt-6 text-center text-3xl font-bold tracking-tight text-gray-700 dark:text-gray-200">Sign in to your account</h2>
+      <h2 class="mt-6 text-center text-3xl font-bold tracking-tight text-gray-700 dark:text-gray-200">سجّل الدخول إلى حسابك</h2>
       <p class="mt-2 text-center text-sm text-gray-600 dark:text-gray-300">
-        Or
-        <%= link_to 'sign up for a new account', sign_up_path, class: 'font-medium underline hover:no-underline text-gray-700 hover:text-gray-800 dark:text-gray-300 dark:hover:text-gray-300' %>
+        أو
+        <%= link_to 'أنشئ حسابًا جديدًا', sign_up_path, class: 'font-medium underline hover:no-underline text-gray-700 hover:text-gray-800 dark:text-gray-300 dark:hover:text-gray-300' %>
       </p>
     </div>
 
@@ -17,7 +17,7 @@
           <%= form_for resource, as: resource_name, url: session_path(resource_name), builder: TailwindFormBuilder do |form| %>
             <div class="space-y-6">
               <div>
-                <%= form.label :email, 'Email address' %>
+                <%= form.label :email, 'البريد الإلكتروني' %>
                 <%= form.email_field :email, required: true, class: 'dark-form-input', autofocus: true, data: { test_id: 'email-field' } %>
               </div>
 
@@ -29,16 +29,16 @@
               <div class="flex items-center justify-between">
                 <div class="flex items-center">
                   <%= form.check_box :remember_me, checked: true, class: 'form-checkbox text-teal-700 focus:ring-teal-800' %>
-                  <%= form.label :remember_me, class: 'ml-2 block text-sm text-gray-900 mb-0 dark:text-gray-300' %>
+                  <%= form.label :remember_me, class: 'ms-2 block text-sm text-gray-900 mb-0 dark:text-gray-300' %>
                 </div>
 
                 <div class="text-sm">
-                  <%= link_to 'Forgot your password?', new_password_path(resource_name), class: 'font-medium text-gray-600 underline dark:text-gray-300' %>
+                  <%= link_to 'نسيت كلمة المرور؟', new_password_path(resource_name), class: 'font-medium text-gray-600 underline dark:text-gray-300' %>
                 </div>
               </div>
 
               <div>
-                <%= form.submit 'Sign in', class: 'button button--primary w-full py-2 px-4 text-sm', data: { test_id: 'submit-btn', disable_with: false } %>
+                <%= form.submit 'تسجيل الدخول', class: 'button button--primary w-full py-2 px-4 text-sm', data: { test_id: 'submit-btn', disable_with: false } %>
               </div>
             </div>
           <% end %>
@@ -49,7 +49,7 @@
                 <div class="w-full border-t border-gray-300"></div>
               </div>
               <div class="relative flex justify-center text-sm">
-                <p class="bg-white dark:bg-gray-800 px-2 text-gray-500 dark:text-gray-400">Or continue with</p>
+                <p class="bg-white dark:bg-gray-800 px-2 text-gray-500 dark:text-gray-400">أو تابع باستخدام</p>
               </div>
             </div>
           </div>

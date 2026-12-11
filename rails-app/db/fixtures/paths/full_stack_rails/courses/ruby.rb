@@ -124,6 +124,22 @@ course.add_section do |section|
   )
 end
 
+# ++++++++++++++++++++++++++++++
+# SECTION - Archived Testing Lessons
+# ++++++++++++++++++++++++++++++
+course.add_section do |section|
+  section.title = 'Archived Testing Lessons'
+  section.description = 'Older versions of the testing lessons, kept here for reference.'
+  section.identifier_uuid = '9b6d907b-55d4-409f-ae17-be003c06b45b'
+
+  section.add_lessons(
+    ruby_lessons.fetch('Archived: Introduction to Automated Testing'),
+    ruby_lessons.fetch('Archived: RSpec Part One - Basics'),
+    ruby_lessons.fetch('Archived: RSpec Part Two - Code Sharing'),
+    ruby_lessons.fetch('Archived: Test-Driven Development'),
+  )
+end
+
 # +++++++++++++++++++++++++++++++++++
 # SECTION - A Bit of Computer Science
 # +++++++++++++++++++++++++++++++++++

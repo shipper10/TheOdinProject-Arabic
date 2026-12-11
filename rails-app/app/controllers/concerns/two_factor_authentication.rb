@@ -33,7 +33,7 @@ module TwoFactorAuthentication
 
       sign_in(resource, event: :authentication)
     else
-      flash.now[:alert] = 'Invalid authentication code.'
+      flash.now[:alert] = 'رمز المصادقة غير صالح.'
       prompt_for_otp
     end
   end

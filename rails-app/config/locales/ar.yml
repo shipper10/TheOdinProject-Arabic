@@ -1,0 +1,255 @@
+# Arabic mirror of en.yml (same key structure).
+ar:
+  activerecord:
+    errors:
+      models:
+        user:
+          attributes:
+            reset_password_token:
+              blank: رابط إعادة تعيين كلمة المرور الذي استخدمته لم يعد صالحًا أو غير صحيح. روابط إعادة التعيين تعمل مرة واحدة فقط. <a class='underline text-blue-600 dark:text-blue-400 hover:no-underline' href='/users/password_reset/new'>يرجى إعادة تعيين كلمة المرور من جديد.</a>
+              invalid: رابط إعادة تعيين كلمة المرور الذي استخدمته لم يعد صالحًا أو غير صحيح. روابط إعادة التعيين تعمل مرة واحدة فقط. <a class='underline text-blue-600 dark:text-blue-400 hover:no-underline' href='/users/password_reset/new'>يرجى إعادة تعيين كلمة المرور من جديد.</a>
+        admin_user:
+          attributes:
+            current_password:
+              invalid: كلمة المرور غير صحيحة
+            password_confirmation:
+              confirmation: يجب أن تتطابق كلمة المرور مع تأكيدها
+            reset_password_token:
+              blank: رابط إعادة تعيين كلمة المرور الذي استخدمته لم يعد صالحًا أو غير صحيح. روابط إعادة التعيين تعمل مرة واحدة فقط. اطلب من أحد أعضاء الفريق إعادة تعيين كلمة المرور من جديد.
+              invalid: رابط إعادة تعيين كلمة المرور الذي استخدمته لم يعد صالحًا أو غير صحيح. روابط إعادة التعيين تعمل مرة واحدة فقط. اطلب من أحد أعضاء الفريق إعادة تعيين كلمة المرور من جديد.
+    attributes:
+      user:
+        username: اسم المستخدم
+        email: البريد الإلكتروني
+        password: كلمة المرور
+        password_confirmation: تأكيد كلمة المرور
+        current_password: كلمة المرور الحالية
+        learning_goal: هدفك من التعلّم
+        remember_me: تذكّرني
+        avatar: الصورة الشخصية
+        repo_url: رابط المستودع
+        live_preview_url: رابط المعاينة المباشرة
+        is_public: عام
+        reason: السبب
+        extra: تفاصيل إضافية
+        reset_password_token: رمز إعادة تعيين كلمة المرور
+      project_submission:
+        username: اسم المستخدم
+        email: البريد الإلكتروني
+        password: كلمة المرور
+        password_confirmation: تأكيد كلمة المرور
+        current_password: كلمة المرور الحالية
+        learning_goal: هدفك من التعلّم
+        remember_me: تذكّرني
+        avatar: الصورة الشخصية
+        repo_url: رابط المستودع
+        live_preview_url: رابط المعاينة المباشرة
+        is_public: عام
+        reason: السبب
+        extra: تفاصيل إضافية
+        reset_password_token: رمز إعادة تعيين كلمة المرور
+      flag:
+        username: اسم المستخدم
+        email: البريد الإلكتروني
+        password: كلمة المرور
+        password_confirmation: تأكيد كلمة المرور
+        current_password: كلمة المرور الحالية
+        learning_goal: هدفك من التعلّم
+        remember_me: تذكّرني
+        avatar: الصورة الشخصية
+        repo_url: رابط المستودع
+        live_preview_url: رابط المعاينة المباشرة
+        is_public: عام
+        reason: السبب
+        extra: تفاصيل إضافية
+        reset_password_token: رمز إعادة تعيين كلمة المرور
+    models:
+      user: مستخدم
+      project_submission: مشروع مُرسَل
+      flag: بلاغ
+  helpers:
+    label:
+      user:
+        username: اسم المستخدم
+        email: البريد الإلكتروني
+        password: كلمة المرور
+        password_confirmation: تأكيد كلمة المرور
+        current_password: كلمة المرور الحالية
+        learning_goal: هدفك من التعلّم
+        remember_me: تذكّرني
+        avatar: الصورة الشخصية
+        repo_url: رابط المستودع
+        live_preview_url: رابط المعاينة المباشرة
+        is_public: عام
+        reason: السبب
+        extra: تفاصيل إضافية
+        reset_password_token: رمز إعادة تعيين كلمة المرور
+      project_submission:
+        username: اسم المستخدم
+        email: البريد الإلكتروني
+        password: كلمة المرور
+        password_confirmation: تأكيد كلمة المرور
+        current_password: كلمة المرور الحالية
+        learning_goal: هدفك من التعلّم
+        remember_me: تذكّرني
+        avatar: الصورة الشخصية
+        repo_url: رابط المستودع
+        live_preview_url: رابط المعاينة المباشرة
+        is_public: عام
+        reason: السبب
+        extra: تفاصيل إضافية
+        reset_password_token: رمز إعادة تعيين كلمة المرور
+      flag:
+        username: اسم المستخدم
+        email: البريد الإلكتروني
+        password: كلمة المرور
+        password_confirmation: تأكيد كلمة المرور
+        current_password: كلمة المرور الحالية
+        learning_goal: هدفك من التعلّم
+        remember_me: تذكّرني
+        avatar: الصورة الشخصية
+        repo_url: رابط المستودع
+        live_preview_url: رابط المعاينة المباشرة
+        is_public: عام
+        reason: السبب
+        extra: تفاصيل إضافية
+        reset_password_token: رمز إعادة تعيين كلمة المرور
+  attributes:
+    username: اسم المستخدم
+    email: البريد الإلكتروني
+    password: كلمة المرور
+    password_confirmation: تأكيد كلمة المرور
+    current_password: كلمة المرور الحالية
+    learning_goal: هدفك من التعلّم
+    remember_me: تذكّرني
+    avatar: الصورة الشخصية
+    repo_url: رابط المستودع
+    live_preview_url: رابط المعاينة المباشرة
+    is_public: عام
+    reason: السبب
+    extra: تفاصيل إضافية
+    reset_password_token: رمز إعادة تعيين كلمة المرور
+  static_pages:
+    about:
+      beliefs:
+      - title: خارطة طريق كاملة لتصبح مطوّرًا
+        description: منهجنا المجاني الشامل يؤهلك لتصبح مطوّر ويب متكامل (full stack) مهما كان مستواك الحالي.
+        image_path: about_page/img-education.svg
+      - title: تعلّم بالممارسة
+        description: أنجع أنواع التعلّم يحدث أثناء بناء المشاريع، ولذلك وزّعناها بعناية في أنحاء المنهج. ستشكّل هذه المشاريع ملف أعمال قويًا تعرضه في سيرتك الذاتية.
+        image_path: about_page/img-build.svg
+      - title: احصل على الدعم من الآخرين
+        description: <a href="/team">القائمون على المنهج</a> يديرون مجتمعًا على Discord بمساعدة عدد كبير من المتطوعين، حيث يمكنك الحصول على المساعدة في أي شيء يخص المنهج.
+        image_path: about_page/img-people.svg
+      - title: مفتوح المصدر ويقوده المجتمع
+        description: يمكنك تعميق فهمك وتحسين مهاراتك في GitHub بالمساهمة في منهجنا مفتوح المصدر ومساعدة الآخرين في مجتمع Discord.
+        image_path: about_page/img-opensource.svg
+    contributing:
+      contributing_options:
+        ways_to_contribute:
+        - title: المنهج
+          description: 'يتكوّن المنهج من الدروس والمشاريع في هذا الموقع. نعمل باستمرار على توسيعه وتحديثه ليبقى حديثًا ويلبّي احتياجات طلابنا في عالم تطوير الويب المتغيّر باستمرار. هدفنا أن نصنع أفضل منهج مجاني لتعلّم تطوير الويب في العالم، والجميع مرحّب به للانضمام إلينا في السعي نحو هذا الهدف.
+
+            '
+          path: curriculum
+        - title: الموقع الرئيسي
+          description: 'الموقع الذي تتصفحه الآن هو تطبيق Ruby on Rails. نعمل دائمًا على ميزات جديدة تحسّن المنصة وتساعد الطلاب في رحلة تعلّمهم. وكأي مشروع مفتوح المصدر، هناك قائمة متراكمة من المشكلات والأخطاء التي تحتاج إلى إصلاح. الجميع مرحّب به للانضمام والعمل على أي من المشكلات المنشورة حاليًا في مستودع GitHub الخاص بالموقع.
+
+            '
+          path: theodinproject
+      benefits:
+      - title: المرونة
+        description: يمكنك العمل في الوقت الذي يناسبك. لا يوجد دوام من التاسعة إلى الخامسة، فانخرط متى كان ذلك مناسبًا لك.
+        image_path: contributing/img-clock.svg
+      - title: الخبرة
+        description: ستتاح لك فرصة العمل ضمن <a href="/team">فريق من المهندسين ذوي الخبرة</a> وعلى ميزات جديدة ومثيرة توسّع قدراتك.
+        image_path: contributing/img-job.svg
+      - title: الأثر
+        description: الميزات التي تعمل عليها أو الدروس التي تكتبها ستساعد آلاف الطلاب على تعلّم مهارات تغيّر حياتهم.
+        image_path: contributing/img-community.svg
+    faq:
+      items:
+      - question: لمن صُمّم The Odin Project؟
+        answer: '<p>The Odin Project موجَّه للمبتدئين تمامًا في عالم تطوير الويب، ولمن جرّبوا مصادر أخرى دون نجاح. في الحقيقة هو لكل من يريد العمل مطوّر ويب، أو إطلاق شركة ناشئة، أو حتى بناء صفحة رئيسية لنفسه. كل الأدوات التي تحتاجها موجودة هنا. <strong>يُفترض أن تكون متمكّنًا نسبيًا من استخدام الحاسوب الشخصي، وأن تكون منفتحًا على استخدام نظام تشغيل غير مبني على Windows.</strong></p>
+
+          <p>لقد بنينا منهجًا معمّقًا مصمَّمًا ليأخذك بنسبة 100% نحو أن تصبح مطوّر ويب. كثير من المصادر الأخرى تعلّمك أساسيات البرمجة فقط. أما مع The Odin Project فستبني مواقعك وألعابك ومواقع التواصل الاجتماعي الخاصة بك.</p>
+
+          '
+      - question: ما هدف The Odin Project؟
+        answer: <p>هدف The Odin Project هو توفير مسار كامل ينتقل فيه الطلاب من الصفر في البرمجة إلى العمل مطوّري ويب، وهم يعملون مع طلاب آخرين ويكتسبون المهارات التي تجعلهم معتمدين على أنفسهم في الطريق.</p>
+      - question: كم يستغرق The Odin Project؟
+        answer: '<p>لن نقول لك هراء من نوع «تعلّم كل شيء في يومين!». لا يمكنك أن تبدأ من الصفر وتتعلّم تطوير الويب الحقيقي في وقت قصير كهذا، وأنت تعرف ذلك. من غير المرجّح أن تصبح جاهزًا للتوظيف بعد ورشة في نهاية أسبوع أو دورة جزئية لمدة شهر.</p>
+
+          <p>في المقابل، لا تحتاج بالضرورة إلى قضاء 4 سنوات في دراسة علوم الحاسوب. فـ 80% مما يدرسونه لن تستخدمه في بداية مسيرتك المهنية كمطوّر ويب، وليس ضروريًا للتوظيف. فلماذا لا تتعلّم الـ 20% المهمة وتتعلّم الباقي أثناء حصولك على أجر في العمل؟</p>
+
+          <p>لقد اختزلنا ما تحتاج إلى تعلّمه للوصول إلى مستوى قابل للتوظيف، لكنه يظل قدرًا وافرًا من التعلّم. لا توجد طريقة جيدة لتقدير المدة التي ستحتاجها للوصول إلى تلك النقطة، ولا توجد لدينا وسيلة جيدة لجمع بيانات عن متوسط المدة أصلًا. إن كنت تقنيًا بطبعك أو لديك خلفية تقنية فقد يكون الأمر أسرع قليلًا، وإن كنت أقل خبرة أو جديدًا تمامًا على هذا المجال فسيستغرق وقتًا أطول. لا تيأس! إذا فكّرت في الأمر، فهذا هو منحنى التعلّم نفسه الذي صعدته لتتعلّم أي شيء ذي قيمة في حياتك حتى الآن.</p>
+
+          '
+      - question: ما التقنيات التي يمكن تعلّمها في The Odin Project؟
+        answer: '<p>يُسجَّل جميع الطلاب في البداية في <a href=''paths/foundations/courses/foundations''>مقرر الأساسيات (Foundations)</a>. يمنحك هذا فرصة لاستكشاف عدة لغات وتقنيات ستحتاجها في رحلتك لتصبح مطوّر ويب. يقدّم مقرر الأساسيات HTML وCSS وJavaScript وGit وغيرها. كما أنشأنا مشاريع صغيرة تتيح لك اختبار معرفتك الجديدة ببناء تطبيقاتك ومواقعك الخاصة! وبعد إكمال الأساسيات أمام الطلاب مساران: <a href=''paths/full-stack-ruby-on-rails''>Full Stack Ruby on Rails</a> و<a href=''paths/full-stack-javascript''>Full Stack JavaScript</a></p>
+
+          <p>يتبع مسار Full Stack Ruby on Rails نهج «من الخلف إلى الأمام» في التطوير المتكامل. نبدأ <a href=''/paths/full-stack-ruby-on-rails/courses/ruby''>بأساس قوي في Ruby</a> وفهم لقواعد البيانات قبل الانتقال إلى <a href=''paths/full-stack-ruby-on-rails/courses/ruby-on-rails''>Ruby on Rails</a> (وهو إطار عمل مبني بلغة Ruby). ثم تصقل مهاراتك في الواجهة الأمامية برحلة في <a href=''paths/full-stack-ruby-on-rails/courses/advanced-html-and-css''>HTML وCSS</a> قبل أن تتعلّم جعل مواقعك سلسة وسريعة التحميل وجميلة باستخدام <a href=''paths/full-stack-ruby-on-rails/courses/javascript''>JavaScript</a>.</p>
+
+          <p>يواصل مسار Full Stack JavaScript زخم الواجهة الأمامية الذي بدأ في الأساسيات بالتعمّق في <a href=''paths/full-stack-javascript/courses/javascript''>JavaScript.</a> وحين تمتلك أساسًا متينًا هنا، ستتعمّق أكثر في تصميم الواجهة الأمامية باستخدام <a href=''paths/full-stack-javascript/courses/advanced-html-and-css''>HTML وCSS</a> قبل أن تنقل مهاراتك في JavaScript إلى جهة الخادم باستخدام Express وPostgreSQL في <a href=''paths/full-stack-javascript/courses/nodejs''>NodeJS</a>.</p>
+
+          <p>وفي أي من المسارين ستتعلّم Git والنشر (deployment) لتبني ملف أعمالك الخاص وتتعاون مع الآخرين وترى عملك على الويب. وأخيرًا سيتيح لك The Odin Project فرصًا للعمل مع قواعد شيفرة قديمة (legacy) ومشاريع مفتوحة المصدر. كما نغطي موضوعات مخصصة لمساعدتك عند <a href=''paths/full-stack-ruby-on-rails/courses/getting-hired''>البحث عن عمل</a>.</p>
+
+          '
+      - question: بماذا يختلف The Odin Project عن البرامج الأخرى؟
+        answer: '<p>يختلف The Odin Project عن البرامج الأخرى عبر الإنترنت في أنه يجمع أفضل المصادر من أنحاء الويب ويؤلّف منها منهجًا كاملًا. في كثير من البرامج الأخرى تُصاغ المواد كلها لتناسب منهجها الخاص. قد يكون ذلك مريحًا لكنه كثيرًا ما يحدّ من قدرة المتعلّم على استكشاف مصادر أخرى، خصوصًا الوثائق التقنية. يتجنّب The Odin Project هذا العيب بجمع مصادر مجانية متنوعة من الويب ودمجها مع محتوانا الخاص، ليس بوصفها «اطّلع على هذه المقالات المثيرة» بل كإضافات مقصودة تكمّل مادتنا. وبرغم أن ذلك يتضمن قراءة كثيرة، فإن المتعلّمين يتدرّبون أكثر بكثير على المصادر المستخدمة والمهارات اللازمة للعمل المهني.</p>
+
+          <p>كما يسعى The Odin Project إلى تنمية مهارات حل المشكلات لديك حين يطلب منك تثبيت برامج على حاسوبك المحلي. فالأخطاء البرمجية تظهر باستمرار عند المطوّرين، ومعرفة كيفية فهم رسائل الخطأ أمر حاسم، خاصة داخل البيئة نفسها التي يستخدمها المطوّرون في الواقع. وكثيرًا ما تهمل البرامج الأخرى مهارات حل المشكلات هذه.</p>
+
+          <p>وأخيرًا، يعتمد The Odin Project على المشاريع. كثير من البرامج الأخرى تطلب منك ببساطة إدخال الإجابة الصحيحة، لكن من الصعب ترسيخ أي معرفة بتعلّم الحد الأدنى من قواعد الصياغة فقط. صُمّم The Odin Project بمشاريع تُبنى من الأساس، مع التركيز على بناء أساسيات قوية ومنحك خبرة عملية حقيقية تستخدمها في بناء ملف أعمالك والحصول على وظيفة مطوّر ويب!</p>
+
+          '
+      - question: من هو «Odin»؟
+        answer: '<p>أودين شخصية من الميثولوجيا الإسكندنافية، أبو الآلهة. يُصوَّر قويًا وتقلّب المزاج (كما هم الآلهة عادةً) لكنه أيضًا حكيم وماكر. بحثه عن المعرفة من الأساطير، فقد <a href=''http://norse-mythology.org/tales/why-odin-is-one-eyed''>ضحّى بعينه من أجل حكمة العصور</a> وعُلّق على شجرة العالم، مطعونًا برمحه، تسعة أيام وتسع ليالٍ <a href=''http://norse-mythology.org/tales/odins-discovery-of-the-runes/''>لينال معرفة الرونات</a>.</p>
+
+          <p>تعلّم تطوير الويب ليس أمرًا سهلًا، والأدوات المعروضة هنا ليست سوى الطريق؛ عليك أنت أن تسلكه. وإن كان لديك عطش للمعرفة وإصرار يشبه ما رُوي عن أودين، فستنجح في رحلتك.</p>
+
+          '
+      - question: أين أسجّل؟
+        answer: '<p>لا حاجة إلى ذلك! ابدأ مباشرة، فالمحتوى مجاني ومتاح. الأفضل أن تبدأ من البداية وتسير بالترتيب، لكن لكل شخص أهدافه، لذلك أتحنا المنهج كاملًا إن أردت انتقاء الدروس أو المشاريع.</p>
+
+          <p>ومع ذلك، فعبر <a href=''/sign_up''>التسجيل</a> تستطيع تعليم المشاريع والدروس المكتملة وتتبّع تقدّمك بسهولة. نحن لا نجمع أي بيانات عن المستخدمين ونقتصر على الحد الأدنى من رسائل البريد الإلكتروني.</p>
+
+          '
+      - question: هل The Odin Project مجاني؟
+        answer: '<p>نعم! The Odin Project مشروع مفتوح المصدر أنشأه ويحافظ عليه <a href="/team">متطوعون مجتهدون</a>. لمعرفة كيف يمكنك مساعدتنا، تفضّل بزيارة <a href="/contributing">صفحة المساهمة</a>.</p>
+
+          '
+      - question: هل سأحصل على شهادة عند إكمال المقرر؟
+        answer: '<p>لا نقدّم شهادة إتمام للمقرر. سيتأثر أصحاب العمل أكثر بكثير بملف أعمالك الشخصي المميّز من المشاريع، والتي ستبني كثيرًا منها بإلهام من The Odin Project.</p>
+
+          '
+      - question: هل لديكم ميثاق سلوك؟
+        answer: '<p>يمكنك قراءة <a href=''https://github.com/TheOdinProject/.github/blob/main/CODE_OF_CONDUCT.md''>ميثاق السلوك على GitHub</a>.</p>
+
+          '
+      - question: هل يمكنني استخدام هذا المنهج للتدريس؟
+        answer: '<p>رخصة The Odin Project مكوّنة من جزأين: المنهج والموقع الرئيسي. الموقع الرئيسي مشروع مفتوح المصدر بالكامل <a href=''https://github.com/TheOdinProject/theodinproject/blob/main/license.txt''>بموجب رخصة MIT</a>، لذا يمكنك استخدام الشيفرة لأي غرض. أما المنهج فهو مرخّص حاليًا بموجب <a href=''https://github.com/TheOdinProject/curriculum/blob/main/license.md''>رخصة Creative Commons</a> التي تقصره على الاستخدام غير التجاري دون إذن مسبق.</p>
+
+          <p>هذا يعني أنه يمكنك استخدام منهج The Odin Project للتدريس في ناديك أو لقائك أو مع أصدقائك (بل سنسعد جدًا إن فعلت وأخبرتنا كيف سار الأمر!). لكن لا يمكنك استخدامه لتأسيس معسكر تدريبي (bootcamp) دون محادثة مسبقة. يرجى التواصل معنا لأي أسئلة عبر <a href=''mailto: contact@theodinproject.com''>contact@theodinproject.com</a></p>
+
+          '
+      - question: كيف يمكنني التواصل معكم؟
+        answer: <p>إن كانت لديك أسئلة عن The Odin Project نفسه فلا تتردد في <a href='mailto:contact@theodinproject.com'>التواصل معنا</a>. كما يوجد مجتمع ودّي لـ Odin في <a target='_blank' rel='noreferrer' href='https://discord.gg/fbFCkYabZB'>غرف الدردشة على Discord.</a></p>
+    home:
+      how_it_works:
+        items:
+        - image: img-learn.svg
+          subtitle: تعلّم
+          description: تعلّم من منهج يضم أفضل الدروس والمدونات والدورات المنتقاة على الإنترنت.
+        - image: img-build.svg
+          subtitle: ابنِ
+          description: ابنِ عشرات المشاريع التي تصلح لملف أعمالك على امتداد الرحلة، من نصوص برمجية بسيطة إلى برامج كاملة ومواقع منشورة.
+        - image: img-connect.svg
+          subtitle: تواصل
+          description: لستَ وحدك. تعلّم واحصل على المساعدة من مجتمعنا الودّي من المطوّرين المبتدئين وذوي الخبرة.
+  flag_reasons:
+    broken: الرابط لا يعمل
+    insecure: الرابط غير آمن أو غير موثوق
+    spam: محتوى مزعج أو مضلِّل
+    inappropriate: صور أو ألفاظ غير لائقة
+    other: أخرى

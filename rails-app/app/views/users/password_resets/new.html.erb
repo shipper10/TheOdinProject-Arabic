@@ -1,8 +1,8 @@
-<%= title('Forgot Your Password') %>
+<%= title('نسيت كلمة المرور') %>
 
 <div class="h-screen">
   <div class="page-container">
-    <h1 class="page-heading-title">Forgot your password?</h1>
+    <h1 class="page-heading-title">نسيت كلمة المرور؟</h1>
 
     <div class="max-w-xl mx-auto">
 
@@ -10,11 +10,11 @@
         <% card.with_body do %>
           <%= form_for resource, as: resource_name, url: password_path(resource_name), builder: TailwindFormBuilder, html: { method: :post } do |form| %>
             <div class="mb-6">
-              <%= form.label :email, 'Whats your email address?' %>
+              <%= form.label :email, 'ما هو بريدك الإلكتروني؟' %>
               <%= form.email_field :email, autofocus: true, required: true, placeholder: 'you@example.com', class: 'dark-form-input' %>
             </div>
 
-            <%= form.submit 'Send reset link', class: 'button button--primary text-sm w-full' %>
+            <%= form.submit 'أرسل رابط إعادة التعيين', class: 'button button--primary text-sm w-full' %>
           <% end %>
         <% end %>
       <% end %>

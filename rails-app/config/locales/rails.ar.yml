@@ -1,0 +1,281 @@
+# Core Rails / ActiveSupport / ActiveModel / ActiveRecord locale for Arabic.
+ar:
+  date:
+    formats:
+      default: '%d/%m/%Y'
+      short: '%d %b'
+      long: '%d %B %Y'
+    day_names:
+    - الأحد
+    - الاثنين
+    - الثلاثاء
+    - الأربعاء
+    - الخميس
+    - الجمعة
+    - السبت
+    abbr_day_names:
+    - الأحد
+    - الاثنين
+    - الثلاثاء
+    - الأربعاء
+    - الخميس
+    - الجمعة
+    - السبت
+    month_names:
+    - null
+    - يناير
+    - فبراير
+    - مارس
+    - أبريل
+    - مايو
+    - يونيو
+    - يوليو
+    - أغسطس
+    - سبتمبر
+    - أكتوبر
+    - نوفمبر
+    - ديسمبر
+    abbr_month_names:
+    - null
+    - يناير
+    - فبراير
+    - مارس
+    - أبريل
+    - مايو
+    - يونيو
+    - يوليو
+    - أغسطس
+    - سبتمبر
+    - أكتوبر
+    - نوفمبر
+    - ديسمبر
+    order:
+    - day
+    - month
+    - year
+  time:
+    formats:
+      default: '%A، %d %B %Y %H:%M:%S %z'
+      short: '%d %b %H:%M'
+      long: '%d %B %Y %H:%M'
+    am: ص
+    pm: م
+  datetime:
+    distance_in_words:
+      half_a_minute: نصف دقيقة
+      less_than_x_seconds:
+        zero: أقل من ثانية
+        one: أقل من ثانية
+        two: أقل من ثانيتين
+        few: أقل من %{count} ثوانٍ
+        many: أقل من %{count} ثانية
+        other: أقل من %{count} ثانية
+      x_seconds:
+        zero: 0 ثانية
+        one: ثانية واحدة
+        two: ثانيتان
+        few: '%{count} ثوانٍ'
+        many: '%{count} ثانية'
+        other: '%{count} ثانية'
+      less_than_x_minutes:
+        zero: أقل من دقيقة
+        one: أقل من دقيقة
+        two: أقل من دقيقتين
+        few: أقل من %{count} دقائق
+        many: أقل من %{count} دقيقة
+        other: أقل من %{count} دقيقة
+      x_minutes:
+        zero: 0 دقيقة
+        one: دقيقة واحدة
+        two: دقيقتان
+        few: '%{count} دقائق'
+        many: '%{count} دقيقة'
+        other: '%{count} دقيقة'
+      about_x_hours:
+        zero: نحو 0 ساعة
+        one: نحو ساعة واحدة
+        two: نحو ساعتين
+        few: نحو %{count} ساعات
+        many: نحو %{count} ساعة
+        other: نحو %{count} ساعة
+      x_days:
+        zero: 0 يوم
+        one: يوم واحد
+        two: يومان
+        few: '%{count} أيام'
+        many: '%{count} يومًا'
+        other: '%{count} يوم'
+      about_x_months:
+        zero: نحو 0 شهر
+        one: نحو شهر واحد
+        two: نحو شهرين
+        few: نحو %{count} أشهر
+        many: نحو %{count} شهرًا
+        other: نحو %{count} شهر
+      x_months:
+        zero: 0 شهر
+        one: شهر واحد
+        two: شهران
+        few: '%{count} أشهر'
+        many: '%{count} شهرًا'
+        other: '%{count} شهر'
+      about_x_years:
+        zero: نحو 0 سنة
+        one: نحو سنة واحدة
+        two: نحو سنتين
+        few: نحو %{count} سنوات
+        many: نحو %{count} سنة
+        other: نحو %{count} سنة
+      over_x_years:
+        zero: أكثر من 0 سنة
+        one: أكثر من سنة
+        two: أكثر من سنتين
+        few: أكثر من %{count} سنوات
+        many: أكثر من %{count} سنة
+        other: أكثر من %{count} سنة
+      almost_x_years:
+        zero: قرابة 0 سنة
+        one: قرابة سنة
+        two: قرابة سنتين
+        few: قرابة %{count} سنوات
+        many: قرابة %{count} سنة
+        other: قرابة %{count} سنة
+    prompts:
+      year: السنة
+      month: الشهر
+      day: اليوم
+      hour: الساعة
+      minute: الدقيقة
+      second: الثواني
+  number:
+    format:
+      delimiter: ','
+      precision: 3
+      round_mode: default
+      separator: .
+      significant: false
+      strip_insignificant_zeros: false
+    currency:
+      format:
+        delimiter: ','
+        format: '%n %u'
+        precision: 2
+        separator: .
+        significant: false
+        strip_insignificant_zeros: false
+        unit: $
+    percentage:
+      format:
+        delimiter: ''
+        format: '%n%'
+    precision:
+      format:
+        delimiter: ''
+    human:
+      decimal_units:
+        format: '%n %u'
+        units:
+          unit: ''
+          thousand: ألف
+          million: مليون
+          billion: مليار
+          trillion: تريليون
+          quadrillion: كوادريليون
+      format:
+        delimiter: ''
+        precision: 3
+        significant: true
+        strip_insignificant_zeros: true
+      storage_units:
+        format: '%n %u'
+        units:
+          byte:
+            zero: بايت
+            one: بايت
+            two: بايت
+            few: بايت
+            many: بايت
+            other: بايت
+          kb: ك.ب
+          mb: م.ب
+          gb: ج.ب
+          tb: ت.ب
+          pb: ب.ب
+          eb: إ.ب
+  support:
+    array:
+      words_connector: '، '
+      two_words_connector: ' و'
+      last_word_connector: ، و
+  errors:
+    format: '%{attribute} %{message}'
+    messages:
+      accepted: يجب قبوله
+      blank: لا يمكن أن يكون فارغًا
+      present: يجب أن يكون فارغًا
+      confirmation: لا يتطابق مع %{attribute}
+      empty: لا يمكن أن يكون فارغًا
+      equal_to: يجب أن يساوي %{count}
+      even: يجب أن يكون زوجيًا
+      exclusion: محجوز
+      greater_than: يجب أن يكون أكبر من %{count}
+      greater_than_or_equal_to: يجب أن يكون أكبر من أو يساوي %{count}
+      in: يجب أن يكون ضمن %{count}
+      inclusion: غير موجود في القائمة
+      invalid: غير صالح
+      less_than: يجب أن يكون أقل من %{count}
+      less_than_or_equal_to: يجب أن يكون أقل من أو يساوي %{count}
+      model_invalid: 'فشل التحقق: %{errors}'
+      not_a_number: ليس رقمًا
+      not_an_integer: يجب أن يكون عددًا صحيحًا
+      odd: يجب أن يكون فرديًا
+      required: يجب أن يوجد
+      taken: مستخدم بالفعل
+      other_than: يجب أن يكون مختلفًا عن %{count}
+      too_long:
+        zero: طويل جدًا (الحد الأقصى 0 حرف)
+        one: طويل جدًا (الحد الأقصى حرف واحد)
+        two: طويل جدًا (الحد الأقصى حرفان)
+        few: طويل جدًا (الحد الأقصى %{count} أحرف)
+        many: طويل جدًا (الحد الأقصى %{count} حرفًا)
+        other: طويل جدًا (الحد الأقصى %{count} حرف)
+      too_short:
+        zero: قصير جدًا (الحد الأدنى 0 حرف)
+        one: قصير جدًا (الحد الأدنى حرف واحد)
+        two: قصير جدًا (الحد الأدنى حرفان)
+        few: قصير جدًا (الحد الأدنى %{count} أحرف)
+        many: قصير جدًا (الحد الأدنى %{count} حرفًا)
+        other: قصير جدًا (الحد الأدنى %{count} حرف)
+      wrong_length:
+        zero: طوله غير صحيح (يجب أن يكون 0 حرف)
+        one: طوله غير صحيح (يجب أن يكون حرفًا واحدًا)
+        two: طوله غير صحيح (يجب أن يكون حرفين)
+        few: طوله غير صحيح (يجب أن يكون %{count} أحرف)
+        many: طوله غير صحيح (يجب أن يكون %{count} حرفًا)
+        other: طوله غير صحيح (يجب أن يكون %{count} حرف)
+    template:
+      header:
+        zero: لم يمنع أي خطأ حفظ %{model}
+        one: منع خطأ واحد حفظ %{model}
+        two: منع خطآن حفظ %{model}
+        few: منعت %{count} أخطاء حفظ %{model}
+        many: منع %{count} خطأً حفظ %{model}
+        other: منعت %{count} من الأخطاء حفظ %{model}
+      body: 'توجد مشكلات في الحقول التالية:'
+  activerecord:
+    errors:
+      messages:
+        record_invalid: 'فشل التحقق: %{errors}'
+        restrict_dependent_destroy:
+          has_one: لا يمكن حذف السجل لوجود %{record} مرتبط به
+          has_many: لا يمكن حذف السجل لوجود %{record} مرتبطة به
+  activemodel:
+    errors:
+      messages: {}
+  helpers:
+    select:
+      prompt: يرجى الاختيار
+    submit:
+      create: إنشاء %{model}
+      update: تحديث %{model}
+      submit: حفظ %{model}

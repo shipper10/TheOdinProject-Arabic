@@ -1,0 +1,65 @@
+# Additional translations at https://github.com/plataformatec/devise/wiki/I18n
+
+ar:
+  devise:
+    confirmations:
+      confirmed: تم تأكيد حسابك بنجاح. لقد سجّلت الدخول الآن.
+      send_instructions: ستصلك رسالة بريد إلكتروني تتضمن تعليمات تأكيد حسابك خلال دقائق.
+      send_paranoid_instructions: إذا كان بريدك الإلكتروني موجودًا في قاعدة بياناتنا، فستصلك رسالة تتضمن تعليمات تأكيد حسابك خلال دقائق.
+    failure:
+      already_authenticated: أنت مسجّل الدخول بالفعل.
+      inactive: لم يتم تفعيل حسابك بعد.
+      invalid: البريد الإلكتروني أو كلمة المرور غير صحيحة.
+      invalid_token: رمز المصادقة غير صالح.
+      locked: حسابك مقفل.
+      not_found_in_database: البريد الإلكتروني أو كلمة المرور غير صحيحة.
+      timeout: انتهت جلستك، يرجى تسجيل الدخول مجددًا للمتابعة.
+      unauthenticated: تحتاج إلى تسجيل الدخول أو إنشاء حساب قبل المتابعة.
+      unconfirmed: يجب تأكيد حسابك قبل المتابعة.<br><a href='/users/confirmation/new'>لم تصلك التعليمات أو تحتاج إليها مرة أخرى؟</a>
+      banned: تم حظر حساب المستخدم الخاص بك
+      deactivated: حسابك معطّل
+    mailer:
+      confirmation_instructions:
+        subject: تعليمات التأكيد
+      reset_password_instructions:
+        subject: تعليمات إعادة تعيين كلمة المرور
+      unlock_instructions:
+        subject: تعليمات فتح القفل
+    omniauth_callbacks:
+      failure: 'تعذّرت مصادقتك عبر %{kind} بسبب: "%{reason}".'
+      success: تمت المصادقة بنجاح عبر حساب %{kind}.
+    passwords:
+      no_token: لا يمكنك الوصول إلى هذه الصفحة دون القدوم من رسالة إعادة تعيين كلمة المرور. إن جئت من رسالة كهذه، فتأكد من استخدام الرابط الكامل كما ورد.
+      send_instructions: ستصلك رسالة بريد إلكتروني تتضمن تعليمات إعادة تعيين كلمة المرور خلال دقائق.
+      send_paranoid_instructions: إذا كان بريدك الإلكتروني موجودًا في قاعدة بياناتنا، فسيصلك رابط استعادة كلمة المرور على بريدك خلال دقائق.
+      updated: تم تغيير كلمة المرور بنجاح. لقد سجّلت الدخول الآن.
+      updated_not_active: تم تغيير كلمة المرور بنجاح.
+    registrations:
+      destroyed: إلى اللقاء! تم إلغاء حسابك بنجاح. نأمل أن نراك قريبًا.
+      signed_up: أهلًا بك! تم إنشاء حسابك بنجاح.
+      signed_up_but_inactive: تم إنشاء حسابك بنجاح، لكن تعذّر تسجيل دخولك لأن الحساب لم يُفعَّل بعد.
+      signed_up_but_locked: تم إنشاء حسابك بنجاح، لكن تعذّر تسجيل دخولك لأن حسابك مقفل.
+      signed_up_but_unconfirmed: تم إرسال رسالة تتضمن رابط تأكيد إلى بريدك الإلكتروني. يرجى فتح الرابط لتفعيل حسابك.
+      update_needs_confirmation: تم تحديث حسابك بنجاح، لكننا بحاجة إلى التحقق من بريدك الإلكتروني الجديد. يرجى فحص بريدك والنقر على رابط التأكيد لإكمال تأكيد بريدك الجديد.
+      updated: تم تحديث حسابك بنجاح.
+    sessions:
+      signed_in: ''
+      signed_out: ''
+    unlocks:
+      send_instructions: ستصلك رسالة بريد إلكتروني تتضمن تعليمات فتح قفل حسابك خلال دقائق.
+      send_paranoid_instructions: إذا كان حسابك موجودًا، فستصلك رسالة تتضمن تعليمات فتح القفل خلال دقائق.
+      unlocked: تم فتح قفل حسابك بنجاح. يرجى تسجيل الدخول للمتابعة.
+  errors:
+    messages:
+      already_confirmed: تم تأكيده مسبقًا، جرّب تسجيل الدخول
+      confirmation_period_expired: يجب تأكيده خلال %{period}، يرجى طلب رابط جديد
+      expired: انتهت صلاحيته، يرجى طلب رابط جديد
+      not_found: غير موجود
+      not_locked: لم يكن مقفلًا
+      not_saved:
+        zero: 'لم يمنع أي خطأ حفظ %{resource}:'
+        one: 'منع خطأ واحد حفظ %{resource}:'
+        two: 'منع خطآن حفظ %{resource}:'
+        few: 'منعت %{count} أخطاء حفظ %{resource}:'
+        many: 'منع %{count} خطأً حفظ %{resource}:'
+        other: 'منعت %{count} من الأخطاء حفظ %{resource}:'

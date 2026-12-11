@@ -3,7 +3,7 @@ class Overlays::DrawerComponent < ApplicationComponent
 
   option :hook_class, reader: :private
   option :aria_label, reader: :private
-  option :close_label, default: -> { 'Close sidebar' }, reader: :private
+  option :close_label, default: -> { 'إغلاق الشريط الجانبي' }, reader: :private
   option :breakpoint, reader: :private, default: -> { :lg }, type: lambda { |value|
     unless BREAKPOINT_CLASSES.key?(value)
       raise ArgumentError, "Unsupported breakpoint: #{value.inspect}. Must be one of #{BREAKPOINT_CLASSES.keys}"

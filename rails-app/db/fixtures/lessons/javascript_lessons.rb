@@ -271,7 +271,7 @@ def javascript_lessons
       title: "Where's Waldo (A Photo Tagging App) (OLD)",
       description: "Pull together everything you've learned so far to create a \"Where's Waldo?\" game.",
       is_project: true,
-      github_path: '/javascript/javascript_and_the_backend/project_wheres_waldo_a_photo_tagging_app.md',
+      github_path: '/react/react_and_the_backend/project_wheres_waldo_a_photo_tagging_app.md',
       accepts_submission: false,
       previewable: false,
       identifier_uuid: '386dd44a-31dc-45dc-a535-cd5508365c86',

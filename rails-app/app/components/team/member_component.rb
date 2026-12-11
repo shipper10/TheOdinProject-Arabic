@@ -16,9 +16,9 @@ module Team
     end
 
     def member_metadata
-      return "Joined #{team_member.joined}" if team_member.location.blank?
+      return "انضم في #{team_member.joined}" if team_member.location.blank?
 
-      "Joined #{team_member.joined} &centerdot; #{team_member.location}"
+      "انضم في #{team_member.joined} &centerdot; #{team_member.location}"
     end
 
     private

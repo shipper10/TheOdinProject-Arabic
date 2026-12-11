@@ -1,8 +1,8 @@
-<%= title('New Password') %>
+<%= title('كلمة مرور جديدة') %>
 
 <div class="h-screen">
   <div class="page-container">
-    <h1 class="page-heading-title">Change password</h1>
+    <h1 class="page-heading-title">تغيير كلمة المرور</h1>
 
     <div class="max-w-xl mx-auto">
       <%= render CardComponent.new do |card| %>
@@ -15,17 +15,17 @@
             <% end %>
 
             <div class="col-span-full">
-              <%= form.label :password, 'New password' %>
+              <%= form.label :password, 'كلمة المرور الجديدة' %>
               <%= form.password_field :password, required: true %>
             </div>
 
             <div class="col-span-full">
-              <%= form.label :password_confirmation, 'Confirm new password' %>
+              <%= form.label :password_confirmation, 'تأكيد كلمة المرور الجديدة' %>
               <%= form.password_field :password_confirmation, required: true %>
             </div>
 
             <div class="col-span-full">
-              <%= form.submit 'Change my password', class: 'button button--primary w-full text-sm' %>
+              <%= form.submit 'غيّر كلمة المرور', class: 'button button--primary w-full text-sm' %>
             </div>
           </div>
         <% end %>

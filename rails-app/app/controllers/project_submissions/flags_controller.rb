@@ -14,7 +14,7 @@ class ProjectSubmissions::FlagsController < ApplicationController
         notify_discord_admins
 
         format.html { redirect_to lesson_path(@project_submission.lesson) }
-        format.turbo_stream { flash.now[:notice] = 'Thank you! your report has been submitted.' }
+        format.turbo_stream { flash.now[:notice] = 'شكرًا لك! تم إرسال بلاغك.' }
       else
         format.html { render :new, status: :unprocessable_content }
       end

@@ -142,6 +142,20 @@ course.add_section do |section|
   )
 end
 
+# ++++++++++++++++++++++++++++++
+# SECTION - Archived Testing Lessons
+# ++++++++++++++++++++++++++++++
+course.add_section do |section|
+  section.title = 'Archived Testing Lessons'
+  section.description = 'Older Rails testing lessons, kept here for reference.'
+  section.identifier_uuid = '9a515654-22b4-4a39-9786-82c4c9dd040d'
+
+  section.add_lessons(
+    ruby_on_rails_lessons.fetch('Archived: Model Testing'),
+    ruby_on_rails_lessons.fetch('Archived: Unit Testing'),
+  )
+end
+
 # +++++++++++++++++++++++++++++++++++++
 # SECTION - Mailers and Advanced Topics
 # +++++++++++++++++++++++++++++++++++++

@@ -310,6 +310,20 @@ def ruby_on_rails_lessons
       is_project: false,
       github_path: '/ruby_on_rails/active_record_basics/migrations.md',
       identifier_uuid: 'f964a585-e24c-444e-a2be-13a5339172d9',
-    }
+    },
+    'Archived: Model Testing' => {
+      title: 'Archived: Model Testing',
+      description: 'How to test your Rails models.',
+      is_project: false,
+      github_path: '/ruby_on_rails/testing/model_testing.md',
+      identifier_uuid: 'a9420600-90d1-4f00-8ae9-91401d51bf94',
+    },
+    'Archived: Unit Testing' => {
+      title: 'Archived: Unit Testing',
+      description: 'Unit testing in Rails applications.',
+      is_project: false,
+      github_path: '/ruby_on_rails/testing/unit_testing.md',
+      identifier_uuid: '6323d452-1929-4fd4-b176-f5c9996ee565',
+    },
   }
 end

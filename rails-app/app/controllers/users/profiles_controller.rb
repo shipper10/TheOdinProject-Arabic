@@ -6,7 +6,7 @@ module Users
 
     def update
       if current_user.update(user_params)
-        redirect_to edit_users_profile_path, notice: 'Your account has been updated'
+        redirect_to edit_users_profile_path, notice: 'تم تحديث حسابك'
       else
         render :edit, status: :unprocessable_content
       end

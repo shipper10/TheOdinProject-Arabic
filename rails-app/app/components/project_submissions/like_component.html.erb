@@ -3,7 +3,7 @@
         project_submission_like_path(project_submission),
         method: :put,
         disabled: current_users_submission,
-        class: 'mr-4 flex items-center',
+        class: 'me-4 flex items-center',
         data: {
           controller: 'tooltip',
           tooltip_message_value: tooltip_text,
@@ -11,10 +11,10 @@
         },
         aria: { label: tooltip_text }
       ) do %>
-    <span class="mr-1 text-sm text-gray-500 dark:text-gray-300" data-project-submissions--item-target="likeCount" data-test-id="like-count">
+    <span class="me-1 text-sm text-gray-500 dark:text-gray-300" data-project-submissions--item-target="likeCount" data-test-id="like-count">
       <%= project_submission.likes_count %>
     </span>
 
-    <%= inline_svg_tag 'icons/heart.svg', class: "h-5 w-5 #{bg_color_class}", aria: true, desc: 'heart icon' %>
+    <%= inline_svg_tag 'icons/heart.svg', class: "h-5 w-5 #{bg_color_class}", aria: true, desc: 'أيقونة قلب' %>
   <% end %>
 <% end %>

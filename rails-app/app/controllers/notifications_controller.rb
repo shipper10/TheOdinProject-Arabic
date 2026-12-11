@@ -11,7 +11,7 @@ class NotificationsController < ApplicationController
     if notification.mark_as_read!
       redirect_to notification.url
     else
-      render :index, notice: 'Could not redirect to the notification url.'
+      render :index, notice: 'تعذّر التوجيه إلى رابط الإشعار.'
     end
   end
 end

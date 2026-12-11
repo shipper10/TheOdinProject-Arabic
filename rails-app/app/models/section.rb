@@ -1,4 +1,8 @@
 class Section < ApplicationRecord
+  include LocalizedContent
+
+  localized_attributes :title, :description
+
   belongs_to :course
   has_many :lessons, -> { order(:position) }, inverse_of: :section, dependent: :destroy
 

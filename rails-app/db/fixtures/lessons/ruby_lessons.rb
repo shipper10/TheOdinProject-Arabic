@@ -339,5 +339,33 @@ def ruby_lessons
       previewable: false,
       identifier_uuid: '20b01618-5437-40c4-a362-8b5f51421b4d'
     },
+    'Archived: Introduction to Automated Testing' => {
+      title: 'Archived: Introduction to Automated Testing',
+      description: 'Why automated tests beat manual testing, and what the next lessons cover.',
+      is_project: false,
+      github_path: '/ruby/automated_testing/introduction.md',
+      identifier_uuid: '93e6ecb9-b807-451c-b72f-7515d5ec2923',
+    },
+    'Archived: RSpec Part One - Basics' => {
+      title: 'Archived: RSpec Part One - Basics',
+      description: 'Learn the basics of writing tests with RSpec.',
+      is_project: false,
+      github_path: '/ruby/automated_testing/rspec_part_one_basics.md',
+      identifier_uuid: '488c0faa-3e46-4c79-bf78-c09b23a7c3d5',
+    },
+    'Archived: RSpec Part Two - Code Sharing' => {
+      title: 'Archived: RSpec Part Two - Code Sharing',
+      description: 'Share setup code between your RSpec tests.',
+      is_project: false,
+      github_path: '/ruby/automated_testing/rspec_part_two_code_sharing.md',
+      identifier_uuid: '27af7dfc-df68-4fb8-9994-53c8ecd0955f',
+    },
+    'Archived: Test-Driven Development' => {
+      title: 'Archived: Test-Driven Development',
+      description: 'Write the tests first: the TDD workflow.',
+      is_project: false,
+      github_path: '/ruby/automated_testing/test_driven_development.md',
+      identifier_uuid: '251af6e3-87e4-48a6-ac0f-232a7a0735f0',
+    },
   }
 end

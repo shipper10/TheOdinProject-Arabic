@@ -4,7 +4,7 @@ module RequiresFeature
       lambda do
         return if Feature.enabled?(name, current_user)
 
-        redirect_to dashboard_path, notice: 'Feature not enabled'
+        redirect_to dashboard_path, notice: 'هذه الميزة غير مفعّلة'
       end,
       **
     )

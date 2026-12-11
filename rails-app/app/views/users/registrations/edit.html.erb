@@ -1,4 +1,4 @@
-<%= title('Settings') %>
+<%= title('الإعدادات') %>
 
 <div class="h-screen">
   <div class="page-container">
@@ -8,8 +8,8 @@
         <%= render VerticalNavigation::ContainerComponent.new do |c| %>
           <% c.with_links(
                [
-                 { name: 'Profile', href: edit_users_profile_path, icon_path: 'user-circle.svg' },
-                 { name: 'Password', href: edit_user_registration_path, icon_path: 'key.svg' },
+                 { name: 'الملف الشخصي', href: edit_users_profile_path, icon_path: 'user-circle.svg' },
+                 { name: 'كلمة المرور', href: edit_user_registration_path, icon_path: 'key.svg' },
                ]
              ) %>
         <% end %>
@@ -19,7 +19,7 @@
         <%= form_with model: resource, as: resource_name, url: registration_path(resource_name), builder: TailwindFormBuilder, html: { method: :put } do |form| %>
           <%= render CardComponent.new do |card| %>
             <% card.with_header do %>
-              <h3 class="text-xl leading-6 font-medium text-gray-700 dark:text-gray-200">Change your password</h3>
+              <h3 class="text-xl leading-6 font-medium text-gray-700 dark:text-gray-200">غيّر كلمة المرور</h3>
             <% end %>
             <% card.with_body do %>
               <div class="grid grid-cols-6 gap-6 grid-flow-row">
@@ -39,8 +39,8 @@
                 </div>
               </div>
             <% end %>
-            <% card.with_footer(classes: 'px-4 py-3 pt-3 bg-gray-50 text-right sm:px-6 dark:bg-gray-700/40 rounded-b-lg') do %>
-              <%= form.submit 'Save', class: 'button button--primary py-2 px-4', data: { disable_with: false, test_id: 'save-btn' } %>
+            <% card.with_footer(classes: 'px-4 py-3 pt-3 bg-gray-50 text-end sm:px-6 dark:bg-gray-700/40 rounded-b-lg') do %>
+              <%= form.submit 'حفظ', class: 'button button--primary py-2 px-4', data: { disable_with: false, test_id: 'save-btn' } %>
             <% end %>
           <% end %>
         <% end %>

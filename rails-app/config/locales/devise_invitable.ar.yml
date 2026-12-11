@@ -1,0 +1,31 @@
+ar:
+  devise:
+    failure:
+      invited: لديك دعوة معلّقة، اقبلها لإكمال إنشاء حسابك.
+    invitations:
+      send_instructions: تم إرسال رسالة دعوة إلى %{email}.
+      invitation_token_invalid: رمز الدعوة المقدَّم غير صالح!
+      updated: تم تعيين كلمة المرور بنجاح. لقد سجّلت الدخول الآن.
+      updated_not_active: تم تعيين كلمة المرور بنجاح.
+      no_invitations_remaining: لا توجد دعوات متبقية
+      invitation_removed: تمت إزالة دعوتك.
+      new:
+        header: إرسال دعوة
+        submit_button: إرسال دعوة
+      edit:
+        header: عيّن كلمة المرور
+        submit_button: تعيين كلمة المرور
+    mailer:
+      invitation_instructions:
+        subject: الانضمام إلى فريق إدارة The Odin Project
+        hello: مرحبًا %{name}
+        someone_invited_you: يسرّنا دعوتك للانضمام إلى فريق إدارة The Odin Project، ويمكنك استخدام الرابط أدناه لإعداد حسابك.
+        accept: انضم إلى الفريق
+        accept_until: تنتهي هذه الدعوة خلال %{due_date}.
+        ignore: إن كنت لا ترغب في قبول الدعوة فتجاهل هذه الرسالة. لن يُنشأ حسابك حتى تفتح الرابط أعلاه وتعيّن كلمة المرور.
+  time:
+    formats:
+      devise:
+        mailer:
+          invitation_instructions:
+            accept_until_format: '%d %B %Y %I:%M %p'

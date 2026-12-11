@@ -1,7 +1,11 @@
 class Path < ApplicationRecord
   extend FriendlyId
 
-  friendly_id :title, use: %i[slugged history finders]
+  include LocalizedContent
+
+  localized_attributes :title, :short_title, :description
+
+  friendly_id :raw_title, use: %i[slugged history finders]
 
   has_many :users, dependent: :nullify
   has_many :courses, -> { order(:position) }, dependent: :destroy, inverse_of: :path

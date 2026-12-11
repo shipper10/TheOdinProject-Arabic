@@ -8,13 +8,13 @@ class Theme::SwitcherComponent < ApplicationComponent
 
     variant type: :default do
       slot :link, class: 'py-2 px-3'
-      slot :icon, class: 'mr-3'
+      slot :icon, class: 'me-3'
     end
 
     variant type: :mobile do
       slot :link,
            class: 'text-gray-600 hover:bg-gray-50 hover:text-gray-900 text-base font-medium py-2 px-2 dark:hover:bg-gray-700/60 dark:hover:text-gray-200' # rubocop:disable Layout/LineLength
-      slot :icon, class: 'mr-4 h-6 w-6'
+      slot :icon, class: 'me-4 h-6 w-6'
     end
 
     variant type: :icon_only do
@@ -33,7 +33,7 @@ class Theme::SwitcherComponent < ApplicationComponent
   end
 
   def text
-    "#{current_theme.name.capitalize} mode"
+    current_theme.dark_mode? ? 'الوضع الداكن' : 'الوضع الفاتح'
   end
 
   def other_theme

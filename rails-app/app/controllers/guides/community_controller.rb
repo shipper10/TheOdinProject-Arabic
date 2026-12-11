@@ -10,11 +10,11 @@ module Guides
 
     def guides
       {
-        'Rules' => rules_guides_community_path,
-        'Expectations' => expectations_guides_community_path,
-        'How to Ask Technical Questions' => how_to_ask_guides_community_path,
-        'Help Yourself Before Asking Others' => before_asking_guides_community_path,
-        'How to Help Others Solve Coding Problems' => how_to_help_guides_community_path,
+        'القواعد' => rules_guides_community_path,
+        'التوقعات' => expectations_guides_community_path,
+        'كيف تطرح الأسئلة التقنية' => how_to_ask_guides_community_path,
+        'ساعد نفسك قبل أن تسأل الآخرين' => before_asking_guides_community_path,
+        'كيف تساعد الآخرين في حل مشكلات البرمجة' => how_to_help_guides_community_path,
       }
     end
   end

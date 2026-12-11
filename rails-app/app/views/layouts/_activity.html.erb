@@ -1,6 +1,6 @@
 <li class="group">
   <div class="relative pb-8">
-    <span class="absolute group-last:hidden left-4 top-4 -ml-px h-full w-0.5 bg-gray-200 dark:bg-gray-700" aria-hidden="true"></span>
+    <span class="absolute group-last:hidden start-4 top-4 -ms-px h-full w-0.5 bg-gray-200 dark:bg-gray-700" aria-hidden="true"></span>
 
     <div class="relative flex space-x-3">
       <div>
@@ -16,9 +16,9 @@
 
         <span>&middot;</span>
 
-        <div class="whitespace-nowrap text-right text-sm text-gray-500 dark:text-gray-400">
+        <div class="whitespace-nowrap text-end text-sm text-gray-500 dark:text-gray-400">
           <time datetime="<%= activity.created_at.to_fs(:db) %>" title="<%= activity.created_at.to_fs(:db) %>">
-            <%= time_ago_in_words(activity.created_at) %> ago
+            منذ <%= time_ago_in_words(activity.created_at) %>
           </time>
         </div>
       </div>

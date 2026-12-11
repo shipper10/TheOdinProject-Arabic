@@ -22,7 +22,7 @@ class ProjectSubmissions::LikesController < ApplicationController
     return if SubmissionLikePolicy.new(current_user).allowed?
 
     respond_to do |format|
-      flash.now[:alert] = 'Failed to like.'
+      flash.now[:alert] = 'تعذّر تسجيل الإعجاب.'
       format.turbo_stream { render turbo_stream: turbo_stream.update('flash-messages', partial: 'shared/flash') }
     end
   end

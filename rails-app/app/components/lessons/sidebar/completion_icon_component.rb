@@ -14,7 +14,7 @@ module Lessons
       end
 
       def title
-        lesson.completed? ? 'Lesson completed' : 'Lesson not completed'
+        lesson.completed? ? 'تم إكمال الدرس' : 'لم يكتمل الدرس'
       end
     end
   end

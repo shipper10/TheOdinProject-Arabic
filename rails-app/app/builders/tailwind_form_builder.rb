@@ -5,7 +5,7 @@ class TailwindFormBuilder < ActionView::Helpers::FormBuilder
     variants: {
       state: {
         valid: 'border-gray-300 focus:ring-blue-600 focus:border-blue-600 dark:focus:ring-blue-400',
-        invalid: 'pr-10 border-red-300 text-red-900 placeholder-red-300 focus:ring-red-500 focus:border-red-500'
+        invalid: 'pe-10 border-red-300 text-red-900 placeholder-red-300 focus:ring-red-500 focus:border-red-500'
       }
     }
   )
@@ -31,7 +31,7 @@ class TailwindFormBuilder < ActionView::Helpers::FormBuilder
 
   def text_field(attribute, options = {}, &)
     if options[:leading_icon]
-      default_opts = { class: "#{classes_for(attribute, options)} pl-10" }
+      default_opts = { class: "#{classes_for(attribute, options)} ps-10" }
 
       text_layout(attribute) { leading_icon(&) + super(attribute, options.merge(default_opts)) }
     else
@@ -100,19 +100,19 @@ class TailwindFormBuilder < ActionView::Helpers::FormBuilder
   def attribute_error_icon(attribute)
     return if @object.blank? || @object.errors[attribute].blank?
 
-    @template.content_tag :div, class: 'absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none' do
+    @template.content_tag :div, class: 'absolute inset-y-0 end-0 pe-3 flex items-center pointer-events-none' do
       @template.inline_svg_tag(
         'icons/exclaimation-circle.svg',
         class: 'h-5 w-5 text-red-500',
         aria: true,
-        title: 'Error',
-        desc: 'Error icon'
+        title: 'خطأ',
+        desc: 'أيقونة خطأ'
       )
     end
   end
 
   def leading_icon(&)
-    @template.content_tag(:div, class: 'pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3', &)
+    @template.content_tag(:div, class: 'pointer-events-none absolute inset-y-0 start-0 flex items-center ps-3', &)
   end
 
   def attribute_error_message(attribute)

@@ -1,6 +1,10 @@
 class Lesson < ApplicationRecord
   extend FriendlyId
 
+  include LocalizedContent
+
+  localized_attributes :title, :description
+
   friendly_id :slug_candidates, use: %i[slugged history finders]
 
   belongs_to :section
@@ -46,9 +50,9 @@ class Lesson < ApplicationRecord
 
   def slug_candidates
     [
-      [course.title, title].uniq,
-      [course.path_short_title, course.title, title].uniq,
-      [course.path_short_title, course.title, title, SecureRandom.hex(2)].uniq
+      [course.raw_title, raw_title].uniq,
+      [course.path.raw_short_title, course.raw_title, raw_title].uniq,
+      [course.path.raw_short_title, course.raw_title, raw_title, SecureRandom.hex(2)].uniq
     ]
   end
 end

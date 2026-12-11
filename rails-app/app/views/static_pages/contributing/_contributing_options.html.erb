@@ -1,5 +1,5 @@
 <div>
-  <h2 class="mb-8 text-xl font-semibold text-center">There are two main ways you can contribute:</h2>
+  <h2 class="mb-8 text-xl font-semibold text-center">هناك طريقتان رئيسيتان للمساهمة:</h2>
   <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
     <% contributions = t('.ways_to_contribute') %>
     <% contributions.each do |contribution| %>
@@ -14,7 +14,7 @@
 
         <% card.with_footer(classes: 'text-center mt-auto') do %>
           <%= link_to(
-                "View the #{contribution[:title]} on GitHub",
+                "عرض #{contribution[:title]} على GitHub",
                 github_link(contribution[:path]),
                 class: 'button button--primary text-base',
                 target: '_blank',

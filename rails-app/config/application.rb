@@ -8,6 +8,11 @@ Bundler.require(*Rails.groups)
 
 module Theodinproject
   class Application < Rails::Application
+    # Arabic fork: Arabic is the default UI language; English remains as a fallback.
+    config.i18n.available_locales = %i[ar en]
+    config.i18n.default_locale = :ar
+    config.i18n.fallbacks = [:en]
+    config.i18n.load_path += Dir[Rails.root.join('config/locales/**/*.yml')]
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 8.1
 

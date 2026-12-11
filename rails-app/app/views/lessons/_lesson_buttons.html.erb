@@ -2,8 +2,8 @@
   <% if course.previous_lesson(lesson).present? %>
     <div class="contents md:block md:justify-self-start">
       <%= link_to lesson_path(course.previous_lesson(lesson)), class: 'button button--secondary px-4 py-2 font-medium min-w-32', data: { test_id: 'previous-lesson-btn' } do %>
-        <%= inline_svg_tag 'icons/arrow-left-circle.svg', class: 'h-8 w-8 pr-2', aria: true, title: 'Previous lesson', desc: 'Go to previous lesson' %>
-        Previous
+        <%= inline_svg_tag 'icons/arrow-left-circle.svg', class: 'h-8 w-8 pe-2 rtl:-scale-x-100', aria: true, title: 'الدرس السابق', desc: 'انتقل إلى الدرس السابق' %>
+        السابق
       <% end %>
     </div>
   <% else %>
@@ -15,7 +15,7 @@
       <%= render Complete::ButtonComponent.new(lesson:) %>
     <% else %>
       <%= link_to(
-            'Sign in to track progress',
+            'سجّل الدخول لتتبّع تقدّمك',
             sign_in_path,
             class: 'button button--primary md:w-60',
             data: { test_id: 'sign_in_button' }
@@ -26,15 +26,15 @@
   <% if course.next_lesson(lesson).present? %>
     <div class="contents md:block md:justify-self-end">
       <%= link_to lesson_path(course.next_lesson(lesson)), class: 'button button--secondary px-4 py-2 font-medium min-w-32', data: { test_id: 'next-lesson-btn' } do %>
-        Next
-        <%= inline_svg_tag 'icons/arrow-right-circle.svg', class: 'h-8 w-8 pl-2', aria: true, title: 'Next lesson', desc: 'Go to next lesson' %>
+        التالي
+        <%= inline_svg_tag 'icons/arrow-right-circle.svg', class: 'h-8 w-8 ps-2 rtl:-scale-x-100', aria: true, title: 'الدرس التالي', desc: 'انتقل إلى الدرس التالي' %>
       <% end %>
     </div>
   <% elsif lesson.choose_path_lesson? %>
     <div class="contents md:block md:justify-self-end">
       <%= link_to paths_url, class: 'button button--secondary px-4 font-medium', data: { test_id: 'choose-path-lesson-btn' } do %>
-        <%= inline_svg_tag 'icons/map.svg', class: 'h-8 w-8 pr-2', aria: true, title: 'Choose path', desc: 'Go to paths page' %>
-        Choose Path
+        <%= inline_svg_tag 'icons/map.svg', class: 'h-8 w-8 pe-2', aria: true, title: 'اختر المسار', desc: 'انتقل إلى صفحة المسارات' %>
+        اختر المسار
       <% end %>
     </div>
   <% else %>

@@ -1,4 +1,4 @@
-<%= title('Settings') %>
+<%= title('الإعدادات') %>
 
 <div class="page-container">
   <div class="lg:grid lg:grid-cols-12 lg:gap-x-5">
@@ -6,8 +6,8 @@
       <%= render VerticalNavigation::ContainerComponent.new do |c| %>
         <% c.with_links(
              [
-               { name: 'Profile', href: edit_users_profile_path, icon_path: 'user-circle.svg' },
-               { name: 'Password', href: edit_user_registration_path, icon_path: 'key.svg' },
+               { name: 'الملف الشخصي', href: edit_users_profile_path, icon_path: 'user-circle.svg' },
+               { name: 'كلمة المرور', href: edit_user_registration_path, icon_path: 'key.svg' },
              ]
            ) %>
       <% end %>
@@ -18,8 +18,8 @@
       <%= form_with model: current_user, url: users_profile_path, builder: TailwindFormBuilder do |form| %>
         <%= render CardComponent.new do |card| %>
           <% card.with_header do %>
-              <h3 class="text-xl leading-6 font-medium text-gray-900 dark:text-gray-200">Profile</h3>
-              <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Profile information will be displayed on your dashboard.</p>
+              <h3 class="text-xl leading-6 font-medium text-gray-900 dark:text-gray-200">الملف الشخصي</h3>
+              <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">ستظهر معلومات ملفك الشخصي في لوحة التحكم.</p>
           <% end %>
           <% card.with_body do %>
             <div class="grid grid-cols-6 gap-6">
@@ -36,7 +36,7 @@
 
               <div class="col-span-6 sm:col-span-6">
                 <%= form.label :learning_goal %>
-                <%= form.text_area :learning_goal, class: 'dark-form-input', placeholder: 'I wanna be the very best...', rows: 4, data: { test_id: 'learning-goal-field' }, autofocus: params[:learning_goal].present? %>
+                <%= form.text_area :learning_goal, class: 'dark-form-input', placeholder: 'أريد أن أصبح الأفضل...', rows: 4, data: { test_id: 'learning-goal-field' }, autofocus: params[:learning_goal].present? %>
               </div>
 
               <div class="col-span-6">
@@ -44,20 +44,20 @@
                 <div class="flex items-center">
                   <%= render User::AvatarComponent.new(current_user:, classes: 'w-16') %>
                 </div>
-                  <p class="text-sm text-gray-500 mt-2 dark:text-gray-400">Avatar can be grabbed from Github or Google when signing in with those services.</p>
+                  <p class="text-sm text-gray-500 mt-2 dark:text-gray-400">يمكن جلب الصورة الرمزية من GitHub أو Google عند تسجيل الدخول بهما.</p>
               </div>
             </div>
           <% end %>
-          <% card.with_footer(classes: 'px-4 py-3 pt-3 bg-gray-50 text-right sm:px-6 dark:bg-gray-700/40 rounded-b-lg') do %>
-            <%= form.submit 'Save', class: 'button button--primary py-2 px-4', data: { test_id: 'save-profile-btn', disable_with: false } %>
+          <% card.with_footer(classes: 'px-4 py-3 pt-3 bg-gray-50 text-end sm:px-6 dark:bg-gray-700/40 rounded-b-lg') do %>
+            <%= form.submit 'حفظ', class: 'button button--primary py-2 px-4', data: { test_id: 'save-profile-btn', disable_with: false } %>
           <% end %>
         <% end %>
       <% end %>
 
       <%= render CardComponent.new do |card| %>
         <% card.with_header do %>
-          <h3 class="text-xl leading-6 font-medium text-gray-900 dark:text-gray-200">Danger Zone</h3>
-            <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Careful, these actions can not be undone.</p>
+          <h3 class="text-xl leading-6 font-medium text-gray-900 dark:text-gray-200">منطقة الخطر</h3>
+            <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">احذر، لا يمكن التراجع عن هذه الإجراءات.</p>
         <% end %>
         <% card.with_body do %>
           <div class="inline-flex flex-col space-y-5">
@@ -70,12 +70,12 @@
                     test_id: 'user-reset-progress-btn'
                   }
                 ) do %>
-              <%= inline_svg_tag 'icons/refresh.svg', class: '-ml-0.5 mr-2 h-4 w-4 text-red-700 dark:text-red-500', aria: true, title: 'Reset icon' %>
-              Reset progress
+              <%= inline_svg_tag 'icons/refresh.svg', class: '-ms-0.5 me-2 h-4 w-4 text-red-700 dark:text-red-500', aria: true, title: 'أيقونة إعادة الضبط' %>
+              إعادة ضبط التقدّم
             <% end %>
-            <%= link_to registration_path(current_user), class: 'button button--secondary px-3 py-2 text-sm', data: { turbo_method: :delete, turbo_confirm: 'Are you sure?', test_id: 'user-account-delete-link' } do %>
-              <%= inline_svg_tag 'icons/trash.svg', class: '-ml-0.5 mr-2 h-4 w-4 text-red-700 dark:text-red-500', aria: true, title: 'Trash can icon' %>
-              Delete account
+            <%= link_to registration_path(current_user), class: 'button button--secondary px-3 py-2 text-sm', data: { turbo_method: :delete, turbo_confirm: 'هل أنت متأكد؟', test_id: 'user-account-delete-link' } do %>
+              <%= inline_svg_tag 'icons/trash.svg', class: '-ms-0.5 me-2 h-4 w-4 text-red-700 dark:text-red-500', aria: true, title: 'أيقونة سلة المهملات' %>
+              حذف الحساب
             <% end %>
           </div>
         <% end %>
@@ -85,16 +85,16 @@
 
   <%= render Overlays::DialogComponent.new(id: 'reset_user_progress') do |component| %>
     <div>
-      <h3 id="dialog-title" class="text-base font-semibold text-gray-900 dark:text-white">Reset progress & submissions</h3>
+      <h3 id="dialog-title" class="text-base font-semibold text-gray-900 dark:text-white">إعادة ضبط التقدّم والحلول</h3>
       <div class="mt-2">
-        <p class="text-sm text-gray-600 dark:text-gray-300">Are you sure you want to reset all of your progress? All progress and project submissions will be erased.</p>
-        <p class="text-sm text-gray-600 dark:text-gray-300">This action cannot be undone.</p>
+        <p class="text-sm text-gray-600 dark:text-gray-300">هل أنت متأكد أنك تريد إعادة ضبط كل تقدّمك؟ سيتم مسح كل التقدّم وجميع حلول المشاريع.</p>
+        <p class="text-sm text-gray-600 dark:text-gray-300">لا يمكن التراجع عن هذا الإجراء.</p>
       </div>
     </div>
 
     <div class="mt-5 flex flex-row-reverse gap-x-2">
-      <%= button_to 'Reset', users_progress_path(current_user), method: :delete, class: 'button button--danger bg-red-600 !px-3 !py-2 text-sm font-semibold min-w-0 focus:ring-0 focus:ring-offset-0', data: { test_id: 'confirm-user-reset-progress-btn'} %>
-      <button type="button" data-action="overlays--dialog#close" class="button button--secondary px-3 py-2 text-sm font-semibold min-w-0">Cancel</button>
+      <%= button_to 'إعادة ضبط', users_progress_path(current_user), method: :delete, class: 'button button--danger bg-red-600 !px-3 !py-2 text-sm font-semibold min-w-0 focus:ring-0 focus:ring-offset-0', data: { test_id: 'confirm-user-reset-progress-btn'} %>
+      <button type="button" data-action="overlays--dialog#close" class="button button--secondary px-3 py-2 text-sm font-semibold min-w-0">إلغاء</button>
     </div>
   <% end %>
 </div>

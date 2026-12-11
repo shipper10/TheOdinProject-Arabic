@@ -16,9 +16,9 @@ module ProjectSubmissions
     end
 
     def tooltip_text
-      return 'Unlike solution' if project_submission.liked?
+      return 'إلغاء الإعجاب بالحل' if project_submission.liked?
 
-      'Like solution'
+      'الإعجاب بالحل'
     end
   end
 end

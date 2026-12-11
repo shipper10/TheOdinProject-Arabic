@@ -19,9 +19,9 @@ module Sections
     end
 
     def icon_title
-      return 'Project' if lesson.is_project?
+      return 'مشروع' if lesson.is_project?
 
-      'Lesson'
+      'درس'
     end
   end
 end

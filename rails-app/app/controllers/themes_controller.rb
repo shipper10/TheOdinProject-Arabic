@@ -10,7 +10,7 @@ class ThemesController < ApplicationController
 
         format.turbo_stream
       else
-        flash.now[:alert] = "Sorry, we can't find that theme."
+        flash.now[:alert] = 'عذرًا، لم نجد هذه السمة.'
         format.turbo_stream { render turbo_stream: turbo_stream.update('flash-messages', partial: 'shared/flash') }
       end
     end
